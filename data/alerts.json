@@ -1,6 +1,7 @@
 {
- "generated_at": "2026-11-29T02:50:39Z",
+ "generated_at": "2026-11-29T03:47:13Z",
  "alerts": [
-  "datum-mismatch: barker-reservoir-tx twdb 69.48 ft (2026-11-28) vs USGS-08072500 70.1 ft (2026-11-29T02:45:00Z): intraday hidden"
+  "datum-mismatch: barker-reservoir-tx twdb 69.48 ft (2026-11-28) vs USGS-08072500 70.18 ft (2026-11-29T03:30:00Z): intraday hidden",
+  "range-reject: don-pedro-reservoir-ca primary cdec DNP: timestamp 2026-11-24 older than the accepted 2026-11-27"
  ]
 }
