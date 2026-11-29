@@ -14,22 +14,22 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-11-29T22:50:34Z",
+   "last_success": "2026-11-29T23:50:30Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-11-29T22:50:34Z",
+   "last_attempt": "2026-11-29T23:50:30Z",
    "series_errors": 0
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-11-29T22:50:34Z",
+   "last_success": "2026-11-29T23:50:30Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-11-29T22:50:34Z",
+   "last_attempt": "2026-11-29T23:50:30Z",
    "series_errors": 0,
    "lakes": 73,
-   "current": 73,
-   "delayed": 0,
+   "current": 71,
+   "delayed": 2,
    "unknown": 0
   },
   "rise": {
@@ -57,17 +57,17 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-11-29T22:50:34Z",
+ "generated_at": "2026-11-29T23:50:30Z",
  "lakes_total": 233,
- "lakes_current": 232,
- "lakes_delayed": 1,
+ "lakes_current": 230,
+ "lakes_delayed": 3,
  "lakes_unknown": 0,
  "pages_built": null,
- "build_id": "a2be4ce",
+ "build_id": "d3d5426",
  "lake_notes": {},
  "held": {},
  "alerts": [
-  "datum-mismatch: addicks-reservoir-tx twdb 76.38 ft (2026-11-29) vs USGS-08073000 69.38 ft (2026-11-29T22:30:00Z): intraday hidden"
+  "datum-mismatch: addicks-reservoir-tx twdb 76.38 ft (2026-11-29) vs USGS-08073000 69.34 ft (2026-11-29T23:30:00Z): intraday hidden"
  ],
  "last_daily": "2026-11-29"
 }
