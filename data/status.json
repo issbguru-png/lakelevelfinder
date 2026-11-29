@@ -14,18 +14,18 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-11-29T00:50:31Z",
+   "last_success": "2026-11-29T01:50:30Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-11-29T00:50:31Z",
+   "last_attempt": "2026-11-29T01:50:30Z",
    "series_errors": 0
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-11-29T00:50:31Z",
+   "last_success": "2026-11-29T01:50:30Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-11-29T00:50:31Z",
+   "last_attempt": "2026-11-29T01:50:30Z",
    "series_errors": 0,
    "lakes": 73,
    "current": 73,
@@ -57,20 +57,17 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-11-29T00:50:31Z",
+ "generated_at": "2026-11-29T01:50:30Z",
  "lakes_total": 233,
  "lakes_current": 233,
  "lakes_delayed": 0,
  "lakes_unknown": 0,
  "pages_built": null,
- "build_id": "6645290",
- "lake_notes": {
-  "don-pedro-reservoir-ca": "primary cdec: reject: timestamp 2026-11-24 older than the accepted 2026-11-27"
- },
+ "build_id": "3b34379",
+ "lake_notes": {},
  "held": {},
  "alerts": [
-  "datum-mismatch: addicks-reservoir-tx twdb 76.38 ft (2026-11-28) vs USGS-08073000 69.07 ft (2026-11-29T00:30:00Z): intraday hidden",
-  "range-reject: don-pedro-reservoir-ca primary cdec DNP: timestamp 2026-11-24 older than the accepted 2026-11-27"
+  "datum-mismatch: addicks-reservoir-tx twdb 76.38 ft (2026-11-28) vs USGS-08073000 69.07 ft (2026-11-29T01:30:00Z): intraday hidden"
  ],
  "last_daily": "2026-11-28"
 }
