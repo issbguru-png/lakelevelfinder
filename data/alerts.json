@@ -1,4 +1,6 @@
 {
- "generated_at": "2026-11-29T15:50:29Z",
- "alerts": []
+ "generated_at": "2026-11-29T16:50:29Z",
+ "alerts": [
+  "datum-mismatch: ray-roberts-lake-tx twdb 630.32 ft (2026-11-29) vs USGS-08051100 631.04 ft (2026-11-29T16:15:00Z): intraday hidden"
+ ]
 }
