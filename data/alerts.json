@@ -1,7 +1,4 @@
 {
- "generated_at": "2026-12-01T18:40:40Z",
- "alerts": [
-  "datum-mismatch: addicks-reservoir-tx twdb 76.38 ft (2026-12-01) vs USGS-08073000 69.55 ft (2026-12-01T18:15:00Z): intraday hidden",
-  "range-reject: lake-mcclure-ca primary cdec EXC: timestamp 2026-11-29 older than the accepted 2026-11-30"
- ]
+ "generated_at": "2026-12-01T19:40:36Z",
+ "alerts": []
 }
