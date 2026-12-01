@@ -1,7 +1,7 @@
 {
  "period_start": "2017-01-01",
- "period_end": "2026-11-24",
- "n_days": 3592,
+ "period_end": "2026-11-29",
+ "n_days": 3596,
  "has_history": true,
  "backfilled_days": 3582,
  "records_from": null,
@@ -22,12 +22,12 @@
   "date": "2026-01-26"
  },
  "same_day_last_year": {
-  "elev_ft": 218.4,
-  "date": "2025-11-24"
+  "elev_ft": 218.21,
+  "date": "2025-11-29"
  },
  "median_this_date": {
-  "elev_ft": 218.4,
-  "years": 9,
+  "elev_ft": 218.11,
+  "years": 10,
   "first_year": 2017,
   "last_year": 2026
  },
@@ -119,7 +119,7 @@
    "high_date": "2026-05-28",
    "low": 216.68,
    "low_date": "2026-01-26",
-   "n": 328,
+   "n": 332,
    "partial": false
   }
  ],
@@ -481,46 +481,11 @@
   {
    "year": 2026,
    "month": 11,
-   "avg": 221.65,
-   "n": 24
+   "avg": 221.67,
+   "n": 28
   }
  ],
  "last_14": [
-  {
-   "date": "2026-11-11",
-   "elev_ft": 221.1,
-   "pct_full": 75.7,
-   "storage_af": 315920,
-   "change_ft": -0.19
-  },
-  {
-   "date": "2026-11-12",
-   "elev_ft": 220.96,
-   "pct_full": 75.5,
-   "storage_af": 315010,
-   "change_ft": -0.14
-  },
-  {
-   "date": "2026-11-13",
-   "elev_ft": 221.08,
-   "pct_full": 75.7,
-   "storage_af": 315790,
-   "change_ft": 0.12
-  },
-  {
-   "date": "2026-11-14",
-   "elev_ft": 221.26,
-   "pct_full": 76.0,
-   "storage_af": 316970,
-   "change_ft": 0.18
-  },
-  {
-   "date": "2026-11-15",
-   "elev_ft": 221.32,
-   "pct_full": null,
-   "storage_af": 317370,
-   "change_ft": 0.06
-  },
   {
    "date": "2026-11-16",
    "elev_ft": 221.44,
@@ -583,29 +548,44 @@
    "pct_full": null,
    "storage_af": 321660,
    "change_ft": 0.04
+  },
+  {
+   "date": "2026-11-25",
+   "elev_ft": null,
+   "pct_full": null,
+   "storage_af": null,
+   "change_ft": null
+  },
+  {
+   "date": "2026-11-26",
+   "elev_ft": 221.83,
+   "pct_full": null,
+   "storage_af": 320730,
+   "change_ft": null
+  },
+  {
+   "date": "2026-11-27",
+   "elev_ft": 221.79,
+   "pct_full": null,
+   "storage_af": 320470,
+   "change_ft": -0.04
+  },
+  {
+   "date": "2026-11-28",
+   "elev_ft": 221.8,
+   "pct_full": null,
+   "storage_af": 320530,
+   "change_ft": 0.01
+  },
+  {
+   "date": "2026-11-29",
+   "elev_ft": 221.86,
+   "pct_full": null,
+   "storage_af": 320930,
+   "change_ft": 0.06
   }
  ],
  "spark_30": [
-  {
-   "date": "2026-10-26",
-   "elev_ft": 222.92
-  },
-  {
-   "date": "2026-10-27",
-   "elev_ft": 222.91
-  },
-  {
-   "date": "2026-10-28",
-   "elev_ft": 222.89
-  },
-  {
-   "date": "2026-10-29",
-   "elev_ft": 222.88
-  },
-  {
-   "date": "2026-10-30",
-   "elev_ft": 222.85
-  },
   {
    "date": "2026-10-31",
    "elev_ft": 222.82
@@ -705,16 +685,36 @@
   {
    "date": "2026-11-24",
    "elev_ft": 221.97
+  },
+  {
+   "date": "2026-11-25",
+   "elev_ft": null
+  },
+  {
+   "date": "2026-11-26",
+   "elev_ft": 221.83
+  },
+  {
+   "date": "2026-11-27",
+   "elev_ft": 221.79
+  },
+  {
+   "date": "2026-11-28",
+   "elev_ft": 221.8
+  },
+  {
+   "date": "2026-11-29",
+   "elev_ft": 221.86
   }
  ],
  "gaps": [
   [
-   "2025-11-26",
-   "2025-11-26"
-  ],
-  [
    "2025-12-24",
    "2025-12-24"
+  ],
+  [
+   "2026-11-25",
+   "2026-11-25"
   ]
  ],
  "lake_id": "camanche-reservoir-ca"
