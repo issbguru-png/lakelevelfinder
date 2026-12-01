@@ -14,18 +14,18 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-01T09:40:28Z",
+   "last_success": "2026-12-01T10:40:30Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-01T09:40:28Z",
+   "last_attempt": "2026-12-01T10:40:30Z",
    "series_errors": 0
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-01T09:40:28Z",
+   "last_success": "2026-12-01T10:40:30Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-01T09:40:28Z",
+   "last_attempt": "2026-12-01T10:40:30Z",
    "series_errors": 0,
    "lakes": 73,
    "current": 73,
@@ -57,20 +57,14 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-01T09:40:28Z",
+ "generated_at": "2026-12-01T10:40:30Z",
  "lakes_total": 233,
  "lakes_current": 233,
  "lakes_delayed": 0,
  "lakes_unknown": 0,
  "pages_built": null,
- "build_id": "50dcfa8",
- "lake_notes": {
-  "camanche-reservoir-ca": "series gaps in the last 30 days: 1",
-  "falls-lake-nc": "series gaps in the last 30 days: 1",
-  "jordan-lake-nc": "series gaps in the last 30 days: 1",
-  "kerr-lake-va": "series gaps in the last 30 days: 1",
-  "new-bullards-bar-reservoir-ca": "series gaps in the last 30 days: 1"
- },
+ "build_id": "cc0ed04",
+ "lake_notes": {},
  "held": {},
  "alerts": [],
  "last_daily": "2026-12-01"
