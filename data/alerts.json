@@ -1,6 +1,4 @@
 {
- "generated_at": "2026-12-02T06:40:30Z",
- "alerts": [
-  "range-reject: lake-mcclure-ca primary cdec EXC: timestamp 2026-11-29 older than the accepted 2026-11-30"
- ]
+ "generated_at": "2026-12-02T07:40:38Z",
+ "alerts": []
 }
