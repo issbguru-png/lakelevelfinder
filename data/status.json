@@ -14,18 +14,18 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-02T16:40:34Z",
+   "last_success": "2026-12-02T17:40:32Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-02T16:40:34Z",
+   "last_attempt": "2026-12-02T17:40:32Z",
    "series_errors": 0
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-02T16:40:34Z",
+   "last_success": "2026-12-02T17:40:32Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-02T16:40:34Z",
+   "last_attempt": "2026-12-02T17:40:32Z",
    "series_errors": 0,
    "lakes": 73,
    "current": 73,
@@ -57,17 +57,15 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-02T16:40:34Z",
+ "generated_at": "2026-12-02T17:40:32Z",
  "lakes_total": 233,
  "lakes_current": 228,
  "lakes_delayed": 5,
  "lakes_unknown": 0,
  "pages_built": null,
- "build_id": "e03c700",
+ "build_id": "702c28d",
  "lake_notes": {},
  "held": {},
- "alerts": [
-  "datum-mismatch: eagle-mountain-lake-tx twdb 642.89 ft (2026-12-02) vs USGS-08045000 644.0 ft (2026-12-02T16:00:00Z): intraday hidden"
- ],
+ "alerts": [],
  "last_daily": "2026-12-02"
 }
