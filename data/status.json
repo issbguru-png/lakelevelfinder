@@ -2,10 +2,10 @@
  "sources": {
   "twdb": {
    "ok": true,
-   "last_success": "2026-12-02T12:40:37Z",
+   "last_success": "2026-12-02T15:40:31Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-02T12:40:37Z",
+   "last_attempt": "2026-12-02T15:40:31Z",
    "series_errors": 0,
    "lakes": 123,
    "current": 123,
@@ -14,18 +14,18 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-02T14:40:37Z",
+   "last_success": "2026-12-02T15:40:31Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-02T14:40:37Z",
+   "last_attempt": "2026-12-02T15:40:31Z",
    "series_errors": 0
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-02T14:40:37Z",
+   "last_success": "2026-12-02T15:40:31Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-02T14:40:37Z",
+   "last_attempt": "2026-12-02T15:40:31Z",
    "series_errors": 0,
    "lakes": 73,
    "current": 73,
@@ -34,10 +34,10 @@
   },
   "rise": {
    "ok": true,
-   "last_success": "2026-12-02T09:40:32Z",
+   "last_success": "2026-12-02T15:40:31Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-02T09:40:32Z",
+   "last_attempt": "2026-12-02T15:40:31Z",
    "series_errors": 1,
    "lakes": 17,
    "current": 17,
@@ -46,10 +46,10 @@
   },
   "cdec": {
    "ok": true,
-   "last_success": "2026-12-02T12:40:37Z",
+   "last_success": "2026-12-02T15:40:31Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-02T12:40:37Z",
+   "last_attempt": "2026-12-02T15:40:31Z",
    "series_errors": 0,
    "lakes": 20,
    "current": 15,
@@ -57,17 +57,19 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-02T14:40:37Z",
+ "generated_at": "2026-12-02T15:40:31Z",
  "lakes_total": 233,
  "lakes_current": 228,
  "lakes_delayed": 5,
  "lakes_unknown": 0,
  "pages_built": null,
- "build_id": "4d3197a",
- "lake_notes": {},
+ "build_id": "d36164d",
+ "lake_notes": {
+  "blue-mesa-reservoir-co": "primary rise 78: RemoteDisconnected: Remote end closed connection without response (https://data.usbr.gov/rise/api/catalog-item/78)"
+ },
  "held": {},
  "alerts": [
-  "datum-mismatch: addicks-reservoir-tx twdb 76.38 ft (2026-12-02) vs USGS-08073000 69.77 ft (2026-12-02T14:15:00Z): intraday hidden"
+  "datum-mismatch: addicks-reservoir-tx twdb 76.38 ft (2026-12-02) vs USGS-08073000 69.81 ft (2026-12-02T15:15:00Z): intraday hidden"
  ],
  "last_daily": "2026-12-02"
 }
