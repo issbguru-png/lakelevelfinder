@@ -2,10 +2,10 @@
  "sources": {
   "twdb": {
    "ok": true,
-   "last_success": "2026-12-02T15:40:31Z",
+   "last_success": "2026-12-02T18:40:31Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-02T15:40:31Z",
+   "last_attempt": "2026-12-02T18:40:31Z",
    "series_errors": 0,
    "lakes": 123,
    "current": 123,
@@ -14,18 +14,18 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-02T17:40:32Z",
+   "last_success": "2026-12-02T18:40:31Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-02T17:40:32Z",
+   "last_attempt": "2026-12-02T18:40:31Z",
    "series_errors": 0
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-02T17:40:32Z",
+   "last_success": "2026-12-02T18:40:31Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-02T17:40:32Z",
+   "last_attempt": "2026-12-02T18:40:31Z",
    "series_errors": 0,
    "lakes": 73,
    "current": 73,
@@ -46,26 +46,28 @@
   },
   "cdec": {
    "ok": true,
-   "last_success": "2026-12-02T15:40:31Z",
+   "last_success": "2026-12-02T18:40:31Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-02T15:40:31Z",
+   "last_attempt": "2026-12-02T18:40:31Z",
    "series_errors": 0,
    "lakes": 20,
-   "current": 15,
-   "delayed": 5,
+   "current": 16,
+   "delayed": 4,
    "unknown": 0
   }
  },
- "generated_at": "2026-12-02T17:40:32Z",
+ "generated_at": "2026-12-02T18:40:31Z",
  "lakes_total": 233,
- "lakes_current": 228,
- "lakes_delayed": 5,
+ "lakes_current": 229,
+ "lakes_delayed": 4,
  "lakes_unknown": 0,
  "pages_built": null,
- "build_id": "702c28d",
+ "build_id": "413438e",
  "lake_notes": {},
  "held": {},
- "alerts": [],
+ "alerts": [
+  "datum-mismatch: eagle-mountain-lake-tx twdb 642.94 ft (2026-12-02) vs USGS-08045000 644.38 ft (2026-12-02T18:00:00Z): intraday hidden"
+ ],
  "last_daily": "2026-12-02"
 }
