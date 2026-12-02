@@ -1,6 +1,4 @@
 {
- "generated_at": "2026-12-02T18:40:31Z",
- "alerts": [
-  "datum-mismatch: eagle-mountain-lake-tx twdb 642.94 ft (2026-12-02) vs USGS-08045000 644.38 ft (2026-12-02T18:00:00Z): intraday hidden"
- ]
+ "generated_at": "2026-12-02T19:40:35Z",
+ "alerts": []
 }
