@@ -1,7 +1,7 @@
 {
  "period_start": "1987-10-02",
- "period_end": "2026-11-30",
- "n_days": 14102,
+ "period_end": "2026-12-02",
+ "n_days": 14104,
  "has_history": true,
  "backfilled_days": 14094,
  "records_from": null,
@@ -18,15 +18,15 @@
   "date": "2026-06-25"
  },
  "year_low": {
-  "elev_ft": 334.22,
-  "date": "2026-11-30"
+  "elev_ft": 334.2,
+  "date": "2026-12-01"
  },
  "same_day_last_year": {
-  "elev_ft": 336.32,
-  "date": "2025-11-30"
+  "elev_ft": 336.31,
+  "date": "2025-12-02"
  },
  "median_this_date": {
-  "elev_ft": 336.38,
+  "elev_ft": 336.36,
   "years": 40,
   "first_year": 1987,
   "last_year": 2026
@@ -387,19 +387,13 @@
    "year": 2026,
    "high": 336.86,
    "high_date": "2026-06-25",
-   "low": 334.22,
-   "low_date": "2026-11-30",
-   "n": 334,
+   "low": 334.2,
+   "low_date": "2026-12-01",
+   "n": 336,
    "partial": false
   }
  ],
  "monthly": [
-  {
-   "year": 2021,
-   "month": 12,
-   "avg": 335.92,
-   "n": 31
-  },
   {
    "year": 2022,
    "month": 1,
@@ -753,23 +747,15 @@
    "month": 11,
    "avg": 334.4,
    "n": 30
+  },
+  {
+   "year": 2026,
+   "month": 12,
+   "avg": 334.2,
+   "n": 2
   }
  ],
  "last_14": [
-  {
-   "date": "2026-11-17",
-   "elev_ft": 334.36,
-   "pct_full": 86.0,
-   "storage_af": 176199,
-   "change_ft": -0.01
-  },
-  {
-   "date": "2026-11-18",
-   "elev_ft": 334.35,
-   "pct_full": 86.0,
-   "storage_af": 176116,
-   "change_ft": -0.01
-  },
   {
    "date": "2026-11-19",
    "elev_ft": 334.35,
@@ -853,17 +839,23 @@
    "pct_full": 85.4,
    "storage_af": 175041,
    "change_ft": -0.04
+  },
+  {
+   "date": "2026-12-01",
+   "elev_ft": 334.2,
+   "pct_full": 85.3,
+   "storage_af": 174876,
+   "change_ft": -0.02
+  },
+  {
+   "date": "2026-12-02",
+   "elev_ft": 334.2,
+   "pct_full": 85.3,
+   "storage_af": 174876,
+   "change_ft": 0.0
   }
  ],
  "spark_30": [
-  {
-   "date": "2026-11-01",
-   "elev_ft": 334.56
-  },
-  {
-   "date": "2026-11-02",
-   "elev_ft": 334.56
-  },
   {
    "date": "2026-11-03",
    "elev_ft": 334.56
@@ -975,6 +967,14 @@
   {
    "date": "2026-11-30",
    "elev_ft": 334.22
+  },
+  {
+   "date": "2026-12-01",
+   "elev_ft": 334.2
+  },
+  {
+   "date": "2026-12-02",
+   "elev_ft": 334.2
   }
  ],
  "gaps": [],
