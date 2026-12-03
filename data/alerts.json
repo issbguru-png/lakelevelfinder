@@ -1,4 +1,6 @@
 {
- "generated_at": "2026-12-03T13:40:35Z",
- "alerts": []
+ "generated_at": "2026-12-03T14:40:33Z",
+ "alerts": [
+  "datum-mismatch: addicks-reservoir-tx twdb 76.38 ft (2026-12-03) vs USGS-08073000 69.85 ft (2026-12-03T14:15:00Z): intraday hidden"
+ ]
 }

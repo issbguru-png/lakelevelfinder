@@ -14,19 +14,19 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-03T13:40:35Z",
+   "last_success": "2026-12-03T14:40:33Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-03T13:40:35Z",
+   "last_attempt": "2026-12-03T14:40:33Z",
    "series_errors": 0
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-03T13:40:35Z",
+   "last_success": "2026-12-03T14:40:33Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-03T13:40:35Z",
-   "series_errors": 4,
+   "last_attempt": "2026-12-03T14:40:33Z",
+   "series_errors": 0,
    "lakes": 73,
    "current": 70,
    "delayed": 3,
@@ -57,20 +57,17 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-03T13:40:35Z",
+ "generated_at": "2026-12-03T14:40:33Z",
  "lakes_total": 233,
  "lakes_current": 225,
  "lakes_delayed": 8,
  "lakes_unknown": 0,
  "pages_built": null,
- "build_id": "59e54d5",
- "lake_notes": {
-  "allegheny-reservoir-pa": "primary cwms LRP:Kinzua-Lake.Elev.Inst.1Hour.0.OBS: URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (https://cwms-data.usace.army.mil/cwms-data/timeseries?office=LRP&name=Kinzua-Lake.Elev.Inst.1Hour.0.OBS&begin=2026-11-25T13%3A40%3A35Z&end=2026-12-03T13%3A40%3A35Z&unit=EN)",
-  "arkabutla-lake-ms": "primary cwms MVK:Arkabutla Lake.Elev.Inst.1Hour.0.DCP-rev: URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (https://cwms-data.usace.army.mil/cwms-data/timeseries?office=MVK&name=Arkabutla+Lake.Elev.Inst.1Hour.0.DCP-rev&begin=2026-11-25T13%3A40%3A35Z&end=2026-12-03T13%3A40%3A35Z&unit=EN)",
-  "atwood-lake-oh": "primary cwms LRH:Atwood-Lake.Elev.Inst.15Minutes.0.OBS: URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (https://cwms-data.usace.army.mil/cwms-data/timeseries?office=LRH&name=Atwood-Lake.Elev.Inst.15Minutes.0.OBS&begin=2026-11-25T13%3A40%3A35Z&end=2026-12-03T13%3A40%3A35Z&unit=EN)",
-  "barren-river-lake-ky": "primary cwms LRL:Barren.Elev.Inst.1Hour.0.lrldlb-comp: URLError: <urlopen error [Errno -3] Temporary failure in name resolution> (https://cwms-data.usace.army.mil/cwms-data/timeseries?office=LRL&name=Barren.Elev.Inst.1Hour.0.lrldlb-comp&begin=2026-11-25T13%3A40%3A35Z&end=2026-12-03T13%3A40%3A35Z&unit=EN)"
- },
+ "build_id": "c2da23b",
+ "lake_notes": {},
  "held": {},
- "alerts": [],
+ "alerts": [
+  "datum-mismatch: addicks-reservoir-tx twdb 76.38 ft (2026-12-03) vs USGS-08073000 69.85 ft (2026-12-03T14:15:00Z): intraday hidden"
+ ],
  "last_daily": "2026-12-03"
 }
