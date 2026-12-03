@@ -2,10 +2,10 @@
  "sources": {
   "twdb": {
    "ok": true,
-   "last_success": "2026-12-03T16:25:43Z",
+   "last_success": "2026-12-03T19:30:36Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-03T16:25:43Z",
+   "last_attempt": "2026-12-03T19:30:36Z",
    "series_errors": 0,
    "lakes": 123,
    "current": 123,
@@ -14,22 +14,22 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-03T18:30:31Z",
+   "last_success": "2026-12-03T19:30:36Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-03T18:30:31Z",
+   "last_attempt": "2026-12-03T19:30:36Z",
    "series_errors": 0
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-03T18:30:31Z",
+   "last_success": "2026-12-03T19:30:36Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-03T18:30:31Z",
+   "last_attempt": "2026-12-03T19:30:36Z",
    "series_errors": 0,
    "lakes": 73,
-   "current": 73,
-   "delayed": 0,
+   "current": 72,
+   "delayed": 1,
    "unknown": 0
   },
   "rise": {
@@ -57,21 +57,17 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-03T18:30:31Z",
+ "generated_at": "2026-12-03T19:30:36Z",
  "lakes_total": 233,
- "lakes_current": 228,
- "lakes_delayed": 5,
+ "lakes_current": 227,
+ "lakes_delayed": 6,
  "lakes_unknown": 0,
  "pages_built": null,
- "build_id": "6f57988",
- "lake_notes": {
-  "don-pedro-reservoir-ca": "primary cdec: reject: timestamp 2026-12-01 older than the accepted 2026-12-02",
-  "lake-mcclure-ca": "primary cdec: reject: timestamp 2026-12-01 older than the accepted 2026-12-02"
- },
+ "build_id": "ae6a070",
+ "lake_notes": {},
  "held": {},
  "alerts": [
-  "range-reject: don-pedro-reservoir-ca primary cdec DNP: timestamp 2026-12-01 older than the accepted 2026-12-02",
-  "range-reject: lake-mcclure-ca primary cdec EXC: timestamp 2026-12-01 older than the accepted 2026-12-02"
+  "datum-mismatch: addicks-reservoir-tx twdb 76.38 ft (2026-12-03) vs USGS-08073000 71.49 ft (2026-12-03T19:00:00Z): intraday hidden"
  ],
  "last_daily": "2026-12-03"
 }
