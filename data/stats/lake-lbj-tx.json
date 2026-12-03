@@ -26,7 +26,7 @@
   "date": "2025-12-02"
  },
  "median_this_date": {
-  "elev_ft": 824.78,
+  "elev_ft": 824.79,
   "years": 76,
   "first_year": 1951,
   "last_year": 2026
@@ -1075,7 +1075,7 @@
   {
    "year": 2026,
    "month": 12,
-   "avg": 824.78,
+   "avg": 824.8,
    "n": 2
   }
  ],
@@ -1173,10 +1173,10 @@
   },
   {
    "date": "2026-12-02",
-   "elev_ft": 824.77,
-   "pct_full": 98.7,
-   "storage_af": 130141,
-   "change_ft": -0.03
+   "elev_ft": 824.8,
+   "pct_full": 98.9,
+   "storage_af": 130333,
+   "change_ft": 0.0
   }
  ],
  "spark_30": [
@@ -1298,7 +1298,7 @@
   },
   {
    "date": "2026-12-02",
-   "elev_ft": 824.77
+   "elev_ft": 824.8
   }
  ],
  "gaps": [],

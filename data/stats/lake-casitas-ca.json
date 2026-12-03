@@ -1,7 +1,7 @@
 {
  "period_start": "2021-10-01",
- "period_end": "2026-11-29",
- "n_days": 1755,
+ "period_end": "2026-12-01",
+ "n_days": 1756,
  "has_history": true,
  "backfilled_days": 1740,
  "records_from": null,
@@ -23,10 +23,10 @@
  },
  "same_day_last_year": {
   "elev_ft": 559.23,
-  "date": "2025-11-29"
+  "date": "2025-12-01"
  },
  "median_this_date": {
-  "elev_ft": 548.85,
+  "elev_ft": 548.83,
   "years": 6,
   "first_year": 2021,
   "last_year": 2026
@@ -83,17 +83,11 @@
    "high_date": "2026-02-21",
    "low": 561.97,
    "low_date": "2026-11-12",
-   "n": 326,
+   "n": 327,
    "partial": false
   }
  ],
  "monthly": [
-  {
-   "year": 2021,
-   "month": 12,
-   "avg": 486.07,
-   "n": 31
-  },
   {
    "year": 2022,
    "month": 1,
@@ -447,23 +441,15 @@
    "month": 11,
    "avg": 562.1,
    "n": 29
+  },
+  {
+   "year": 2026,
+   "month": 12,
+   "avg": 563.11,
+   "n": 1
   }
  ],
  "last_14": [
-  {
-   "date": "2026-11-16",
-   "elev_ft": 562.0,
-   "pct_full": null,
-   "storage_af": 224646,
-   "change_ft": -0.01
-  },
-  {
-   "date": "2026-11-17",
-   "elev_ft": 561.99,
-   "pct_full": null,
-   "storage_af": 224620,
-   "change_ft": -0.01
-  },
   {
    "date": "2026-11-18",
    "elev_ft": 561.97,
@@ -547,17 +533,23 @@
    "pct_full": null,
    "storage_af": 225084,
    "change_ft": -0.01
+  },
+  {
+   "date": "2026-11-30",
+   "elev_ft": null,
+   "pct_full": null,
+   "storage_af": null,
+   "change_ft": null
+  },
+  {
+   "date": "2026-12-01",
+   "elev_ft": 563.11,
+   "pct_full": null,
+   "storage_af": 227512,
+   "change_ft": null
   }
  ],
  "spark_30": [
-  {
-   "date": "2026-10-31",
-   "elev_ft": 562.16
-  },
-  {
-   "date": "2026-11-01",
-   "elev_ft": 562.15
-  },
   {
    "date": "2026-11-02",
    "elev_ft": 562.13
@@ -669,6 +661,14 @@
   {
    "date": "2026-11-29",
    "elev_ft": 562.17
+  },
+  {
+   "date": "2026-11-30",
+   "elev_ft": null
+  },
+  {
+   "date": "2026-12-01",
+   "elev_ft": 563.11
   }
  ],
  "gaps": [
@@ -699,6 +699,10 @@
   [
    "2026-10-14",
    "2026-10-14"
+  ],
+  [
+   "2026-11-30",
+   "2026-11-30"
   ]
  ],
  "lake_id": "lake-casitas-ca"
