@@ -1903,9 +1903,10 @@ class Site:
                 lead = (f'{len(members)} reservoirs we track, run as one system. {E(s.get("combined_note", ""))} Together '
                         f'{E(self.combined_label(s))} hold <b>{nums["pct"]:.1f}%</b> of their combined conservation capacity, '
                         f'from readings for {E(when)}.')
-        else:
-            lead = ('A combined figure is shown only when every reservoir in the system has a current reading with storage data. '
-                    'One or more is missing right now; the cards below show each lake.')
+        else:   # no combined figure: answer "how low is it right now" with each reservoir's dated level
+            lines = [self.system_member_line(v) for v in cur]
+            lead = (" ".join(lines) + " " if lines else "") + (
+                'A combined storage figure appears when every reservoir here has a current reading with storage data.')
         aside.append(self.hub_bands(views, f"Where the {len(cur)} reservoirs stand today", 4))
         kicker = f'{self.ico("layers")}Reservoir system' + (" · " + self.a(f'/operator/{op["slug"]}/', op.get("short") or op["name"]) if op else "")
         jump = [("members", "Reservoirs")]
@@ -1915,7 +1916,7 @@ class Site:
         intro = self.fragment("systems", slug)
         if intro:
             jump.append(("about", "About the system"))
-        head = self.hub_head(f"{E(s['name'])} water levels", kicker, lead, aside, jump)
+        head = self.hub_head(E(s.get("h1") or f"{s['name']} water levels"), kicker, lead, aside, jump)
         parts = [head]
         cards = "".join(self.hub_card(lk) for lk in members)
         parts.append(self.sec("members", "drop", "Reservoirs in this system", "Each reservoir’s latest level with its reading date and last 30 days.",
@@ -1933,6 +1934,10 @@ class Site:
         sts = sorted({st for lk in members for st in (lk.get("states") or [lk.get("state")]) if st in self.states}, key=lambda c: self.states[c]["name"])
         if sts:
             foot.append("More lake levels: " + ", ".join(self.a(self.state_url(c), self.states[c]["name"]) for c in sts))
+        graph = []
+        qa = self.system_faq(views)
+        if qa:
+            parts.append(self.sec("faq", "help", "Questions", "", f'<div class="hb-fq">{self.faq_html(qa, graph)}</div>'))
         if foot:
             parts.append(f'<p class="hb-src small">{" · ".join(foot)}</p>')
         body = "{{sprite}}" + self.crumbs_html(crumbs) + "".join(parts)
@@ -1942,10 +1947,42 @@ class Site:
         else:   # promise combined storage only when the page shows it
             title = f"{s.get('title_name') or s['name']} Water Levels Today | {BRAND}"
             title = title if len(title) <= 65 else f"{s.get('title_name') or s['name']} Water Levels Today"
-        self.write(url, title,
-                   f"Combined storage and percent full for the {s['name']}, with each reservoir's level and reading date.",
+        desc = (f"Combined storage and percent full for the {s['name']}, with each reservoir's level and reading date." if nums else
+                f"{s.get('title_name') or s['name']} water levels today: each reservoir's level in feet, distance from full pool "
+                f"and reading date, with charts and history.")
+        self.write(url, title, desc if len(desc) <= 160 else desc[:157].rsplit(" ", 1)[0] + "…",
                    self.hub_with_sprite(body), crumbs=crumbs, lastmod=self.lastmod_of(members), group="hubs", kind="hub",
-                   body_class='class="pg-hub"', css="hub")
+                   graph=graph, body_class='class="pg-hub"', css="hub")
+
+    @staticmethod
+    def dam_names(lk):
+        return [a for a in (lk.get("aliases") or []) if a.rstrip().endswith("Dam")]
+
+    def system_member_line(self, v):
+        """'Lake Mead (Hoover Dam) is at 1,041.33 ft, 187.67 ft below full pool, for Nov 22.' (dated, agency's value)."""
+        lk = v["lk"]
+        dams = self.dam_names(lk)
+        name = self.a(self.lake_url(lk), lk["name"]) + (f" ({E(' and '.join(dams))})" if dams else "")
+        vs = f", {E(self.vs_words(v))}" if v["vs"] is not None and v["pool"] is not None else ""
+        when = f' for <time datetime="{v["time_attr"]}">{E(d_short(v["rdate"]))}</time>' if v.get("rdate") else ""
+        return f'{name} is at <b>{num(v["elev"])} ft</b>{vs}{when}.'
+
+    def system_faq(self, views):
+        """Questions people ask about the system's reservoirs and their dams, answered with each dated reading."""
+        qa = []
+        for v in views:
+            lk = v["lk"]
+            if v["fresh"] == "unknown" or v["elev"] is None:
+                continue
+            agency = E(v["src"].get("agency", v["short"]))
+            a = (f"{num(v['elev'])} ft {'(daily average) ' if v['kind'] == 'daily_average' else ''}for {E(v['when_long'])}"
+                 + (f", {E(self.vs_words(v))} ({pool_txt(v['pool'])} ft)" if v["vs"] is not None and v["pool"] is not None else "")
+                 + (f", {pct_txt(v['pct'])} full" if v["pct"] is not None else "") + f", according to the {agency}.")
+            qa.append((f"How low is {lk['name']} right now?", a))
+            for dam in self.dam_names(lk):
+                qa.append((f"What is the water level at {dam} today?",
+                           f"{E(dam)} forms {E(lk['name'])}, so its water level is the lake level: {a}"))
+        return qa
 
     def system_chart(self, s, members):
         ids = self.combined_ids(s)
@@ -3188,9 +3225,47 @@ class Site:
             red += ["/lake/:id /lake/:id/ 301", "/lake/:id/history /lake/:id/history/ 301"]
         else:
             red += [f"{p[:-1]} {p} 301" for p in dirs]
+        red += self.alias_redirects(set(dirs), limit=1990 - len(red) - 2)
+        red.append("/lakes/* /lake/:splat 301")       # /lakes/medina-lake/ -> /lake/medina-lake/ -> alias -> real page
         red.append("/*/index.html /:splat/ 301")
         (self.dist / "_redirects").write_text("\n".join(red) + "\n", encoding="utf-8")
         _ = lake_dirs
+
+    @staticmethod
+    def url_slug(text):
+        t = re.sub(r"[’'.]", "", text.lower())
+        return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
+
+    def alias_redirects(self, built, limit):
+        """301s from the lake URLs people (and AI assistants) guess to the real page: the id without its state
+        (/lake/thurmond-lake/), the lake's other names and its search name (/lakes/... is sent here by a splat rule). A guess that would
+        match two lakes, or a page that exists, is skipped. Static rules only, inside Cloudflare's 2,000-rule limit."""
+        want = {}      # alias path -> target, None when ambiguous
+        for lk in self.live + self.profiles:
+            target = self.lake_url(lk)
+            if target not in built:
+                continue
+            lid = lk["id"]
+            slugs = {lid, re.sub(r"-[a-z]{2}$", "", lid), self.url_slug(lk["name"])}
+            slugs |= {self.url_slug(a) for a in (lk.get("aliases") or []) if not a.rstrip().endswith("Dam")}
+            tn = (self.search_names.get(lid) or {}).get("title_name")
+            if tn:
+                slugs.add(self.url_slug(re.sub(r"\s*\(.*?\)", "", tn)))
+            for sl in slugs:
+                if not sl:
+                    continue
+                for path in (f"/lake/{sl}/",):
+                    if path == target or path in built:
+                        continue
+                    if path in want and want[path] != target:
+                        want[path] = None
+                    else:
+                        want[path] = target
+        rules = []
+        for path, target in sorted(want.items()):
+            if target:
+                rules += [f"{path[:-1]} {target} 301", f"{path} {target} 301"]
+        return rules[:max(0, limit)]
 
     def footer(self):
         """Site footer, the same on every page: brand and disclaimer, link columns, a compact state grid, data credits."""

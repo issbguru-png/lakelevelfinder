@@ -61,6 +61,12 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      # Once a day (the run that lands in the 15:00 UTC hour): tell IndexNow which pages changed in the last 48 h.
+      # Never fails the run.
+      - name: IndexNow ping
+        if: ${{ vars.DEPLOY == 'true' }}
+        run: |
+          if [ "$(date -u +%H)" = "15" ]; then python3 tools/indexnow.py || true; else echo "not the daily ping hour"; fi
       - if: failure()
         run: python3 pipeline/notify.py --workflow-failed
         env: { GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
