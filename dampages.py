@@ -101,6 +101,59 @@ def summary_sentence(name, mw, date_txt):
     return txt
 
 
+def day_chips(mw):
+    """Compact facts for one posted day: hours of generation, peak and when, base output, pumping."""
+    s = day_summary(mw)
+    if not s["hours"]:
+        return '<p class="sc__c"><span class="chip chip--off">No generation scheduled</span></p>'
+    peak_h = max(range(24), key=lambda h: mw[h] or 0)
+    hrs = s["above"] if s["base"] else s["hours"]
+    out = [f'<span class="chip chip--on">{hrs} h of {"larger releases" if s["base"] else "generation"}</span>',
+           f'<span class="chip chip--ghost">Peak {s["peak"]:,.0f} MW at {hour_label(peak_h)}</span>']
+    if s["runs"]:
+        out.append(f'<span class="chip chip--ghost">{E("; ".join(span_text(r) for r in s["runs"][:3]))}</span>')
+    if s["base"]:
+        out.append(f'<span class="chip chip--ghost">Base {s["base"]:,.0f} MW all day</span>')
+    if s["pump_hours"]:
+        out.append(f'<span class="chip chip--pump">{s["pump_hours"]} h pumping back</span>')
+    return '<p class="sc__c">' + "".join(out) + "</p>"
+
+
+def timeline(mw, day, mini=False, cap=None):
+    """24 bars (one per local hour, midnight to midnight). Height = MW against the larger of the day's peak and the
+    plant capacity; class = on (above the day's base), base, pump or empty. site.js marks the current hour."""
+    base = day_base(mw)
+    top = max([abs(v) for v in mw if v] + [cap or 0] + [1])
+    cells = []
+    for h, v in enumerate(mw):
+        if v is None or v == 0:
+            cls, hh = "", 0
+        elif v < 0:
+            cls, hh = " tl__c--pump", abs(v) / top
+        elif base and v <= base:
+            cls, hh = " tl__c--base", v / top
+        else:
+            cls, hh = " tl__c--on", v / top
+        tip = f"{hour_label(h)}: " + ("no generation" if not v else (f"{abs(v):,.0f} MW pumping" if v < 0 else f"{v:,.0f} MW"))
+        cells.append(f'<span class="tl__c{cls}" data-h="{h}" title="{E(tip)}"><i class="tl__b" style="--h:{hh:.3f}"></i></span>')
+    s = day_summary(mw)
+    label = (f"Generation by hour on {day:%A, %B} {day.day}: " + (f"{s['hours']} hours, peak {s['peak']:,.0f} MW" if s["hours"] else "none"))
+    ticks = "" if mini else '<div class="tl__x" aria-hidden="true">' + "".join(f"<span>{t}</span>" for t in ("12a", "3a", "6a", "9a", "12p", "3p", "6p", "9p")) + "</div>"
+    return (f'<div class="tl{" tl--mini" if mini else ""}" data-day="{day.isoformat()}" role="img" aria-label="{E(label)}">'
+            f'<div class="tl__g">{"".join(cells)}</div>{ticks}</div>')
+
+
+def range_bar(now, typ, unit="cfs"):
+    """Today's value against the usual band (25th to 75th percentile for the date)."""
+    p25, p50, p75 = typ
+    hi = max(now * 1.15, p75 * 1.6, 1)
+    pos = lambda x: max(0.0, min(100.0, x / hi * 100))
+    return (f'<div class="rb" role="img" aria-label="{now:,.0f} {unit} now; usually {p25:,.0f} to {p75:,.0f} {unit} for this date">'
+            f'<div class="rb__t"><span class="rb__u" style="left:{pos(p25):.1f}%;width:{max(1.5, pos(p75) - pos(p25)):.1f}%"></span>'
+            f'<span class="rb__m" style="left:{pos(now):.1f}%"></span></div>'
+            f'<div class="rb__l"><span>Usual for the date: <b>{p25:,.0f}–{p75:,.0f}</b> {unit}</span><span>Now <b>{now:,.0f}</b></span></div></div>')
+
+
 class DamPages:
     """Mixed into build.Site."""
 
@@ -200,21 +253,64 @@ class DamPages:
                 f'{E(d["name"])} generation schedule for {E(f"{day:%A, %B} {day.day}")}, {E(tzname)}</caption>'
                 f'<thead><tr>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>')
 
-    def gauge_block(self, d, gr, tz):
+    def flow_typical(self, site, when, tzname):
+        """(p25, p50, p75) cfs for the local calendar day of `when`, from data/ref/flow_stats.json, or None."""
+        st = (getattr(self, "flow_stats", None) or {}).get(site)
+        if not st:
+            return None
+        loc = when.astimezone(ZoneInfo(tzname)).date()
+        i = (dt.date(2024, loc.month, loc.day) - dt.date(2024, 1, 1)).days
+        vals = (st["p25"][i], st["p50"][i], st["p75"][i])
+        return vals if all(v is not None for v in vals) else None
+
+    def gauge_side(self, d, gr, tz):
+        """Side card: what the river below the dam is doing now, against the usual range for the date."""
         if not gr:
             return ""
         t = gr["at"].astimezone(tz)
         when = f'<time datetime="{gr["at"].strftime("%Y-%m-%dT%H:%M:%SZ")}">{t.strftime("%I:%M %p").lstrip("0")} {t.tzname()}, {t:%a, %b} {t.day}</time>'
-        tiles = [("River flow", f'{gr["cfs"]:,.0f}', "cfs")]
-        if gr.get("stage_ft") is not None:
-            tiles.append(("Gauge height", f'{gr["stage_ft"]:,.2f}', "ft"))
+        m = [("River flow", f'{gr["cfs"]:,.0f}', "cfs")]
         if gr.get("temp_c") is not None:
-            tiles.append(("Water temperature", f'{gr["temp_c"] * 9 / 5 + 32:,.0f}', f'°F ({gr["temp_c"]:.1f} °C)'))
-        ti = "".join(f'<li class="ti"><span class="ti__k">{E(k)}</span><span class="ti__v">{E(v)} <small>{E(u)}</small></span></li>'
-                     for k, v, u in tiles)
-        stale = (' <strong class="warn-t">This reading may be out of date.</strong>' if gr["stale"] else "")
-        return (f'<ul class="tiles tiles--g">{ti}</ul><p class="small muted">USGS gauge {self.ext("https://waterdata.usgs.gov/monitoring-location/" + gr["site"].replace("USGS-", "") + "/", gr["name"], "ext src-link")}'
-                f', reading at {when} (provisional).{stale} The gauge shows the water actually in the river; the schedule shows what is planned.</p>')
+            m.append(("Water", f'{gr["temp_c"] * 9 / 5 + 32:,.0f}', "°F"))
+        if gr.get("stage_ft") is not None:
+            m.append(("Gauge height", f'{gr["stage_ft"]:,.2f}', "ft"))
+        tiles = "".join(f'<li><span class="wk">{E(k)}</span><span class="wv">{E(v)}<small>{E(u)}</small></span></li>' for k, v, u in m)
+        typ = self.flow_typical(gr["site"], gr["at"], self.dam_tz(d))
+        rb = range_bar(gr["cfs"], typ) if typ else ""
+        stale = ' <strong class="warn-t">May be out of date.</strong>' if gr["stale"] else ""
+        return (f'<div class="wx-side"><h2>{self.ico("drop")}Below the dam now</h2><ul class="wx-m">{tiles}</ul>{rb}'
+                f'<p class="wx-note">USGS gauge {self.ext("https://waterdata.usgs.gov/monitoring-location/" + gr["site"].replace("USGS-", "") + "/", gr["name"], "ext src-link")}'
+                f', {when}, provisional.{stale} The gauge shows the water in the river now; the schedule is the plan.</p></div>')
+
+    def day_card(self, d, day, mw, lab, info, tzlab):
+        """One day: summary, the 24-hour timeline and the numbers in a collapsed table."""
+        return (f'<div class="wx-day"><h3>{E(lab)}<small>{E(f"{day:%A, %B} {day.day}")} · {E(tzlab)}</small></h3>'
+                f'{day_chips(mw)}{timeline(mw, day, cap=self.dam_cap(d))}'
+                f'<details class="wx-more"><summary>Hour-by-hour numbers</summary>{self.sched_table(d, day, mw, tzlab, "t-" + day.isoformat())}</details></div>')
+
+    def dam_cap(self, d):
+        p = (self.dam_sched.get(d["id"]) or {}).get("plant") or {}
+        return p.get("capacity_mw")
+
+    def dam_card(self, d, show_flow=True):
+        """Card for lists: name, river, today's status (filled in the browser) and a mini timeline."""
+        today, mw_t, _ = self.dam_today(d)
+        tzn = self.dam_tz(d)
+        data = json.dumps({"tz": tzn, "d": today.isoformat(), "m": mw_t}, separators=(",", ":"))
+        gr = self.gauge_reading(d) if show_flow else None
+        st = self.states.get(d["state"], {}).get("name", d["state"])
+        if mw_t is None:
+            chip, mini = '<span class="chip chip--ghost">Today not posted yet</span>', ""
+        else:
+            s = day_summary(mw_t)
+            static = ("No generation today" if not s["hours"] else
+                      (f'{s["above"]} h above base today' if s["base"] else f'{s["hours"]} h today, peak {s["peak"]:,.0f} MW'))
+            chip, mini = f'<span class="chip chip--ghost" data-dchip>{E(static)}</span>', timeline(mw_t, today, mini=True, cap=self.dam_cap(d))
+        tags = " ".join([d["state"]] + [x for x in d.get("states", []) if x != d["state"]])
+        return (f'<li class="sc dcard" data-tags="{E(tags)}" data-text="{E((d["name"] + " " + d["river"] + " " + st + " " + " ".join(d.get("also") or [])).lower())}" '
+                f"data-dsched='{E(data)}'><h3 class=\"sc__h\">{self.a(dam_url(d), d['name'])}</h3>"
+                f'<p class="sc__m">{E(d["river"])} · {E(st)}</p>{mini}<div class="sc__c">{chip}'
+                + (f'<span class="chip chip--ghost">Below: {gr["cfs"]:,.0f} cfs</span>' if gr else "") + "</div></li>")
 
     def dam_lake_card(self, d):
         lk = self.lake_by_id.get(d.get("lake_id") or "")
@@ -284,6 +380,7 @@ class DamPages:
         days = self.dam_days(d)
         gr = self.gauge_reading(d)
         rec = self.dam_sched.get(d["id"]) or {}
+        plant = rec.get("plant") or {}
         river_short = d["river"].replace(" River", "").split(" (")[0]
         title = f"{name} Generation Schedule Today ({river_short})"
         if len(title) > 65:
@@ -291,48 +388,60 @@ class DamPages:
         if len(title) + len(" | " + self.brand) <= 65:
             title += " | " + self.brand
         desc = (f"{name} generation schedule for today and tomorrow, hour by hour: megawatts"
-                + (", approximate release" if (rec.get("plant") or {}).get("full_cfs") else "")
+                + (", approximate release" if plant.get("full_cfs") else "")
                 + (" and the USGS river flow below the dam" if d.get("gauge") else "") + ". Updated every hour.")
         if len(desc) > 160:
             desc = f"{name} generation schedule for today and tomorrow, hour by hour, with the date of each schedule. Updated every hour."
         crumbs = [("Home", "/"), ("Dam release schedules", HUB), (name, url)]
         sections, toc = [], []
 
-        def sec(sid, icon, h, sub, inner):
+        def sec(sid, icon, h, sub, inner, label=None):
             if inner:
                 sections.append(self.sec(sid, icon, h, sub, inner))
-                toc.append((sid, re.sub(r"<[^>]+>", "", h)))
+                toc.append((sid, label or re.sub(r"<[^>]+>", "", h)))
 
-        # top panel: static summary (dated), browser fills the "now" line
+        # facts row
+        facts = [("map", f"<b>{E(d['river'])}</b>"), ("loc", E(", ".join(self.states.get(x, {}).get("name", x) for x in d["states"])))]
+        if plant.get("units") and plant.get("capacity_mw"):
+            facts.append(("bars", f"{plant['units']} unit{'s' if plant['units'] != 1 else ''} · {plant['capacity_mw']:,.0f} MW"))
+        if plant.get("full_cfs"):
+            facts.append(("drop", f"Full power ≈ {plant['full_cfs']:,.0f} cfs"))
+        facts.append(("clock", E(tzlab)))
+        facts_html = '<ul class="wx-facts">' + "".join(f"<li>{self.ico(i)}{t}</li>" for i, t in facts) + "</ul>"
+        # hero
         if mw_t is not None:
-            lead = f'<p class="dlead">{summary_sentence(name, mw_t, f"{today:%A, %B} {today.day}")}</p>'
+            foot = summary_sentence(name, mw_t, f"{today:%A, %B} {today.day}")
         elif days:
-            last_day, last_mw = days[-1]
-            lead = (f'<p class="dlead">{E(info["short"])} has not posted a schedule for {E(f"{today:%A, %B} {today.day}")} yet. '
-                    f'The latest posted day is {E(f"{last_day:%A, %B} {last_day.day}")}.</p>')
+            ld = days[-1][0]
+            foot = (f'{E(info["short"])} has not posted {E(f"{today:%A, %B} {today.day}")} yet; the latest posted day is '
+                    f'{E(f"{ld:%A, %B} {ld.day}")}.')
         else:
-            lead = (f'<p class="dlead">No recent generation schedule from {E(info["short"])} for {E(name)}. '
-                    f'This page checks every hour and shows a schedule as soon as one is posted.</p>')
-        sched_json = json.dumps({"tz": tzn, "days": {k.isoformat(): v for k, v in days}}, separators=(",", ":"))
-        sched_safe = sched_json.replace("</", "<\\/")
-        panel = (f'<section class="dpn" aria-label="Generation now"><p class="dpn__k">{self.ico("clock")}Right now at {E(short)}</p>'
-                 f'<p class="dpn__now" id="dam-now" data-tz="{E(tzn)}">Checking the schedule for your time…</p>'
-                 f'<noscript><p class="dpn__now">Find the current hour ({E(tzlab)}) in the table below.</p></noscript>'
-                 f'<p class="dpn__next" id="dam-next" hidden></p>{lead}'
-                 f'<script type="application/json" id="dam-sched">{sched_safe}</script></section>')
-        gb = self.gauge_block(d, gr, tz)
-        top = f'<div class="dtop{"" if gb else " dtop--one"}">{panel}' + (f'<div class="dgauge"><h2 class="dgh">Below the dam now</h2>{gb}</div>' if gb else "") + "</div>"
-        # schedule tables
-        for i, (day, mw) in enumerate(days):
+            foot = f'No recent schedule from {E(info["short"])} for {E(name)}. This page checks every hour.'
+        sched_json = json.dumps({"tz": tzn, "days": {k.isoformat(): v for k, v in days}}, separators=(",", ":")).replace("</", "<\\/")
+        hero_now = (f'<section class="wx-now{"" if mw_t is not None else " wx-now--na"}" aria-label="Generation now" aria-live="polite">'
+                    f'<p class="wx-k">{self.ico("clock")}Right now at {E(short)}</p>'
+                    f'<span class="wx-pill wx-pill--na" id="dam-pill">{"Schedule below" if mw_t is not None else "Not posted yet"}</span>'
+                    f'<p class="wx-big" id="dam-now">{"Find the current hour in the timeline below." if mw_t is not None else "No schedule for today yet."}</p>'
+                    f'<p class="wx-sub" id="dam-next" hidden></p><p class="wx-cd" id="dam-cd" hidden></p>'
+                    f'<p class="wx-foot">{foot}</p>'
+                    f'<script type="application/json" id="dam-sched">{sched_json}</script></section>')
+        side = self.gauge_side(d, gr, tz)
+        top = f'<div class="wx-hero{"" if side else " wx-hero--one"}">{hero_now}{side}</div>'
+        # timeline cards
+        cards = []
+        for day, mw in days:
             if day < today:
                 continue
             lab = "Today" if day == today else ("Tomorrow" if day == today + dt.timedelta(days=1) else f"{day:%A}")
-            sec(f"s-{day.isoformat()}", "cal", f"{lab}: {E(f'{day:%A, %B} {day.day}')}",
-                f"Hourly schedule as posted by {E(info['short'])}. Times are {E(tzlab)}.",
-                f'<p class="small">{summary_sentence(name, mw, f"{day:%A}")}</p>' + self.sched_table(d, day, mw, tzlab, f"t-{day.isoformat()}"))
+            cards.append(self.day_card(d, day, mw, lab, info, tzlab))
         if mw_t is not None and mw_tm is None:
-            sections.append(f'<p class="small muted dnote">Tomorrow’s schedule is not posted yet. This page checks {E(info["short"])} every hour.</p>')
-        # how to read + caution
+            cards.append(f'<p class="small muted dnote">Tomorrow’s schedule is not posted yet. This page checks {E(info["short"])} every hour.</p>')
+        key = ('<p class="tl__key"><span><i class="k-on"></i>Generating</span>'
+               + ('<span><i class="k-base"></i>Base output</span>' if any(day_base(mw) for _, mw in days) else "")
+               + ('<span><i class="k-pump"></i>Pumping back</span>' if any(v and v < 0 for _, mw in days for v in mw) else "")
+               + "<span><i></i>No generation</span><span>Bar height = MW</span></p>")
+        sec("schedule", "cal", "Release timeline", f"Hourly hydropower schedule as posted by {E(info['short'])}.", "".join(cards) + (key if cards else ""),
+            label="Timeline")
         how = ('<ul class="dlst"><li><strong>MW (megawatts)</strong> is the planned power output for that hour. Water through the turbines makes the power, '
                'so more MW means more water in the river below the dam.</li>'
                '<li><strong>0 MW</strong> means no generation is planned that hour. The river can still carry a minimum flow, leakage or water through the '
@@ -341,79 +450,72 @@ class DamPages:
                '<li><strong>Downstream delay.</strong> The rise reaches places farther down the river later. Local outfitters and the operator can tell you the usual travel time.</li>'
                + ('<li><strong>Pumping</strong> means the plant uses power to move water from the lower lake back up into the main lake.</li>'
                   if any(v and v < 0 for _, mw in days for v in mw) else "") + "</ul>")
-        sec("how-to-read", "info", "How to read the schedule", "", how)
+        sec("how-to-read", "info", "How to read the schedule", "", how, label="How to read")
         caution = (f'<div class="dwarn">{self.ico("shield")}<p><strong>Water below a dam can rise fast and with little warning.</strong> '
                    f'Schedules change without notice for weather, power demand or flood control, and horns or lights may be the only signal '
                    f'that a release is starting. Stay out of posted restricted areas, wear a life jacket and watch the water level, not just the clock. '
                    f'{self.brand} is independent and is not a government website. Do not use this page for navigation, flood or safety decisions.</p></div>')
-        sec("caution", "shield", "Before you wade, fish or float", "", caution)
-        lake = self.dam_lake_card(d)
-        sec("lake", "drop", "The lake behind the dam", "", lake)
-        # other dams nearby on the same source
+        sec("caution", "shield", "Before you wade, fish or float", "", caution, label="Before you go")
+        lk = self.lake_by_id.get(d.get("lake_id") or "")
+        if lk and self.lake_url(lk) in self.planned and lk["id"] in self.live_ids:
+            sec("lake", "gauge", "The lake behind the dam", "", f'<ul class="lkcs lkcs--nb">{self.home_card(lk, None, True)}</ul>', label="Lake level")
         sib = [o for o in self.dams if o["id"] != d["id"] and (o.get("schedule") or {}).get("source") == src]
         if sib:
-            items = "".join(f'<li>{self.a(dam_url(o), o["name"])} <span class="muted">· {E(o["river"])}, {E(o["state"])}</span></li>' for o in sib)
-            sec("more-dams", "link", f"More schedules from {E(info['short'])}", "", f'<ul class="dsib">{items}</ul>')
+            sec("more-dams", "link", f"More schedules from {E(info['short'])}", "Today’s posted schedule at each dam.",
+                '<ul class="sc-l sc-l--3">' + "".join(self.dam_card(o, show_flow=False) for o in sib) + "</ul>", label="More dams")
         graph = []
         qa = self.dam_faq(d, today, mw_t, mw_tm, gr, info)
         faq = self.faq_html(qa, graph)
         sec("questions", "help", "Questions", "", f'<div class="qs">{faq}</div>')
         fa = rec.get("fetched_at")
-        src_line = (f'<p class="small muted dsrc">Schedule source: {self.ext(info["url"], info["name"], "ext src-link")}'
-                    + (f'. Last copied <time datetime="{fa}">{dt.datetime.fromisoformat(fa.replace("Z", "+00:00")).astimezone(tz).strftime("%I:%M %p").lstrip("0")} '
-                       f'{dt.datetime.fromisoformat(fa.replace("Z", "+00:00")).astimezone(tz).tzname()}, '
-                       f'{dt.datetime.fromisoformat(fa.replace("Z", "+00:00")).astimezone(tz):%a, %b} {dt.datetime.fromisoformat(fa.replace("Z", "+00:00")).astimezone(tz).day}</time>'
-                       if fa else "") + ". The posted schedule is the source’s plan, not a measurement.</p>")
-        also = f'<p class="aka">{E(d["river"])} · {E(", ".join(self.states.get(s, {}).get("name", s) for s in d["states"]))}' + (
-            f' · also searched as {E(", ".join(d["also"]))}' if d.get("also") else "") + "</p>"
+        src_line = ""
+        if fa or info.get("url"):
+            ft = dt.datetime.fromisoformat(fa.replace("Z", "+00:00")).astimezone(tz) if fa else None
+            src_line = (f'<p class="small muted dsrc">Schedule source: {self.ext(info["url"], info["name"], "ext src-link")}'
+                        + (f'. Last copied <time datetime="{fa}">{ft.strftime("%I:%M %p").lstrip("0")} {ft.tzname()}, {ft:%a, %b} {ft.day}</time>' if ft else "")
+                        + ". The posted schedule is the source’s plan, not a measurement.</p>")
+        also = (f'<p class="aka">{E(d["river"])} · {E(", ".join(self.states.get(x, {}).get("name", x) for x in d["states"]))}'
+                + (f' · also searched as {E(", ".join(d["also"]))}' if d.get("also") else "") + "</p>")
         toc_html = "".join(f'<li><a href="#{i}">{E(t)}</a></li>' for i, t in toc)
+        jump = '<nav class="jump" aria-label="Jump to a section"><ul>' + "".join(f'<li><a href="#{i}">{E(t)}</a></li>' for i, t in toc) + "</ul></nav>"
         body = ("{{sprite}}" + self.crumbs_html(crumbs) + f'<header class="lk-head"><h1>{E(name)} generation schedule</h1>{also}</header>'
-                + top + f'<div class="layout"><div class="main-col">{"".join(sections)}{src_line}'
+                + top + facts_html + jump + f'<div class="layout"><div class="main-col">{"".join(sections)}{src_line}'
                 + f'<nav class="xl" aria-label="Related"><h2>More</h2><p class="chips-l">{self.a(HUB, "All dam release schedules")}'
-                + (self.a(self.lake_url(self.lake_by_id[d["lake_id"]]), self.lake_by_id[d["lake_id"]]["name"] + " level")
-                   if d.get("lake_id") in self.lake_by_id and self.lake_url(self.lake_by_id[d["lake_id"]]) in self.planned else "")
-                + self.a("/sources/", "Data sources") + self.a("/corrections/", "Report a problem") + "</p></nav></div>"
+                + (self.a(self.lake_url(lk), lk["name"] + " level") if lk and self.lake_url(lk) in self.planned else "")
+                + self.a("/swim/", "Swim spots") + self.a("/sources/", "Data sources") + self.a("/corrections/", "Report a problem") + "</p></nav></div>"
                 + f'<aside class="rail"><nav class="toc" aria-label="On this page"><h2>On this page</h2><ol>{toc_html}</ol></nav></aside></div>')
         graph.append({"@type": "Dam", "@id": self.site_url + url + "#dam", "name": name,
                       **({"alternateName": d["also"]} if d.get("also") else {}),
-                      "containedInPlace": [{"@type": "State", "name": self.states.get(s, {}).get("name", s)} for s in d["states"]]})
+                      "containedInPlace": [{"@type": "State", "name": self.states.get(x, {}).get("name", x)} for x in d["states"]]})
         self.write(url, title, desc, self.with_sprite(body), crumbs=crumbs, lastmod=fa, group="dams", graph=graph, kind="dam",
-                   body_class='class="pg-lake pg-dam"', css="lake", about_id=self.site_url + url + "#dam")
+                   body_class='class="pg-lake pg-dam"', css=("lake", "water"), about_id=self.site_url + url + "#dam")
 
     def dam_hub(self):
         crumbs = [("Home", "/"), ("Dam release schedules", HUB)]
-        rows = []
-        for d in sorted(self.dams, key=lambda x: (x["state"], x["name"])):
-            today, mw_t, _ = self.dam_today(d)
-            if mw_t is None:
-                st, key = '<span class="muted">Not posted yet</span>', -1
-            else:
-                s = day_summary(mw_t)
-                if not s["hours"]:
-                    st = "No generation scheduled"
-                elif s["base"]:
-                    st = (f'{s["base"]:,.0f} MW all day' + (f', more for {s["above"]} h (peak {s["peak"]:,.0f} MW)' if s["above"] else ""))
-                else:
-                    st = f'{s["hours"]} h, peak {s["peak"]:,.0f} MW'
-                key = s["above"]
-            gr = self.gauge_reading(d)
-            flow = f'{gr["cfs"]:,.0f}' if gr else "–"
-            rows.append(f'<tr><th scope="row">{self.a(dam_url(d), d["name"])}</th><td>{E(d["river"])}</td><td>{E(d["state"])}</td>'
-                        f'<td data-v="{key}">{st}</td><td data-v="{gr["cfs"] if gr else -1}">{flow}</td>'
-                        f'<td>{E(SRC_INFO.get((d.get("schedule") or {}).get("source"), {}).get("short", ""))}</td></tr>')
-        when = self.dam_gen_at
-        table = ('<div class="tw"><table class="dt dt--hub" data-sort><caption class="vh">Dam generation schedules</caption>'
-                 '<thead><tr><th scope="col">Dam</th><th scope="col">River</th><th scope="col">State</th><th scope="col">Today (as posted)</th>'
-                 '<th scope="col">Flow below (cfs)</th><th scope="col">Source</th></tr></thead><tbody>' + "".join(rows) + "</tbody></table></div>")
-        intro = ('<p>Hour-by-hour hydropower generation schedules for dams run by the U.S. Army Corps of Engineers in the South and Midwest, '
-                 'copied every hour from the agencies that post them, with the river flow at the USGS gauge below each dam where there is one. '
-                 'Anglers, paddlers and tubers use them to plan around rising water.</p>'
-                 '<p class="small muted">“Today” in the table is each dam’s own local date when this page was built'
-                 + (f' (<time datetime="{when}">{E(when[:10])}</time>)' if when else "") + '. Each dam page shows the current hour in your browser.</p>')
+        ds = sorted(self.dams, key=lambda x: (self.states.get(x["state"], {}).get("name", x["state"]), x["name"]))
+        posted = sum(1 for d in ds if self.dam_today(d)[1] is not None)
+        rivers = len({d["river"].split(" (")[0] for d in ds})
+        summary = ('<ul class="wx-sum"><li><span class="wv wv--on" id="dam-count">–</span><span class="wk">generating this hour</span></li>'
+                   f'<li><span class="wv">{len(ds)}</span><span class="wk">dams</span></li>'
+                   f'<li><span class="wv">{posted}</span><span class="wk">with today’s schedule posted</span></li>'
+                   f'<li><span class="wv">{rivers}</span><span class="wk">rivers</span></li></ul>')
+        from collections import Counter
+        cnt = Counter(d["state"] for d in ds)
+        chips = ('<div class="fbar" data-filter-for="dam-list"><input class="fbar__s" type="search" placeholder="Search a dam, river or lake" aria-label="Search dams">'
+                 '<div class="fbar__c" role="group" aria-label="Filter by state"><span class="fbar__l">State</span>'
+                 f'<button type="button" class="fchip" data-f="" aria-pressed="true">All<span class="n">{len(ds)}</span></button>'
+                 + "".join(f'<button type="button" class="fchip" data-f="{c}" aria-pressed="false">{E(self.states.get(c, {}).get("name", c))}<span class="n">{n}</span></button>'
+                           for c, n in sorted(cnt.items(), key=lambda x: self.states.get(x[0], {}).get("name", x[0])))
+                 + '</div></div>')
+        cards = '<ul class="sc-l sc-l--3" id="dam-list">' + "".join(self.dam_card(d) for d in ds) + '</ul><p class="f-empty" hidden>No dam matches that search.</p>'
+        intro = ('<p class="lead">Hour-by-hour hydropower schedules for Corps of Engineers dams in the South and Midwest, copied every hour from the agencies '
+                 'that post them, with the river flow at the USGS gauge below each dam. Anglers, paddlers and tubers use them to plan around rising water.</p>')
         srcs = "".join(f'<li>{self.ext(v["url"], v["name"])}: ' + str(sum(1 for d in self.dams if (d.get("schedule") or {}).get("source") == k))
                        + " dams</li>" for k, v in SRC_INFO.items())
         body = ("{{sprite}}" + self.crumbs_html(crumbs) + '<header class="lk-head"><h1>Dam release and generation schedules</h1></header>'
-                + intro + table
+                + intro + summary + chips + cards
+                + '<p class="tl__key"><span><i class="k-on"></i>Generating</span><span><i class="k-base"></i>Base output</span><span><i></i>No generation</span>'
+                  '<span>Each bar is one hour of today, midnight to midnight, local time</span></p>'
                 + self.sec("sources", "book", "Where the schedules come from", "", f'<ul class="dlst">{srcs}</ul>'
                            '<p class="small">TVA dams (South Holston, Norris, Cherokee and others) are not listed yet: TVA’s schedule pages '
                            'block automated reading, and we only show data we can check every hour.</p>')
@@ -423,22 +525,14 @@ class DamPages:
                    f"Today's hydropower generation schedules for {len(self.dams)} Corps of Engineers dams (Table Rock, Bull Shoals, Center Hill, "
                    f"Wolf Creek, Buford and more), hour by hour, updated every hour.",
                    self.with_sprite(body), crumbs=crumbs, lastmod=self.dam_gen_at, group="dams", kind="hub",
-                   body_class='class="pg-lake pg-dam"', css="lake")
+                   body_class='class="pg-lake pg-dam"', css=("lake", "water"))
 
     def lake_dam_block(self, lk):
-        """Short block on a lake page: today's posted schedule at its dam, linking to the dam page."""
+        """Lake page block: today's posted schedule at its dam as a card with the mini timeline (status filled in the browser)."""
         ds = [d for d in self.dams_by_lake.get(lk["id"], []) if dam_url(d) in self.planned]
         if not ds:
             return ""
-        out = []
-        for d in ds:
-            today, mw_t, _ = self.dam_today(d)
-            if mw_t is None:
-                s = "Today’s schedule is not posted yet."
-            else:
-                s = summary_sentence(d["name"], mw_t, f"{today:%A, %B} {today.day}")
-            out.append(f'<p class="small">{s} {self.a(dam_url(d), "Hourly " + d["name"] + " generation schedule", cls="more__a")}</p>')
-        return "".join(out)
+        return '<ul class="sc-l">' + "".join(self.dam_card(d) for d in ds) + "</ul>"
 
     def build_dams(self):
         if HUB not in self.planned:

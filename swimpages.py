@@ -12,6 +12,8 @@ import math
 import re
 from zoneinfo import ZoneInfo
 
+from dampages import range_bar
+
 E = html.escape
 HUB = "/swim/"
 CITY_MAX_MI = 120
@@ -166,14 +168,85 @@ class SwimPages:
         return "no gauge reading"
 
     # ---------------------------------------------------------------- pages
+    # ---------------------------------------------------------------- shared bits
+    TYPE_GROUP = {"spring pool": "spring", "spring-fed river": "spring", "river": "river", "creek": "river",
+                  "lake swim beach": "lake", "waterfall pool": "falls"}
+    GROUP_LABEL = (("spring", "Springs"), ("river", "Rivers & creeks"), ("lake", "Lake swim areas"), ("falls", "Waterfalls"))
+
+    @staticmethod
+    def temp_word(f):
+        """Descriptive water temperature (not a judgement on whether to swim)."""
+        return ("cold", "Cold water") if f < 60 else ("cool", "Cool water") if f < 70 else ("mild", "Mild water") if f < 80 else ("warm", "Warm water")
+
+    def spot_chips(self, s, rd=None, lv=None):
+        rd = rd if rd is not None else self.spot_reading(s)
+        out = []
+        if rd and rd.get("temp_c") is not None:
+            f = f_of(rd["temp_c"])
+            out.append(f'<span class="chip chip--{self.temp_word(f)[0]}">{f:.0f} °F water</span>')
+        if rd and rd.get("cfs") is not None:
+            band, words = self.flow_words(rd["cfs"], rd.get("typical"))
+            out.append(f'<span class="chip chip--{band or "ghost"}">{rd["cfs"]:,.0f} cfs'
+                       + (f' · {E(words.replace(" for the date", ""))}' if words else "") + "</span>")
+        if not rd:
+            lv = lv if lv is not None else self.spot_lake_view(s)
+            if lv:
+                out.append(f'<span class="chip chip--lake">{E(lv["lk"]["name"])} {lv["elev"]:,.1f} ft</span>')
+        if not out:
+            out.append('<span class="chip chip--ghost">No gauge reading on this water</span>')
+        return "".join(out)
+
+    def spot_card(self, s, dist=None, show_state=False):
+        rd = self.spot_reading(s)
+        lv = None if rd else self.spot_lake_view(s)
+        grp = self.TYPE_GROUP.get(s.get("type"), "river")
+        tags = " ".join([grp, s["state"]] + (["data"] if (rd or lv) else []))
+        meta = " · ".join(x for x in (TYPE_WORD.get(s.get("type"), ""), s.get("water"), s.get("near_town"),
+                                      self.states[s["state"]]["name"] if show_state else None) if x)
+        text = " ".join(x for x in (s["name"], s.get("water") or "", s.get("near_town") or "", s.get("county") or "",
+                                    self.states[s["state"]]["name"]) if x).lower()
+        return (f'<li class="sc{" sc--d" if dist is not None else ""}" data-tags="{E(tags)}" data-text="{E(text)}">'
+                + (f'<span class="sc__d">{dist:,.0f} mi</span>' if dist is not None else "")
+                + f'<h3 class="sc__h">{self.a(self.spot_url(s), s["name"])}</h3><p class="sc__m">{E(meta)}</p>'
+                + f'<div class="sc__c">{self.spot_chips(s, rd, lv)}</div></li>')
+
+    def spot_list(self, rows, lid, show_dist=False, show_state=False, state_filter=False):
+        """Cards with filter chips (water type, data, optionally state) and a search box."""
+        from collections import Counter
+        groups = Counter(self.TYPE_GROUP.get(s.get("type"), "river") for _, s in rows)
+        withdata = sum(1 for _, s in rows if self.spot_reading(s) or self.spot_lake_view(s))
+        btn = lambda f, lab, n, on=False: (f'<button type="button" class="fchip" data-f="{f}" aria-pressed="{"true" if on else "false"}">'
+                                          f'{E(lab)}<span class="n">{n}</span></button>')
+        chips = btn("", "All", len(rows), True) + "".join(btn(g, lab, groups[g]) for g, lab in self.GROUP_LABEL if groups.get(g))
+        if 0 < withdata < len(rows):
+            chips += btn("data", "With water data now", withdata)
+        if state_filter:
+            sc = Counter(s["state"] for _, s in rows)
+            chips += "".join(btn(c, self.states[c]["name"], n) for c, n in sorted(sc.items(), key=lambda x: self.states[x[0]]["name"]))
+        bar = (f'<div class="fbar" data-filter-for="{lid}"><input class="fbar__s" type="search" placeholder="Search a spot, river or town" '
+               f'aria-label="Search swim spots"><div class="fbar__c" role="group" aria-label="Filter swim spots"><span class="fbar__l">Show</span>{chips}</div></div>')
+        cards = "".join(self.spot_card(s, d if show_dist else None, show_state) for d, s in rows)
+        return bar + f'<ul class="sc-l sc-l--3" id="{lid}">{cards}</ul><p class="f-empty" hidden>No spot matches.</p>'
+
+    def swim_note(self):
+        return ('<p class="small muted">Water temperature and flow come from the nearest USGS gauge on the same water and are provisional. '
+                '“Usual” is the middle half of past years for the same date. Each spot page shows the reading time.</p>')
+
+    def swim_warn(self):
+        return (f'<div class="dwarn">{self.ico("shield")}<p>Conditions change fast after rain and dam releases. Swim only where the operator allows it. '
+                f'{E(self.brand)} is independent and is not a government website; do not use it for navigation, flood or safety decisions.</p></div>')
+
+    # ---------------------------------------------------------------- pages
     def spot_page(self, s):
         url = self.spot_url(s)
         st = self.states[s["state"]]
         name = s["name"]
         rd = self.spot_reading(s)
-        tz = ZoneInfo(STATE_TZ.get(s["state"], "America/Chicago"))
+        lv = None if rd else self.spot_lake_view(s)
+        tzn = STATE_TZ.get(s["state"], "America/Chicago")
+        tz = ZoneInfo(tzn)
         crumbs = [("Home", "/"), ("Swim spots", HUB), (f"{st['name']} swimming holes", self.swim_state_url(s["state"])), (name, url)]
-        lake_only = not s.get("gauge") and self.spot_lake_view(s) is not None
+        lake_only = not s.get("gauge") and lv is not None
         title = f"{name}: Lake Level Today" if lake_only else f"{name}: Water Temperature & Flow Today"
         if len(title) > 65:
             title = f"{name}: Swimming Conditions Today"
@@ -186,85 +259,105 @@ class SwimPages:
             desc = (f"{name} on {ln}, {st['name']}: today's lake level, swim area rules and the operator's page." if ln
                     else f"{name}, {st['name']}: swim area rules, access and the operator's page.")
         desc = desc[:158]
-        sections, graph = [], []
-        # panel
-        tiles = []
-        if rd:
-            if rd.get("temp_c") is not None:
-                tiles.append(("Water temperature", f'{f_of(rd["temp_c"]):.0f}', f'°F ({rd["temp_c"]:.1f} °C)'))
-            if rd.get("cfs") is not None:
-                tiles.append(("Flow", f'{rd["cfs"]:,.0f}', "cfs"))
-                if rd.get("typical"):
-                    tiles.append(("Usual flow today", f'{rd["typical"][0]:,}–{rd["typical"][2]:,}', "cfs"))
-            if rd.get("stage_ft") is not None:
-                tiles.append(("Gauge height", f'{rd["stage_ft"]:,.2f}', "ft"))
-        ti = "".join(f'<li class="ti"><span class="ti__k">{E(k)}</span><span class="ti__v">{E(v)} <small>{E(u)}</small></span></li>' for k, v, u in tiles)
+        graph, sections, toc = [], [], []
+
+        def sec(sid, icon, h, sub, inner, label=None):
+            if inner:
+                sections.append(self.sec(sid, icon, h, sub, inner))
+                toc.append((sid, label or re.sub(r"<[^>]+>", "", h)))
+
+        off = s.get("official_url")
+        maps = (f"https://www.google.com/maps/search/?api=1&query={s['lat']},{s['lon']}" if s.get("coord_precision", "spot") == "spot" else None)
+        ctas = ('<div class="wx-ctas">'
+                + (self.ext(off, "Hours, fees & closures", "wx-cta ext") if off else "")
+                + (self.ext(maps, "Directions", "wx-cta wx-cta--ghost ext") if maps else "") + "</div>")
         g = s.get("gauge") or {}
+        side = ""
         if rd:
+            pills = ""
+            if rd.get("temp_c") is not None:
+                k, w = self.temp_word(f_of(rd["temp_c"]))
+                pills += f'<span class="wx-pill wx-pill--{"off" if k in ("mild", "warm") else "base"}">{w}</span> '
             band, words = self.flow_words(rd.get("cfs"), rd.get("typical"))
-            head = f'<p class="dpn__now">{self.cond_line(s, rd)}</p>'
-            note = ""
+            if band:
+                pills += (f'<span class="wx-pill wx-pill--{"on" if band in ("high", "very-high") else "off"}">'
+                          f'{E(words[0].upper() + words[1:].replace(" for the date", ""))} flow</span>')
+            bits = []
+            if rd.get("temp_c") is not None:
+                bits.append(f'Water <strong>{f_of(rd["temp_c"]):.0f} °F</strong>')
+            if rd.get("cfs") is not None:
+                bits.append(f'flow <strong>{rd["cfs"]:,.0f} cfs</strong>')
+            if not bits and rd.get("stage_ft") is not None:
+                bits.append(f'gauge height <strong>{rd["stage_ft"]:,.2f} ft</strong>')
+            notes = ""
             if band in ("high", "very-high"):
-                note = ('<p class="dpn__next">High water brings faster currents, cold inflows and floating debris. Check with the '
-                        'operator before going in.</p>')
+                notes += '<p class="wx-sub">High water brings faster currents, cold inflows and floating debris. Check with the operator before going in.</p>'
             if rd.get("temp_c") is not None and f_of(rd["temp_c"]) < 70:
-                note += ('<p class="dpn__next">The National Weather Service warns that water below 70 °F can cause cold shock, '
-                         'even on a warm day.</p>')
-            gl = (f'<p class="small muted">USGS gauge {self.ext("https://waterdata.usgs.gov/monitoring-location/" + g["site"].replace("USGS-", "") + "/", g["name"], "ext src-link")}'
-                  + (f', about {round(g.get("dist_km", 0) * 0.621)} mile{"s" if round(g.get("dist_km", 0) * 0.621) != 1 else ""} from the spot' if g.get("dist_km", 0) * 0.621 >= 1 else ", next to the spot")
-                  + '. “Usual” is the middle half of past years for this date' 
-                  + ' (provisional data).</p>')
-            panel = (f'<section class="dpn" aria-label="Conditions now"><p class="dpn__k">{self.ico("drop")}Water conditions</p>{head}{note}</section>'
-                     f'<div class="dgauge"><h2 class="dgh">Gauge readings</h2><ul class="tiles tiles--g">{ti}</ul>{gl}</div>')
-        elif self.spot_lake_view(s):
-            v = self.spot_lake_view(s)
-            lk = v["lk"]
-            panel = (f'<section class="dpn" aria-label="Lake level"><p class="dpn__k">{self.ico("gauge")}Lake level</p>'
-                     f'<p class="dpn__now">{E(lk["name"])} is at <strong>{v["elev"]:,.2f} ft</strong>'
-                     + (f', {self.vs_words(v)}' if v.get("vs") is not None else "") + f' ({E(v.get("when_wd") or "")}, {E(v["short"])}).</p>'
-                     f'<p class="dpn__next">A low lake can leave a swim beach far from the water or close it; a high lake can cover it. '
-                     f'{self.a(self.lake_url(lk), "See the full " + lk["name"] + " level page")}.</p></section>')
+                notes += '<p class="wx-sub">The National Weather Service warns that water below 70 °F can cause cold shock, even on a warm day.</p>'
+            hero = (f'<section class="wx-now" aria-label="Water conditions"><p class="wx-k">{self.ico("drop")}Water conditions</p>'
+                    f'<p class="sc__c" style="margin-top:12px">{pills}</p>'
+                    f'<p class="wx-big">{" · ".join(bits)}</p>'
+                    f'<p class="wx-sub">Reading at {self.when_txt(rd["at"], s)}' + (" (may be out of date)" if rd["stale"] else "") + f'</p>{notes}{ctas}</section>')
+            m = []
+            if rd.get("temp_c") is not None:
+                m.append(("Water", f'{f_of(rd["temp_c"]):.0f}', f'°F · {rd["temp_c"]:.1f} °C'))
+            if rd.get("cfs") is not None:
+                m.append(("Flow", f'{rd["cfs"]:,.0f}', "cfs"))
+            if rd.get("stage_ft") is not None:
+                m.append(("Gauge height", f'{rd["stage_ft"]:,.2f}', "ft"))
+            tiles = "".join(f'<li><span class="wk">{E(k)}</span><span class="wv">{E(v)}<small>{E(u)}</small></span></li>' for k, v, u in m)
+            rb = range_bar(rd["cfs"], rd["typical"]) if rd.get("typical") and rd.get("cfs") is not None else ""
+            dist = g.get("dist_km", 0) * 0.621
+            side = (f'<div class="wx-side"><h2>{self.ico("gauge")}Gauge readings</h2><ul class="wx-m">{tiles}</ul>{rb}'
+                    f'<p class="wx-note">USGS gauge {self.ext("https://waterdata.usgs.gov/monitoring-location/" + g["site"].replace("USGS-", "") + "/", g["name"], "ext src-link")}'
+                    + (f', about {round(dist)} mile{"s" if round(dist) != 1 else ""} from the spot' if dist >= 1 else ", next to the spot")
+                    + '. Provisional data.</p></div>')
+        elif lv:
+            lk = lv["lk"]
+            band = self.badge(lv["band"], False, True) if lv.get("badges") else ""
+            hero = (f'<section class="wx-now" aria-label="Lake level"><p class="wx-k">{self.ico("gauge")}Lake level</p>'
+                    + (f'<p class="sc__c" style="margin-top:12px">{band}</p>' if band else "")
+                    + f'<p class="wx-big">{E(lk["name"])} is at <strong>{lv["elev"]:,.2f} ft</strong></p>'
+                    f'<p class="wx-sub">{E(self.vs_words(lv)) + " · " if lv.get("vs") is not None else ""}{E(lv.get("when_wd") or "")} ({E(lv["short"])})</p>'
+                    f'<p class="wx-sub">A low lake can leave a swim beach far from the water or close it; a high lake can cover it. '
+                    f'{self.a(self.lake_url(lk), "Full " + lk["name"] + " level page")}.</p>{ctas}</section>')
         else:
             why = ("The nearest USGS gauge has not reported in the last 48 hours." if g.get("site")
                    else "There is no USGS gauge on this water close enough to show its readings here.")
-            panel = (f'<section class="dpn dpn--na" aria-label="Conditions now"><p class="dpn__k">{self.ico("drop")}Water conditions</p>'
-                     f'<p class="dpn__now">No current gauge reading</p><p class="dpn__next">{E(why)}</p></section>')
+            hero = (f'<section class="wx-now wx-now--na" aria-label="Water conditions"><p class="wx-k">{self.ico("drop")}Water conditions</p>'
+                    f'<span class="wx-pill wx-pill--na">No current reading</span><p class="wx-sub">{E(why)} The operator’s page has the latest on the water and closures.</p>{ctas}</section>')
+        top = f'<div class="wx-hero{"" if side else " wx-hero--one"}">{hero}{side}</div>'
+        facts = [("drop", f"<b>{E(TYPE_WORD.get(s.get('type'), s.get('type') or ''))}</b>"), ("map", E(s.get("water") or "")),
+                 ("loc", E(", ".join(x for x in (s.get("near_town"), st["name"]) if x)))]
+        if s.get("season"):
+            facts.append(("cal", "Seasonal"))
+        facts_html = '<ul class="wx-facts">' + "".join(f"<li>{self.ico(i)}{t}</li>" for i, t in facts if t) + "</ul>"
+        rows = [("drop", "Type", TYPE_WORD.get(s.get("type"), s.get("type") or "")), ("map", "Water", s.get("water")),
+                ("loc", "Where", ", ".join(x for x in (s.get("near_town"), (s.get("county") + " County") if s.get("county") else None, st["name"]) if x)
+                 + (" (approximate location)" if s.get("coord_precision") == "town" else "")),
+                ("flag", "Run by", s.get("managed_by")), ("info", "Access", s.get("access")), ("cal", "Season", s.get("season")),
+                ("shield", "Swim rules", s.get("rules"))]
+        fl = '<ul class="wx-fl">' + "".join(f'<li>{self.ico(i)}<div><span class="wk">{E(k)}</span><span class="wv">{E(v)}</span></div></li>'
+                                           for i, k, v in rows if v) + "</ul>"
+        fl += ('<p class="small muted" style="margin-top:10px">We copied these details from the operator once; check the operator’s page for '
+               'today’s hours, fees, reservations and closures.</p>')
+        sec("about-spot", "info", f"About {E(name)}", "Access and rules as published by the operator.", fl, label="About")
         lake = self.lake_by_id.get(s.get("lake_id") or "")
-        lake_html = ""
-        if lake and self.lake_url(lake) in self.planned:
-            lake_html = self.dam_lake_card({"lake_id": lake["id"]})
-        top = f'<div class="dtop{"" if rd else " dtop--one"}">{panel}</div>'
-        # facts
-        rows = [("Type", TYPE_WORD.get(s.get("type"), s.get("type") or "")), ("Water", s.get("water")),
-                ("Where", ", ".join(x for x in (s.get("near_town"), (s.get("county") + " County") if s.get("county") else None, st["name"]) if x)),
-                ("Run by", s.get("managed_by")), ("Access", s.get("access")), ("Season", s.get("season")),
-                ("Swim rules", s.get("rules"))]
-        dl = "".join(f"<div><dt>{E(k)}</dt><dd>{E(v)}</dd></div>" for k, v in rows if v)
-        off = s.get("official_url")
-        facts = (f'<div class="abr"><dl>{dl}</dl>'
-                 + (f'<p class="small">{self.ext(off, "Operator’s page for " + name, "ext src-link")}: check it for hours, fees, '
-                    'reservations and closures before you go. Rules change, and we copy them only once.</p>' if off else "")
-                 + "</div>")
-        sections.append(self.sec("about-spot", "info", f"About {E(name)}", "Access and rules as published by the operator.", facts))
-        if lake_html:
-            sections.append(self.sec("lake", "gauge", "Lake level", "", lake_html))
-        dam_links = [d for d in self.dams if lake and d.get("lake_id") == lake["id"]]
-        # nearby
+        if lake and self.lake_url(lake) in self.planned and lake["id"] in self.live_ids:
+            sec("lake", "gauge", "Lake level", "", f'<ul class="lkcs lkcs--nb">{self.home_card(lake, None, True)}</ul>')
         near = sorted(((mi((s["lat"], s["lon"]), (o["lat"], o["lon"])), o) for o in self.spots if o["id"] != s["id"]), key=lambda x: x[0])[:6]
         if near:
-            items = "".join(f'<li>{self.a(self.spot_url(o), o["name"])} <span class="muted">· {d:,.0f} mi · {self.spot_short(o)}</span></li>'
-                            for d, o in near)
-            sections.append(self.sec("nearby", "map", "Nearby swim spots", "Straight-line distance.", f'<ul class="dsib dsib--one">{items}</ul>'))
+            sec("nearby", "map", "Nearby swim spots", "Straight-line distance.",
+                '<ul class="sc-l">' + "".join(self.spot_card(o, dd) for dd, o in near) + "</ul>", label="Nearby")
         caution = (f'<div class="dwarn">{self.ico("shield")}<p><strong>Rivers and springs change fast.</strong> Rain upstream can raise a river '
                    'within hours, and dam releases can raise it within minutes. Swim only where the operator allows it, never alone, and '
                    f'stay out after heavy rain or when the water is murky or fast. {E(self.brand)} is independent and is not a government '
                    'website; do not use this page for navigation, flood or safety decisions.</p></div>')
-        sections.append(self.sec("caution", "shield", "Before you swim", "", caution))
-        qa = []
-        qa.append((f"Can you swim at {name}?",
-                   f"The operator, {E(s.get('managed_by') or 'the site operator')}, lists swimming at {E(name)}. "
-                   + (f"{E(s['season'])}. " if s.get("season") else "")
-                   + "Hours, fees and temporary closures change, so check the operator’s page linked on this page before you go."))
+        sec("caution", "shield", "Before you swim", "", caution, label="Before you swim")
+        qa = [(f"Can you swim at {name}?",
+               f"The operator, {E(s.get('managed_by') or 'the site operator')}, lists swimming at {E(name)}. "
+               + (f"{E(s['season'])}. " if s.get("season") else "")
+               + "Hours, fees and temporary closures change, so check the operator’s page linked on this page before you go.")]
         if rd and rd.get("temp_c") is not None:
             qa.append((f"How cold is the water at {name} today?",
                        f"The nearest USGS gauge read {f_of(rd['temp_c']):.0f} °F ({rd['temp_c']:.1f} °C) at "
@@ -274,16 +367,24 @@ class SwimPages:
             qa.append((f"Is the water high at {name} today?",
                        f"The gauge read {rd['cfs']:,.0f} cubic feet per second (cfs)" + (f", {words}" if words else "")
                        + (f" (usually {rd['typical'][0]:,}–{rd['typical'][2]:,} cfs for this date)." if rd.get("typical") else ".")))
+        if lv:
+            qa.append((f"What is the lake level at {name} today?",
+                       f"{E(lv['lk']['name'])} is at {lv['elev']:,.2f} ft" + (f", {E(self.vs_words(lv))}" if lv.get("vs") is not None else "")
+                       + f" ({E(lv.get('when_wd') or '')}, {E(lv['short'])})."))
         faq = self.faq_html(qa, graph)
-        sections.append(self.sec("questions", "help", "Questions", "", f'<div class="qs">{faq}</div>'))
+        sec("questions", "help", "Questions", "", f'<div class="qs">{faq}</div>')
+        dam_links = [d for d in self.dams if lake and d.get("lake_id") == lake["id"]]
         chips = [self.a(self.swim_state_url(s["state"]), f"All {st['name']} swim spots"), self.a(HUB, "Swim spots by state")]
         if lake and self.lake_url(lake) in self.planned:
             chips.append(self.a(self.lake_url(lake), lake["name"] + " level"))
         chips += [self.a(f"/dam-release/{d['id']}/", d["name"] + " schedule") for d in dam_links if f"/dam-release/{d['id']}/" in self.planned]
         also = f'<p class="aka">{E(TYPE_WORD.get(s.get("type"), ""))} · {E(s.get("water") or "")} · {E(st["name"])}</p>'
+        toc_html = "".join(f'<li><a href="#{i}">{E(t)}</a></li>' for i, t in toc)
+        jump = '<nav class="jump" aria-label="Jump to a section"><ul>' + "".join(f'<li><a href="#{i}">{E(t)}</a></li>' for i, t in toc) + "</ul></nav>"
         body = ("{{sprite}}" + self.crumbs_html(crumbs) + f'<header class="lk-head"><h1>{E(name)} swimming conditions</h1>{also}</header>'
-                + top + f'<div class="layout"><div class="main-col">{"".join(sections)}'
-                + f'<nav class="xl" aria-label="Related"><h2>More</h2><p class="chips-l">{"".join(chips)}</p></nav></div><aside class="rail"></aside></div>')
+                + top + facts_html + jump + f'<div class="layout"><div class="main-col">{"".join(sections)}'
+                + f'<nav class="xl" aria-label="Related"><h2>More</h2><p class="chips-l">{"".join(chips)}</p></nav></div>'
+                + f'<aside class="rail"><nav class="toc" aria-label="On this page"><h2>On this page</h2><ol>{toc_html}</ol></nav></aside></div>')
         place = {"@type": "TouristAttraction", "@id": self.site_url + url + "#spot", "name": name,
                  "geo": {"@type": "GeoCoordinates", "latitude": s["lat"], "longitude": s["lon"]},
                  "containedInPlace": {"@type": "State", "name": st["name"]}}
@@ -291,100 +392,83 @@ class SwimPages:
             place["sameAs"] = off
         graph.append(place)
         lm = rd["at"].strftime("%Y-%m-%dT%H:%M:%SZ") if rd else None
-        thin = not rd and not lake_html           # no gauge reading and no lake page: kept out of the index
+        thin = not rd and not (lake and self.lake_url(lake) in self.planned)   # no gauge reading and no lake page: kept out of the index
         self.write(url, title, desc, self.with_sprite(body), crumbs=crumbs, lastmod=lm, group="swim", graph=graph, kind="swim",
-                   noindex=thin,
-                   body_class='class="pg-lake pg-dam"', css="lake", about_id=self.site_url + url + "#spot")
+                   noindex=thin, body_class='class="pg-lake pg-dam"', css=("lake", "water"), about_id=self.site_url + url + "#spot")
 
-    def spot_rows(self, rows, show_dist=False, show_state=False):
-        """rows: [(dist_mi or None, spot)] -> sortable table."""
-        tr = []
-        for d, s in rows:
-            rd = self.spot_reading(s)
-            t = f'{f_of(rd["temp_c"]):.0f} °F' if rd and rd.get("temp_c") is not None else "–"
-            lv = None if rd else self.spot_lake_view(s)
-            fl = (f'<span class="muted">lake {lv["elev"]:,.1f} ft</span>' if lv else "–")
-            if rd and rd.get("cfs") is not None:
-                band, words = self.flow_words(rd["cfs"], rd.get("typical"))
-                fl = f'{rd["cfs"]:,.0f} cfs' + (f' <span class="muted">({E(words.replace(" for the date", ""))})</span>' if words else "")
-            tr.append(f'<tr><th scope="row">{self.a(self.spot_url(s), s["name"])}</th>'
-                      + (f'<td data-v="{d:.1f}">{d:,.0f} mi</td>' if show_dist else "")
-                      + f'<td>{E(TYPE_WORD.get(s.get("type"), ""))}</td><td>{E(s.get("water") or "")}</td>'
-                      + (f'<td>{E(s["state"])}</td>' if show_state else "")
-                      + f'<td data-v="{rd["temp_c"] if rd and rd.get("temp_c") is not None else -99}">{t}</td>'
-                      + f'<td data-v="{rd["cfs"] if rd and rd.get("cfs") is not None else -1}">{fl}</td></tr>')
-        head = ('<th scope="col">Spot</th>' + ('<th scope="col">Distance</th>' if show_dist else "")
-                + '<th scope="col">Type</th><th scope="col">Water</th>' + ('<th scope="col">State</th>' if show_state else "")
-                + '<th scope="col">Water temp</th><th scope="col">Flow or lake level</th>')
-        return (f'<div class="tw"><table class="dt dt--hub" data-sort><caption class="vh">Swim spots and current water conditions</caption>'
-                f'<thead><tr>{head}</tr></thead><tbody>{"".join(tr)}</tbody></table></div>')
-
-    def swim_note(self):
-        return ('<p class="small muted">Water temperature and flow come from the nearest USGS gauge on the same water and are provisional. '
-                '“Usual” is the middle half of past years for the same date. Each spot page shows the reading time.</p>')
+    def swim_summary(self, spots):
+        n_data = sum(1 for s in spots if self.spot_reading(s) or self.spot_lake_view(s))
+        temps = [(f_of(r["temp_c"]), s) for s in spots for r in [self.spot_reading(s)] if r and r.get("temp_c") is not None]
+        warm = max(temps, key=lambda x: x[0]) if temps else None
+        return ('<ul class="wx-sum">'
+                f'<li><span class="wv">{len(spots)}</span><span class="wk">swim spots</span></li>'
+                f'<li><span class="wv">{n_data}</span><span class="wk">with water data now</span></li>'
+                + (f'<li><span class="wv">{warm[0]:.0f} °F</span><span class="wk">warmest water now: {self.a(self.spot_url(warm[1]), warm[1]["name"])}</span></li>' if warm else "")
+                + "</ul>")
 
     def swim_state_page(self, code):
         st = self.states[code]
         url = self.swim_state_url(code)
-        rows = sorted(((None, s) for s in self.spots if s["state"] == code), key=lambda x: x[1]["name"])
+        spots = sorted((s for s in self.spots if s["state"] == code), key=lambda x: x["name"])
+        rows = [(None, s) for s in spots]
         crumbs = [("Home", "/"), ("Swim spots", HUB), (f"{st['name']} swimming holes", url)]
         n = len(rows)
-        intro = (f'<p>{n} places to swim in {E(st["name"])} where the operator allows swimming: rivers, creeks, springs and lake swim areas, '
-                 'each with the water temperature and flow at the nearest USGS gauge and a link to the operator’s rules.</p>')
+        intro = (f'<p class="lead">{n} places to swim in {E(st["name"])} where the operator allows swimming: rivers, creeks, springs and lake swim areas, '
+                 'each with the water temperature and flow at the nearest USGS gauge (or the lake level) and a link to the operator’s rules.</p>')
         cities = [(c, v) for c, v in self.swim_cities.items() if v[1] == code]
-        cl = "".join(self.a(f"/swimming-holes-near/{c}/", f"Near {v[0]}") for c, v in cities)
+        cl = ('<ul class="st-g">' + "".join(f'<li><a href="/swimming-holes-near/{c}/">Near {E(v[0])}<span>{len(v[4])} spots</span></a></li>' for c, v in cities)
+              + "</ul>") if cities else ""
         body = ("{{sprite}}" + self.crumbs_html(crumbs) + f'<header class="lk-head"><h1>Swimming holes in {E(st["name"])}</h1></header>'
-                + intro + self.spot_rows(rows) + self.swim_note()
-                + (f'<nav class="xl" aria-label="Cities"><h2>By city</h2><p class="chips-l">{cl}</p></nav>' if cl else "")
-                + f'<div class="dwarn">{self.ico("shield")}<p>Conditions change fast after rain and dam releases. Swim only where it is allowed. '
-                  f'{E(self.brand)} is independent and is not a government website; do not use it for navigation, flood or safety decisions.</p></div>')
-        lms = [self.spot_reading(s)["at"] for _, s in rows if self.spot_reading(s)]
+                + intro + self.swim_summary(spots) + self.spot_list(rows, "spot-list") + self.swim_note()
+                + (self.sec("cities", "loc", "Swimming holes by city", "", cl) if cl else "") + self.swim_warn())
+        lms = [r["at"] for s in spots for r in [self.spot_reading(s)] if r]
         self.write(url, f"Swimming Holes in {st['name']}: Water Temp & Flow Today",
-                   f"{n} swimming holes, springs and swim areas in {st['name']} with today's water temperature and river flow from USGS gauges, "
-                   "and each operator's rules."[:158] if n else "",
+                   (f"{n} swimming holes, springs and swim areas in {st['name']} with today's water temperature and river flow from USGS gauges, "
+                    "and each operator's rules.")[:158],
                    self.with_sprite(body), crumbs=crumbs, lastmod=max(lms).strftime("%Y-%m-%dT%H:%M:%SZ") if lms else None,
-                   group="swim", kind="hub", body_class='class="pg-lake pg-dam"', css="lake")
+                   group="swim", kind="hub", body_class='class="pg-lake pg-dam"', css=("lake", "water"))
 
     def swim_city_page(self, slug):
         name, code, la, lo, near = self.swim_cities[slug]
         url = f"/swimming-holes-near/{slug}/"
         st = self.states[code]
         crumbs = [("Home", "/"), ("Swim spots", HUB), (f"Near {name}", url)]
-        intro = (f'<p>Swimming holes, springs and lake swim areas within {CITY_MAX_MI} miles of {E(name)}, {E(st["name"])}, nearest first, '
+        intro = (f'<p class="lead">Swimming holes, springs and lake swim areas within {CITY_MAX_MI} miles of {E(name)}, {E(st["name"])}, nearest first, '
                  'with today’s water temperature and flow where a USGS gauge is close by. Distances are straight-line from downtown.</p>')
+        multi = len({s["state"] for _, s in near}) > 1
         body = ("{{sprite}}" + self.crumbs_html(crumbs) + f'<header class="lk-head"><h1>Swimming holes near {E(name)}</h1></header>'
-                + intro + self.spot_rows(near, show_dist=True, show_state=len({s["state"] for _, s in near}) > 1) + self.swim_note()
-                + f'<div class="dwarn">{self.ico("shield")}<p>Conditions change fast after rain and dam releases. Swim only where it is allowed. '
-                  f'{E(self.brand)} is independent and is not a government website; do not use it for navigation, flood or safety decisions.</p></div>')
+                + intro + self.swim_summary([s for _, s in near]) + self.spot_list(near, "spot-list", show_dist=True, show_state=multi)
+                + self.swim_note() + self.swim_warn())
         self.write(url, f"Swimming Holes Near {name}: Water Temp & Flow Today",
-                   f"{len(near)} swimming holes and swim spots near {name}, {st['name']}, nearest first, with today's water temperature "
-                   "and flow from USGS gauges."[:158],
-                   self.with_sprite(body), crumbs=crumbs, group="swim", kind="hub", body_class='class="pg-lake pg-dam"', css="lake")
+                   (f"{len(near)} swimming holes and swim spots near {name}, {st['name']}, nearest first, with today's water temperature "
+                    "and flow from USGS gauges.")[:158],
+                   self.with_sprite(body), crumbs=crumbs, group="swim", kind="hub", body_class='class="pg-lake pg-dam"', css=("lake", "water"))
 
     def swim_hub(self):
         crumbs = [("Home", "/"), ("Swim spots", HUB)]
-        states = "".join(f'<li>{self.a(self.swim_state_url(c), self.states[c]["name"] + " swimming holes")} '
-                         f'<span class="muted">· {sum(1 for s in self.spots if s["state"] == c)} spots</span></li>' for c in self.swim_states)
-        cities = "".join(self.a(f"/swimming-holes-near/{c}/", "Near " + v[0]) for c, v in sorted(self.swim_cities.items(), key=lambda x: x[1][0]))
+        states = ('<ul class="st-g">' + "".join(f'<li><a href="{self.swim_state_url(c)}">{E(self.states[c]["name"])}'
+                                               f'<span>{sum(1 for s in self.spots if s["state"] == c)} spots</span></a></li>' for c in self.swim_states) + "</ul>")
+        cities = ('<ul class="st-g">' + "".join(f'<li><a href="/swimming-holes-near/{c}/">Near {E(v[0])}<span>{len(v[4])}</span></a></li>'
+                                               for c, v in sorted(self.swim_cities.items(), key=lambda x: x[1][0])) + "</ul>")
+        rows = [(None, s) for s in sorted(self.spots, key=lambda x: (self.states[x["state"]]["name"], x["name"]))]
         body = ("{{sprite}}" + self.crumbs_html(crumbs) + '<header class="lk-head"><h1>Swimming holes and swim spots, with today’s water</h1></header>'
-                '<p>Rivers, creeks, springs and lake swim areas where the operator allows swimming, each with the water temperature and flow '
-                'from the nearest USGS gauge and the lake level where there is one. Every reading shows its time; every spot links to the '
-                'operator’s own page for hours, fees and closures.</p>'
-                + self.sec("states", "map", "By state", "", f'<ul class="dsib">{states}</ul>')
-                + (self.sec("cities", "loc", "By city", "", f'<p class="chips-l">{cities}</p>') if cities else "")
-                + self.sec("all", "drop", "All spots", "", self.spot_rows([(None, s) for s in sorted(self.spots, key=lambda x: (x["state"], x["name"]))], show_state=True))
-                + self.swim_note())
+                '<p class="lead">Rivers, creeks, springs and lake swim areas where the operator allows swimming, each with the water temperature and flow '
+                'from the nearest USGS gauge, or the lake level. Every reading shows its time; every spot links to the operator’s own page.</p>'
+                + self.swim_summary(self.spots)
+                + self.sec("states", "map", "By state", "", states)
+                + (self.sec("cities", "loc", "Near a city", "", cities) if self.swim_cities else "")
+                + self.sec("all", "drop", "All swim spots", "", self.spot_list(rows, "spot-list", show_state=True, state_filter=True))
+                + self.swim_note() + self.swim_warn())
         self.write(HUB, f"Swimming Holes & Swim Spots: Water Temp Today | {self.brand}"[:65],
                    f"{len(self.spots)} swimming holes, springs and swim areas in {len(self.swim_states)} states with today's water temperature "
                    "and river flow from USGS gauges.",
-                   self.with_sprite(body), crumbs=crumbs, group="swim", kind="hub", body_class='class="pg-lake pg-dam"', css="lake")
+                   self.with_sprite(body), crumbs=crumbs, group="swim", kind="hub", body_class='class="pg-lake pg-dam"', css=("lake", "water"))
 
     def lake_swim_block(self, lk):
         ss = [s for s in self.spots_by_lake.get(lk["id"], []) if self.spot_url(s) in self.planned]
         if not ss:
             return ""
-        return '<ul class="dsib dsib--one">' + "".join(
-            f'<li>{self.a(self.spot_url(s), s["name"])} <span class="muted">· {E(s.get("managed_by") or "")}</span></li>' for s in ss) + "</ul>"
+        return '<ul class="sc-l">' + "".join(self.spot_card(s) for s in ss) + "</ul>"
 
     def build_swim(self):
         if HUB not in self.planned:

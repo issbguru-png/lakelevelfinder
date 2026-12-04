@@ -161,35 +161,114 @@
     });
   }
 })();
-// Dam generation schedule: which hour it is now in the dam's time zone, from the posted days in the page.
+// Dam generation schedules (pages and cards) and list filters. Everything is worked out from the dam's own time zone,
+// so a cached page never shows an older day as today. Without script the page still shows every posted day.
 (function () {
   var d = document;
-    var box = d.getElementById("dam-now"), raw = d.getElementById("dam-sched");
-    if (!box || !raw) return;
-    var S; try { S = JSON.parse(raw.textContent); } catch (e) { return; }
-    var parts; try {
-      parts = new Intl.DateTimeFormat("en-CA", { timeZone: S.tz, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", hourCycle: "h23" })
-        .formatToParts(new Date());
-    } catch (e) { return; }
-    var p = {}; parts.forEach(function (x) { p[x.type] = x.value; });
-    var day = p.year + "-" + p.month + "-" + p.day, h = (+p.hour) % 24, mw = S.days[day];
-    var lab = function (x) { x %= 24; return x === 0 ? "midnight" : x === 12 ? "noon" : (x % 12) + (x < 12 ? " am" : " pm"); };
-    var tzw = S.tz === "America/New_York" ? "Eastern" : "Central";
-    var nxt = d.getElementById("dam-next");
-    if (!mw) {
-      var nice = day; try { nice = new Date(day + "T12:00:00Z").toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", timeZone: "UTC" }); } catch (e) {}
-      box.textContent = "Today’s schedule (" + nice + ") is not posted yet."; box.className += " dpn__now--na"; return;
+  function local(tz) {
+    try {
+      var p = {};
+      new Intl.DateTimeFormat("en-CA", { timeZone: tz, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" })
+        .formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+      return { day: p.year + "-" + p.month + "-" + p.day, h: (+p.hour) % 24, m: +p.minute };
+    } catch (e) { return null; }
+  }
+  function lab(x) { x = (x + 24) % 24; return x === 0 ? "midnight" : x === 12 ? "noon" : (x % 12) + (x < 12 ? " am" : " pm"); }
+  function base(mw) { for (var i = 0; i < 24; i++) if (!(mw[i] > 0)) return 0; return Math.min.apply(null, mw); }
+  function state(mw, h) {
+    var v = mw[h], b = base(mw);
+    if (v === null || v === undefined) return { k: "na", v: v };
+    if (v < 0) return { k: "pump", v: v };
+    if (v > b) return { k: "on", v: v, b: b };
+    if (v > 0) return { k: "base", v: v, b: b };
+    return { k: "off", v: 0, b: b };
+  }
+  function nextChange(mw, h, on, b) {
+    for (var k = h + 1; k < 24; k++) if ((mw[k] > b) !== on) return k;
+    return 24;
+  }
+  function dur(mins) { var hh = Math.floor(mins / 60), mm = mins % 60; return (hh ? hh + " h " : "") + mm + " min"; }
+  function mark(tl, h) {
+    if (!tl) return;
+    tl.querySelectorAll(".tl__now").forEach(function (n) { n.remove(); });
+    tl.querySelectorAll(".tl__c").forEach(function (c) {
+      c.classList.remove("is-past", "is-now");
+      var ch = +c.getAttribute("data-h");
+      if (ch < h) c.classList.add("is-past");
+      if (ch === h) { c.classList.add("is-now"); if (!tl.classList.contains("tl--mini")) { var n = d.createElement("span"); n.className = "tl__now"; n.textContent = "Now"; c.appendChild(n); } }
+    });
+  }
+  // dam page
+  var raw = d.getElementById("dam-sched");
+  function damPage() {
+    var S; try { S = JSON.parse(raw.textContent); } catch (e) { S = null; }
+    var L = S && local(S.tz);
+    if (L) {
+      var mw = S.days[L.day], pill = d.getElementById("dam-pill"), big = d.getElementById("dam-now"),
+        nxt = d.getElementById("dam-next"), cd = d.getElementById("dam-cd"), tzw = S.tz === "America/New_York" ? "Eastern" : "Central",
+        span = lab(L.h) + "–" + lab(L.h + 1) + " " + tzw;
+      if (!mw) {
+        pill.textContent = "Not posted yet"; big.textContent = "Today’s schedule is not posted yet.";
+      } else {
+        var st = state(mw, L.h), names = { on: "Generating", off: "Not generating", base: "Base output", pump: "Pumping back", na: "No value" };
+        pill.textContent = names[st.k]; pill.className = "wx-pill wx-pill--" + (st.k === "na" ? "na" : st.k);
+        big.innerHTML = st.k === "on" ? "<strong>" + st.v + " MW</strong> this hour (" + span + ")"
+          : st.k === "pump" ? "Pumping water back up this hour (" + span + ")"
+          : st.k === "base" ? "Base output only, <strong>" + st.v + " MW</strong> (" + span + ")"
+          : "No generation this hour (" + span + ")";
+        var on = st.k === "on", b = st.b || 0, k = nextChange(mw, L.h, on, b);
+        if (k < 24) {
+          nxt.textContent = on ? "Scheduled to drop at " + lab(k) + (mw[k] > 0 ? " (" + mw[k] + " MW)." : ".") : "Next " + (b ? "larger release" : "generation") + " at " + lab(k) + " (" + mw[k] + " MW).";
+          var mins = (k - L.h) * 60 - L.m;
+            cd.innerHTML = (on ? "Drops in<b>" : "Starts in<b>") + dur(mins) + "</b>"; cd.hidden = false;
+        } else {
+          cd.hidden = true;
+          nxt.textContent = on ? "Scheduled to run past midnight." : "No more " + (b ? "larger releases" : "generation") + " scheduled today.";
+        }
+        nxt.hidden = false;
+        mark(d.querySelector('.tl[data-day="' + L.day + '"]:not(.tl--mini)'), L.h);
+        d.querySelectorAll("table.dt tr.now").forEach(function (r) { r.classList.remove("now"); r.removeAttribute("aria-current"); });
+        var tb = d.querySelector('table.dt[data-day="' + L.day + '"]');
+        if (tb) { var tr = tb.querySelector('tr[data-h="' + L.h + '"]'); if (tr) { tr.classList.add("now"); tr.setAttribute("aria-current", "time"); } }
+      }
     }
-    var v = mw[h], all = mw.every(function (x) { return x > 0; }), base = all ? Math.min.apply(null, mw) : 0;
-    if (v > 0 && base && v <= base) box.innerHTML = "<strong>Base output</strong> only, " + v + " MW this hour (" + lab(h) + "–" + lab(h + 1) + " " + tzw + ")";
-    else if (v > 0) box.innerHTML = "<strong>Generating</strong> " + v + " MW this hour (" + lab(h) + "–" + lab(h + 1) + " " + tzw + ")";
-    else if (v < 0) box.innerHTML = "<strong>Pumping</strong> water back up this hour (" + lab(h) + "–" + lab(h + 1) + " " + tzw + ")";
-    else box.innerHTML = "<strong>Not generating</strong> this hour (" + lab(h) + "–" + lab(h + 1) + " " + tzw + ")";
-    var on = v > base;
-    box.className += on ? " dpn__now--on" : " dpn__now--off";
-    var k = h + 1;
-    if (on) { while (k < 24 && mw[k] > base) k++; if (nxt) { nxt.textContent = k < 24 ? "Scheduled to stop at " + lab(k) + "." : "Scheduled to run until midnight or later."; nxt.hidden = false; } }
-    else { while (k < 24 && !(mw[k] > base)) k++; if (nxt) { nxt.textContent = k < 24 ? "Next " + (base ? "larger release" : "generation") + " scheduled at " + lab(k) + " (" + mw[k] + " MW)." : "No more " + (base ? "larger releases" : "generation") + " scheduled today."; nxt.hidden = false; } }
-    var tb = d.querySelector('table.dt[data-day="' + day + '"]');
-    if (tb) { var tr = tb.querySelector('tr[data-h="' + h + '"]'); if (tr) { tr.className += " now"; tr.setAttribute("aria-current", "time"); } }
-  })();
+  }
+  if (raw) { damPage(); setInterval(function () { if (!d.hidden) damPage(); }, 60000); }
+  // dam cards (hub and "more dams")
+  var gen = 0, cards = d.querySelectorAll(".dcard[data-dsched]");
+  cards.forEach(function (c) {
+    var S; try { S = JSON.parse(c.getAttribute("data-dsched")); } catch (e) { return; }
+    var L = local(S.tz), chip = c.querySelector("[data-dchip]");
+    if (!L || !chip) return;
+    if (!S.m || S.d !== L.day) { chip.textContent = "Today not posted yet"; chip.className = "chip chip--ghost"; return; }
+    var st = state(S.m, L.h);
+    chip.className = "chip chip--" + (st.k === "base" ? "off" : st.k === "na" ? "ghost" : st.k);
+    chip.textContent = st.k === "on" ? "Generating · " + st.v + " MW" : st.k === "pump" ? "Pumping back" : st.k === "base" ? "Base output · " + st.v + " MW" : "Not generating";
+    if (st.k === "on") gen++;
+    mark(c.querySelector(".tl--mini"), L.h);
+  });
+  var cnt = d.getElementById("dam-count");
+  if (cnt && cards.length) cnt.textContent = gen;
+  // filter chips + search for card lists
+  d.querySelectorAll(".fbar[data-filter-for]").forEach(function (bar) {
+    var list = d.getElementById(bar.getAttribute("data-filter-for")), q = bar.querySelector(".fbar__s"), f = "";
+    if (!list) return;
+    var empty = list.nextElementSibling && list.nextElementSibling.classList.contains("f-empty") ? list.nextElementSibling : null;
+    function apply() {
+      var t = q ? q.value.trim().toLowerCase() : "", shown = 0;
+      list.querySelectorAll(":scope > .sc").forEach(function (it) {
+        var ok = (!f || (" " + it.getAttribute("data-tags") + " ").indexOf(" " + f + " ") >= 0) && (!t || (it.getAttribute("data-text") || it.textContent.toLowerCase()).indexOf(t) >= 0);
+        it.hidden = !ok; if (ok) shown++;
+      });
+      if (empty) empty.hidden = shown > 0;
+    }
+    bar.querySelectorAll(".fchip").forEach(function (b) {
+      b.addEventListener("click", function () {
+        f = b.getAttribute("data-f");
+        bar.querySelectorAll(".fchip").forEach(function (o) { o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
+        apply();
+      });
+    });
+    if (q) q.addEventListener("input", apply);
+  });
+})();

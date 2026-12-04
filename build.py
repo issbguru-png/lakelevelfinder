@@ -520,7 +520,7 @@ class Site(DamPages, SwimPages):
         repl = {"title": E(title), "description": E(description), "site_name": E(BRAND),
                 "canonical": "" if noindex else f'<link rel="canonical" href="{canonical}">\n', "og_url": canonical,
                 "og_title": E(og_title or title), "site_url": SITE_URL, "css_href": self.css, "js_href": self.js,
-                "page_css": f'<link rel="stylesheet" href="{self.page_css[css]}">\n' if css else "",
+                "page_css": "".join(f'<link rel="stylesheet" href="{self.page_css[c]}">\n' for c in ((css,) if isinstance(css, str) else (css or ()))),
                 "jsonld": jsonld, "analytics": analytics, "body": body, "body_class": body_class,
                 "robots": '<meta name="robots" content="noindex,follow">\n' if noindex else "",
                 "footer": self.footer_html, "tagline": E(SITE.get("tagline", "")), "year": str(self.now.year)}
@@ -812,7 +812,8 @@ class Site(DamPages, SwimPages):
         graph.append(place)
         lm = e.get("content_modified")
         self.write(url, title, desc, self.with_sprite(body), crumbs=crumbs, lastmod=lm, group="lakes", graph=graph, kind="lake",
-                   body_class='class="pg-lake"', css="lake", about_id=SITE_URL + url + "#lake")
+                   body_class='class="pg-lake"', css=("lake", "water") if (damb or "Swim spots" in "".join(sections)) else "lake",
+                   about_id=SITE_URL + url + "#lake")
 
     def lake_desc(self, lk, v, tname, has_storage):
         """Meta description without live numbers (snippets are cached): what the page shows, the agency, how often.
@@ -3331,7 +3332,7 @@ class Site(DamPages, SwimPages):
         self.dist.mkdir(parents=True)
         self.css = self.asset("site.css", (SRC / "assets" / "site.css").read_text(encoding="utf-8"))
         # page-type styles, loaded after site.css only by the templates that need them (each page stays within the CSS budget)
-        self.page_css = {k: self.asset(f"{k}.css", (SRC / "assets" / f"{k}.css").read_text(encoding="utf-8")) for k in ("home", "lake", "hub", "content", "list")}
+        self.page_css = {k: self.asset(f"{k}.css", (SRC / "assets" / f"{k}.css").read_text(encoding="utf-8")) for k in ("home", "lake", "hub", "content", "list", "water")}
         self.js = self.asset("site.js", (SRC / "assets" / "site.js").read_text(encoding="utf-8"))
         self.base = (SRC / "templates" / "base.html").read_text(encoding="utf-8")
         self.footer_html = self.footer()
