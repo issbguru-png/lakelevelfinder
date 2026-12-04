@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T01:30:31Z",
+ "generated_at": "2026-12-04T02:30:30Z",
  "alerts": [
-  "datum-mismatch: addicks-reservoir-tx twdb 76.38 ft (2026-12-03) vs USGS-08073000 75.44 ft (2026-12-04T01:00:00Z): intraday hidden",
-  "datum-mismatch: barker-reservoir-tx twdb 69.55 ft (2026-12-03) vs USGS-08072500 71.02 ft (2026-12-04T01:15:00Z): intraday hidden",
-  "datum-mismatch: murvaul-lake-tx twdb 263.74 ft (2026-12-03) vs USGS-08022200 264.27 ft (2026-12-04T01:00:00Z): intraday hidden"
+  "datum-mismatch: addicks-reservoir-tx twdb 76.38 ft (2026-12-03) vs USGS-08073000 75.57 ft (2026-12-04T02:00:00Z): intraday hidden",
+  "datum-mismatch: barker-reservoir-tx twdb 69.55 ft (2026-12-03) vs USGS-08072500 71.21 ft (2026-12-04T02:15:00Z): intraday hidden",
+  "datum-mismatch: murvaul-lake-tx twdb 263.74 ft (2026-12-03) vs USGS-08022200 264.33 ft (2026-12-04T02:00:00Z): intraday hidden"
  ]
 }
