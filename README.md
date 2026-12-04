@@ -13,7 +13,22 @@ python3 pipeline/run.py --source cwms --lake table-rock-lake-mo --dry-run
 python3 -m unittest discover -s tests      # saved fixtures only, no network
 python3 build.py --check                   # build dist/, fail on rule violations
 python3 -m http.server 8093 -d dist -b 127.0.0.1    # local preview
+python3 pipeline/dams.py                   # dam generation schedules + USGS gauges below dams and at swim spots -> data/dams/current.json
+python3 tools/flow_stats.py                # typical daily flow (25th/50th/75th percentile) for those gauges -> data/ref/flow_stats.json (run by hand)
+python3 tools/swim_map.py DIR              # researched swim spot lists (one JSON per state) -> data/ref/swim.json (geocode, lake link, gauge)
 ```
+
+## Dam release schedules and swim spots
+
+- `/dam-release/` + `/dam-release/{dam}/`: 34 dams. Schedules from SWPA (energy.gov/swpa/{weekday}.htm, 18 dams), USACE Nashville
+  (lrn-wc.usace.army.mil/preschedule.shtml, 8 dams, reachable from US networks only) and USACE Mobile (spatialdata.usace.army.mil/Hydropower,
+  an ASP.NET form, 8 dams). Registry `data/ref/dams.json` (source code, lake link, USGS gauge below the dam). Pages: `dampages.py`.
+  "Now" is worked out in the browser in the dam's time zone (site.js), so a cached page never shows an old day as today.
+- `/swim/`, `/swim/{state}/`, `/swim/{state}/{spot}/`, `/swimming-holes-near/{city}/`: spots where the operator allows swimming, each linking
+  to the operator's page; water temperature/flow from the nearest USGS gauge on the same water (lake swim areas show the lake level instead).
+  Registry `data/ref/swim.json` (built by `tools/swim_map.py` from research files kept outside this repo). Pages: `swimpages.py`.
+  Spot pages with neither a gauge reading nor a lake page are built but noindex.
+- The hourly `update` workflow runs `pipeline/dams.py` after the lake pipeline; a failure keeps the last good data.
 
 - `USGS_API_KEY` (optional) raises the USGS rate limit. Set it in your shell for local runs; in Actions it is a repo secret.
 - `build.py --check` fails on broken links or orphan pages, a lake page missing its source link, `<time>` element, datum line or disclaimer, a band or trend string outside the allowed set, a forbidden word, a headline number that differs from `data/current.json`, or a published lake whose mapping is not verified.

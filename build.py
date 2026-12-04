@@ -35,6 +35,8 @@ if not (ROOT / "pipeline" / "effective.py").exists() and os.environ.get("LLF_PIP
 sys.path.insert(1, str(ROOT))
 
 import charts  # noqa: E402
+from dampages import DamPages  # noqa: E402
+from swimpages import SwimPages  # noqa: E402
 from pipeline import derive  # noqa: E402
 from pipeline.effective import effective  # noqa: E402
 try:
@@ -219,7 +221,7 @@ def og_png(w=1200, h=630):
 
 
 # ---------------------------------------------------------------- the site
-class Site:
+class Site(DamPages, SwimPages):
     def __init__(self, now, data_dir, content_dir, dist, batch=None, state=None):
         self.now, self.data, self.content, self.dist = now, Path(data_dir), Path(content_dir), Path(dist)
         self.batch, self.state_filter = batch, (state or "").upper() or None
@@ -237,7 +239,14 @@ class Site:
         self.pages = {}            # path -> {"lastmod", "group", "title", "index": bool, "kind"}
         self.kind = {}             # path -> page kind (lake, history, profile, hub, list, content, home, ...)
         self.lake_by_id = {lk["id"]: lk for lk in self.all_lakes}
+        self.brand, self.site_url = BRAND, SITE_URL
         self.plan()
+
+    def load_ref(self, name):
+        return load_json(self.data / "ref" / name, None)
+
+    def load_data_json(self, rel):
+        return load_json(self.data / rel, None)
 
     # ------------------------------------------------------------ what gets built
     def in_scope(self, lk):
@@ -299,6 +308,8 @@ class Site:
         if any(sub == "guides" for _, _, sub in self.content_pages):
             self.planned.add("/guides/")
         self.live_states = sorted({s for lk in self.live for s in (lk.get("states") or [lk.get("state")])})
+        self.dams_plan()
+        self.swim_plan()
 
     def stats_from_series(self, lid):
         """Stand-in for a missing data/stats/{id}.json: the same pipeline.stats.compute(), run on the stored series."""
@@ -750,6 +761,10 @@ class Site:
                 toc_label="What this level means")
             sec("storage", "drop", "Storage", f'Figures for {E(v.get("when_wd", ""))} ({E(v["short"])}).' if v.get("when_wd") else "",
                 self.storage_block(lk, v))
+        sec("swim", "drop", "Swim spots", "Swim areas at this lake, with the operator's rules.", self.lake_swim_block(lk), toc_label="Swim spots")
+        damb = self.lake_dam_block(lk)
+        sec("dam-release", "clock", "Dam release schedule", "Hydropower generation planned at the dam, as posted by the operator.", damb,
+            toc_label="Dam releases")
         sysb = self.system_block(lk)
         if sysb:
             sec("system", "link", E(sysb[0]), "", sysb[1])
@@ -767,6 +782,8 @@ class Site:
         op = self.operators.get(lk.get("operator"))
         if op:
             foot.append(self.a(f"/operator/{op['slug']}/", f"{op.get('short') or op['name']} lakes"))
+        foot += [self.a(f"/dam-release/{d['id']}/", d["name"] + " schedule") for d in self.dams_by_lake.get(lk["id"], [])
+                 if f"/dam-release/{d['id']}/" in self.planned]
         foot += [self.a("/lowest-lakes/", "Lowest lakes"), self.a("/fullest-lakes/", "Fullest lakes"),
                  self.a("/rising-fastest/", "Rising fastest"), self.a("/falling-fastest/", "Falling fastest"),
                  self.a("/sources/", "Data sources"), self.a("/corrections/", "Report a problem")]
@@ -819,7 +836,7 @@ class Site:
         return d
 
     JUMP = {"changes": "Changes", "last-14-days": "14 days", "records": "Records", "what-it-means": "What it means",
-            "system": "System", "nearby": "Nearby", "about": "Source", "questions": "Questions"}
+            "swim": "Swim spots", "dam-release": "Dam releases", "system": "System", "nearby": "Nearby", "about": "Source", "questions": "Questions"}
 
     def panel(self, v, unknown, pts30=None):
         """The headline panel. The number, band, trend, date and source are text in the HTML; the tank is filled to the
@@ -3201,7 +3218,7 @@ class Site:
         for path, m in sorted(self.pages.items()):
             groups[m["group"]].append((path, m["lastmod"]))
         idx = ['<?xml version="1.0" encoding="UTF-8"?>', '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-        for g in ("lakes", "hubs", "sub", "pages"):
+        for g in ("lakes", "hubs", "sub", "pages", "dams", "swim"):
             entries = groups.get(g)
             if not entries:
                 continue
@@ -3273,7 +3290,7 @@ class Site:
         # most searched lakes whose reading is not past the hard limit (a lake with no current level is not promoted site-wide)
         popular = [(self.lake_url(lk), lk["name"]) for lk in self.top_lakes(40) if self.view(lk)["fresh"] != "unknown"][:6]
         lists = [("/lowest-lakes/", "Lowest lakes"), ("/fullest-lakes/", "Fullest lakes"), ("/rising-fastest/", "Rising fastest"),
-                 ("/falling-fastest/", "Falling fastest")]
+                 ("/falling-fastest/", "Falling fastest")] + ([("/dam-release/", "Dam release schedules")] if "/dam-release/" in self.planned else []) + ([("/swim/", "Swimming holes")] if "/swim/" in self.planned else [])
         guides = [(p, (m.get("h1") or m.get("title", p).split("|")[0]).split("?")[0].split(":")[0].strip())
                   for p, m in ((p, load_fragment(f)[0]) for p, f, sub in self.content_pages if sub == "guides")]
         pages = [("/about/", "About"), ("/sources/", "Data sources and methods"), ("/corrections/", "Report a wrong level"),
@@ -3301,8 +3318,16 @@ class Site:
 
     # ------------------------------------------------------------ build
     def build_all(self):
-        if self.dist.exists():
-            shutil.rmtree(self.dist)
+        for attempt in range(4):             # iCloud-synced folders can briefly hold a file open: retry
+            try:
+                if self.dist.exists():
+                    shutil.rmtree(self.dist)
+                break
+            except OSError:
+                if attempt == 3:
+                    raise
+                import time
+                time.sleep(1.5)
         self.dist.mkdir(parents=True)
         self.css = self.asset("site.css", (SRC / "assets" / "site.css").read_text(encoding="utf-8"))
         # page-type styles, loaded after site.css only by the templates that need them (each page stays within the CSS budget)
@@ -3326,6 +3351,8 @@ class Site:
             self.list_page(how)
         for path, p, sub in self.content_pages:
             self.content_page(path, p, sub)
+        self.build_dams()
+        self.build_swim()
         if "/guides/" in self.planned:
             self.guides_index()
         self.home()

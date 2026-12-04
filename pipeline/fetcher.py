@@ -33,6 +33,10 @@ def looks_like_html(body):
 def check_body(body, expect, content_type=""):
     """Raise FetchError if `body` is not the expected kind ('json', 'csv' or None = anything but HTML)."""
     ct = (content_type or "").lower()
+    if expect == "html":      # a page that is itself the data (schedules); parsers reject the wrong page
+        if not body.strip():
+            raise FetchError("empty body")
+        return
     if looks_like_html(body) or "text/html" in ct:
         raise FetchError("HTML body where data was expected")
     if not body.strip():

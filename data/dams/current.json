@@ -1,0 +1,1723 @@
+{
+ "generated_at": "2026-12-04T14:30:42Z",
+ "schedules": {
+  "broken-bow-dam": {
+   "tz": "America/Chicago",
+   "url": "https://www.energy.gov/swpa/fri.htm",
+   "plant": {
+    "name": "Broken Bow",
+    "units": 2,
+    "capacity_mw": 115.0,
+    "full_cfs": 7900.0
+   },
+   "source": "swpa",
+   "days": {
+    "2026-12-04": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     100.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "fetched_at": "2026-12-04T13:54:55Z"
+  },
+  "denison-dam": {
+   "tz": "America/Chicago",
+   "url": "https://www.energy.gov/swpa/fri.htm",
+   "plant": {
+    "name": "Denison",
+    "units": 2,
+    "capacity_mw": 100.0,
+    "full_cfs": 10400.0
+   },
+   "source": "swpa",
+   "days": {
+    "2026-12-04": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "fetched_at": "2026-12-04T13:54:55Z"
+  },
+  "keystone-dam": {
+   "tz": "America/Chicago",
+   "url": "https://www.energy.gov/swpa/fri.htm",
+   "plant": {
+    "name": "Keystone",
+    "units": 2,
+    "capacity_mw": 80.0,
+    "full_cfs": 12000.0
+   },
+   "source": "swpa",
+   "days": {
+    "2026-12-04": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     35.0,
+     35.0,
+     35.0,
+     35.0,
+     35.0,
+     35.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     35.0,
+     35.0,
+     35.0,
+     35.0,
+     35.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "fetched_at": "2026-12-04T13:54:55Z"
+  },
+  "fort-gibson-dam": {
+   "tz": "America/Chicago",
+   "url": "https://www.energy.gov/swpa/fri.htm",
+   "plant": {
+    "name": "Fort Gibson",
+    "units": 4,
+    "capacity_mw": 50.0,
+    "full_cfs": 10900.0
+   },
+   "source": "swpa",
+   "days": {
+    "2026-12-04": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "fetched_at": "2026-12-04T13:54:55Z"
+  },
+  "webbers-falls-lock-and-dam": {
+   "tz": "America/Chicago",
+   "url": "https://www.energy.gov/swpa/fri.htm",
+   "plant": {
+    "name": "Webbers Falls L&D",
+    "units": 3,
+    "capacity_mw": 69.0,
+    "full_cfs": 35000.0
+   },
+   "source": "swpa",
+   "days": {
+    "2026-12-04": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "fetched_at": "2026-12-04T13:54:55Z"
+  },
+  "tenkiller-ferry-dam": {
+   "tz": "America/Chicago",
+   "url": "https://www.energy.gov/swpa/fri.htm",
+   "plant": {
+    "name": "Tenkiller",
+    "units": 2,
+    "capacity_mw": 45.0,
+    "full_cfs": 4100.0
+   },
+   "source": "swpa",
+   "days": {
+    "2026-12-04": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "fetched_at": "2026-12-04T13:54:55Z"
+  },
+  "eufaula-dam-ok": {
+   "tz": "America/Chicago",
+   "url": "https://www.energy.gov/swpa/fri.htm",
+   "plant": {
+    "name": "Eufaula",
+    "units": 3,
+    "capacity_mw": 103.0,
+    "full_cfs": 15100.0
+   },
+   "source": "swpa",
+   "days": {
+    "2026-12-04": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     30.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     86.0,
+     86.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "fetched_at": "2026-12-04T13:54:55Z"
+  },
+  "robert-s-kerr-lock-and-dam": {
+   "tz": "America/Chicago",
+   "url": "https://www.energy.gov/swpa/fri.htm",
+   "plant": {
+    "name": "Robert S. Kerr L&D",
+    "units": 4,
+    "capacity_mw": 126.0,
+    "full_cfs": 45000.0
+   },
+   "source": "swpa",
+   "days": {
+    "2026-12-04": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     55.0,
+     55.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     55.0,
+     55.0,
+     55.0,
+     55.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "fetched_at": "2026-12-04T13:54:55Z"
+  },
+  "ozark-jeta-taylor-lock-and-dam": {
+   "tz": "America/Chicago",
+   "url": "https://www.energy.gov/swpa/fri.htm",
+   "plant": {
+    "name": "Ozark L&D",
+    "units": 5,
+    "capacity_mw": 115.0,
+    "full_cfs": 75000.0
+   },
+   "source": "swpa",
+   "days": {
+    "2026-12-04": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     60.0,
+     60.0,
+     60.0,
+     60.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "fetched_at": "2026-12-04T13:54:55Z"
+  },
+  "dardanelle-lock-and-dam": {
+   "tz": "America/Chicago",
+   "url": "https://www.energy.gov/swpa/fri.htm",
+   "plant": {
+    "name": "Dardanelle L&D",
+    "units": 4,
+    "capacity_mw": 148.0,
+    "full_cfs": 50000.0
+   },
+   "source": "swpa",
+   "days": {
+    "2026-12-04": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     105.0,
+     105.0,
+     105.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "fetched_at": "2026-12-04T13:54:55Z"
+  },
+  "beaver-dam-ar": {
+   "tz": "America/Chicago",
+   "url": "https://www.energy.gov/swpa/fri.htm",
+   "plant": {
+    "name": "Beaver",
+    "units": 2,
+    "capacity_mw": 128.0,
+    "full_cfs": 8800.0
+   },
+   "source": "swpa",
+   "days": {
+    "2026-12-04": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     56.0,
+     56.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "fetched_at": "2026-12-04T13:54:55Z"
+  },
+  "table-rock-dam": {
+   "tz": "America/Chicago",
+   "url": "https://www.energy.gov/swpa/fri.htm",
+   "plant": {
+    "name": "Table Rock",
+    "units": 4,
+    "capacity_mw": 230.0,
+    "full_cfs": 15100.0
+   },
+   "source": "swpa",
+   "days": {
+    "2026-12-04": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     100.0,
+     40.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     100.0,
+     100.0,
+     50.0,
+     20.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "fetched_at": "2026-12-04T13:54:55Z"
+  },
+  "bull-shoals-dam": {
+   "tz": "America/Chicago",
+   "url": "https://www.energy.gov/swpa/fri.htm",
+   "plant": {
+    "name": "Bull Shoals",
+    "units": 8,
+    "capacity_mw": 391.0,
+    "full_cfs": 26400.0
+   },
+   "source": "swpa",
+   "days": {
+    "2026-12-04": [
+     7.0,
+     7.0,
+     7.0,
+     7.0,
+     7.0,
+     7.0,
+     80.0,
+     7.0,
+     7.0,
+     7.0,
+     55.0,
+     15.0,
+     85.0,
+     15.0,
+     10.0,
+     50.0,
+     150.0,
+     250.0,
+     150.0,
+     50.0,
+     7.0,
+     7.0,
+     7.0,
+     7.0
+    ]
+   },
+   "fetched_at": "2026-12-04T13:54:55Z"
+  },
+  "norfork-dam": {
+   "tz": "America/Chicago",
+   "url": "https://www.energy.gov/swpa/fri.htm",
+   "plant": {
+    "name": "Norfork",
+    "units": 2,
+    "capacity_mw": 92.0,
+    "full_cfs": 7200.0
+   },
+   "source": "swpa",
+   "days": {
+    "2026-12-04": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     40.0,
+     40.0,
+     40.0,
+     40.0,
+     40.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "fetched_at": "2026-12-04T13:54:55Z"
+  },
+  "greers-ferry-dam": {
+   "tz": "America/Chicago",
+   "url": "https://www.energy.gov/swpa/fri.htm",
+   "plant": {
+    "name": "Greers Ferry",
+    "units": 2,
+    "capacity_mw": 110.0,
+    "full_cfs": 7900.0
+   },
+   "source": "swpa",
+   "days": {
+    "2026-12-04": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     88.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "fetched_at": "2026-12-04T13:54:55Z"
+  },
+  "stockton-dam": {
+   "tz": "America/Chicago",
+   "url": "https://www.energy.gov/swpa/fri.htm",
+   "plant": {
+    "name": "Stockton",
+    "units": 1,
+    "capacity_mw": 52.0,
+    "full_cfs": 8300.0
+   },
+   "source": "swpa",
+   "days": {
+    "2026-12-04": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "fetched_at": "2026-12-04T13:54:55Z"
+  },
+  "harry-s-truman-dam": {
+   "tz": "America/Chicago",
+   "url": "https://www.energy.gov/swpa/fri.htm",
+   "plant": {
+    "name": "Harry S Truman",
+    "units": 6,
+    "capacity_mw": 184.0,
+    "full_cfs": 65000.0
+   },
+   "source": "swpa",
+   "days": {
+    "2026-12-04": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "fetched_at": "2026-12-04T13:54:55Z"
+  },
+  "clarence-cannon-dam": {
+   "tz": "America/Chicago",
+   "url": "https://www.energy.gov/swpa/fri.htm",
+   "plant": {
+    "name": "Clarence Cannon",
+    "units": 2,
+    "capacity_mw": 70.0,
+    "full_cfs": 12900.0
+   },
+   "source": "swpa",
+   "days": {
+    "2026-12-04": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     50.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "fetched_at": "2026-12-04T13:54:55Z"
+  },
+  "allatoona-dam": {
+   "tz": "America/New_York",
+   "url": "https://spatialdata.usace.army.mil/Hydropower/",
+   "source": "sam",
+   "days": {
+    "2026-12-04": [
+     22.0,
+     22.0,
+     22.0,
+     22.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   },
+   "fetched_at": "2026-12-04T13:54:57Z"
+  },
+  "buford-dam": {
+   "tz": "America/New_York",
+   "url": "https://spatialdata.usace.army.mil/Hydropower/",
+   "source": "sam",
+   "days": {
+    "2026-12-04": [
+     6.0,
+     42.0,
+     50.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0
+    ]
+   },
+   "fetched_at": "2026-12-04T13:54:57Z"
+  },
+  "carters-dam": {
+   "tz": "America/New_York",
+   "url": "https://spatialdata.usace.army.mil/Hydropower/",
+   "source": "sam",
+   "days": {
+    "2026-12-04": [
+     -141.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "fetched_at": "2026-12-04T13:54:57Z"
+  },
+  "robert-f-henry-lock-and-dam": {
+   "tz": "America/Chicago",
+   "url": "https://spatialdata.usace.army.mil/Hydropower/",
+   "source": "sam",
+   "days": {
+    "2026-12-04": [
+     41.0,
+     41.0,
+     41.0,
+     41.0,
+     41.0,
+     41.0,
+     41.0,
+     41.0,
+     21.0,
+     21.0,
+     21.0,
+     21.0,
+     21.0,
+     21.0,
+     21.0,
+     41.0,
+     41.0,
+     41.0,
+     41.0,
+     41.0,
+     41.0,
+     41.0,
+     41.0,
+     41.0
+    ]
+   },
+   "fetched_at": "2026-12-04T13:54:57Z"
+  },
+  "millers-ferry-lock-and-dam": {
+   "tz": "America/New_York",
+   "url": "https://spatialdata.usace.army.mil/Hydropower/",
+   "source": "sam",
+   "days": {
+    "2026-12-04": [
+     0.0,
+     48.0,
+     48.0,
+     48.0,
+     48.0,
+     48.0,
+     48.0,
+     48.0,
+     48.0,
+     48.0,
+     72.0,
+     72.0,
+     72.0,
+     72.0,
+     72.0,
+     72.0,
+     48.0,
+     48.0,
+     48.0,
+     48.0,
+     48.0,
+     48.0,
+     48.0,
+     48.0
+    ]
+   },
+   "fetched_at": "2026-12-04T13:54:57Z"
+  },
+  "walter-f-george-dam": {
+   "tz": "America/Chicago",
+   "url": "https://spatialdata.usace.army.mil/Hydropower/",
+   "source": "sam",
+   "days": {
+    "2026-12-04": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     80.0,
+     80.0,
+     80.0,
+     80.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "fetched_at": "2026-12-04T13:54:57Z"
+  },
+  "west-point-dam": {
+   "tz": "America/New_York",
+   "url": "https://spatialdata.usace.army.mil/Hydropower/",
+   "source": "sam",
+   "days": {
+    "2026-12-04": [
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     42.0
+    ]
+   },
+   "fetched_at": "2026-12-04T13:54:57Z"
+  }
+ },
+ "gauges": {
+  "USGS-023432415": {
+   "00060": {
+    "value": 373.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T14:00:00Z",
+    "approval": "Provisional"
+   },
+   "00010": {
+    "value": 15.3,
+    "unit": "degC",
+    "at": "2026-12-04T14:00:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": 101.77,
+    "unit": "ft",
+    "at": "2026-12-04T14:00:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-07076517": {
+   "00065": {
+    "value": 3.35,
+    "unit": "ft",
+    "at": "2026-12-04T13:45:00Z",
+    "approval": "Provisional"
+   },
+   "00060": {
+    "value": 140.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T13:45:00Z",
+    "approval": "Provisional"
+   },
+   "00010": {
+    "value": 9.4,
+    "unit": "degC",
+    "at": "2026-12-04T13:45:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-02358000": {
+   "00060": {
+    "value": 6830.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T14:00:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": 39.23,
+    "unit": "ft",
+    "at": "2026-12-04T14:00:00Z",
+    "approval": "Provisional"
+   },
+   "00010": {
+    "value": 16.0,
+    "unit": "degC",
+    "at": "2026-12-04T14:00:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-02334430": {
+   "00060": {
+    "value": 636.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T14:15:00Z",
+    "approval": "Provisional"
+   },
+   "00010": {
+    "value": 11.6,
+    "unit": "degC",
+    "at": "2026-12-04T14:15:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": -0.53,
+    "unit": "ft",
+    "at": "2026-12-04T14:15:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-02382500": {
+   "00065": {
+    "value": 6.72,
+    "unit": "ft",
+    "at": "2026-12-04T14:15:00Z",
+    "approval": "Provisional"
+   },
+   "00010": {
+    "value": 15.0,
+    "unit": "degC",
+    "at": "2026-12-04T14:15:00Z",
+    "approval": "Provisional"
+   },
+   "00060": {
+    "value": 1760.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T14:15:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-02394000": {
+   "00010": {
+    "value": 14.4,
+    "unit": "degC",
+    "at": "2026-12-04T14:15:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": 1.22,
+    "unit": "ft",
+    "at": "2026-12-04T14:15:00Z",
+    "approval": "Provisional"
+   },
+   "00060": {
+    "value": 418.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T14:15:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-02339500": {
+   "00060": {
+    "value": 996.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T14:00:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": 2.44,
+    "unit": "ft",
+    "at": "2026-12-04T14:00:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-03414100": {
+   "00065": {
+    "value": 28.06,
+    "unit": "ft",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   },
+   "00060": {
+    "value": 4370.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-06919020": {
+   "00060": {
+    "value": 61.2,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T13:45:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": 5.6,
+    "unit": "ft",
+    "at": "2026-12-04T13:45:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-05507800": {
+   "00065": {
+    "value": 1.99,
+    "unit": "ft",
+    "at": "2026-12-04T14:00:00Z",
+    "approval": "Provisional"
+   },
+   "00060": {
+    "value": 55.8,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T14:00:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-07164480": {
+   "00060": {
+    "value": 1250.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T13:45:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": 8.45,
+    "unit": "ft",
+    "at": "2026-12-04T13:45:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-07198000": {
+   "00010": {
+    "value": 15.1,
+    "unit": "degC",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   },
+   "00060": {
+    "value": 28.6,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": 6.2,
+    "unit": "ft",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-07339000": {
+   "00065": {
+    "value": 0.86,
+    "unit": "ft",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   },
+   "00060": {
+    "value": 166.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   },
+   "00010": {
+    "value": 13.3,
+    "unit": "degC",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-07245000": {
+   "00060": {
+    "value": 264.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": 1.62,
+    "unit": "ft",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-03424860": {
+   "00065": {
+    "value": 7.08,
+    "unit": "ft",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   },
+   "00060": {
+    "value": 903.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-03431500": {
+   "00060": {
+    "value": 7000.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": 17.87,
+    "unit": "ft",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-03430200": {
+   "00060": {
+    "value": 5570.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T14:00:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": 9.78,
+    "unit": "ft",
+    "at": "2026-12-04T14:00:00Z",
+    "approval": "Provisional"
+   },
+   "00010": {
+    "value": 13.6,
+    "unit": "degC",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-07331600": {
+   "00060": {
+    "value": 46.2,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T14:00:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": 3.81,
+    "unit": "ft",
+    "at": "2026-12-04T14:00:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-07060710": {
+   "00010": {
+    "value": 11.0,
+    "unit": "degC",
+    "at": "2026-12-04T14:00:00Z",
+    "approval": "Provisional"
+   },
+   "00060": {
+    "value": 21.9,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T14:00:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": 1.83,
+    "unit": "ft",
+    "at": "2026-12-04T14:00:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-07074500": {
+   "00060": {
+    "value": 8410.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T14:00:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": 3.07,
+    "unit": "ft",
+    "at": "2026-12-04T14:00:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-07055680": {
+   "00065": {
+    "value": 3.04,
+    "unit": "ft",
+    "at": "2026-12-04T14:15:00Z",
+    "approval": "Provisional"
+   },
+   "00060": {
+    "value": 19.3,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T14:15:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-07055660": {
+   "00060": {
+    "value": 40.5,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T14:15:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": 3.44,
+    "unit": "ft",
+    "at": "2026-12-04T14:15:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-07340300": {
+   "00065": {
+    "value": 2.31,
+    "unit": "ft",
+    "at": "2026-12-04T14:15:00Z",
+    "approval": "Provisional"
+   },
+   "00010": {
+    "value": 11.6,
+    "unit": "degC",
+    "at": "2026-12-04T14:15:00Z",
+    "approval": "Provisional"
+   },
+   "00060": {
+    "value": 39.9,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T14:15:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-09504420": {
+   "00065": {
+    "value": 3.21,
+    "unit": "ft",
+    "at": "2026-12-04T13:45:00Z",
+    "approval": "Provisional"
+   },
+   "00010": {
+    "value": 11.8,
+    "unit": "degC",
+    "at": "2026-11-02T02:15:00Z",
+    "approval": "Provisional"
+   },
+   "00060": {
+    "value": 336.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T13:45:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-11264500": {
+   "00060": {
+    "value": 71.4,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   },
+   "00010": {
+    "value": 2.9,
+    "unit": "degC",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": 1.78,
+    "unit": "ft",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-11266500": {
+   "00065": {
+    "value": 2.17,
+    "unit": "ft",
+    "at": "2026-12-04T14:00:00Z",
+    "approval": "Provisional"
+   },
+   "00060": {
+    "value": 143.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T14:00:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-02313098": {
+   "00060": {
+    "value": 570.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T14:15:00Z",
+    "approval": "Provisional"
+   },
+   "00010": {
+    "value": 23.3,
+    "unit": "degC",
+    "at": "2025-11-14T18:45:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": 5.83,
+    "unit": "ft",
+    "at": "2026-12-04T14:15:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-02323566": {
+   "00010": {
+    "value": 22.6,
+    "unit": "degC",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": 1.01,
+    "unit": "ft",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   },
+   "00060": {
+    "value": 206.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-02235500": {
+   "00065": {
+    "value": 7.59,
+    "unit": "ft",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   },
+   "00010": {
+    "value": 23.4,
+    "unit": "degC",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   },
+   "00060": {
+    "value": 157.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-02234600": {
+   "00010": {
+    "value": 24.2,
+    "unit": "degC",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-02310525": {
+   "00060": {
+    "value": 144.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T14:15:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-02358795": {
+   "00010": {
+    "value": 21.0,
+    "unit": "degC",
+    "at": "2026-12-04T14:15:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": 76.62,
+    "unit": "ft",
+    "at": "2026-12-04T14:15:00Z",
+    "approval": "Provisional"
+   },
+   "00060": {
+    "value": 63.0,
+    "unit": "ft^3/s",
+    "at": "2006-10-01T04:30:00Z",
+    "approval": "Approved"
+   }
+  },
+  "USGS-02322700": {
+   "00010": {
+    "value": 21.7,
+    "unit": "degC",
+    "at": "2026-12-04T13:45:00Z",
+    "approval": "Provisional"
+   },
+   "00060": {
+    "value": 228.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T13:45:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": 14.89,
+    "unit": "ft",
+    "at": "2026-12-04T13:45:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-02319302": {
+   "00010": {
+    "value": 21.3,
+    "unit": "degC",
+    "at": "2026-12-04T13:45:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": 8.74,
+    "unit": "ft",
+    "at": "2026-12-04T13:45:00Z",
+    "approval": "Provisional"
+   },
+   "00060": {
+    "value": 88.7,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-02322400": {
+   "00065": {
+    "value": 21.15,
+    "unit": "ft",
+    "at": "2026-12-04T14:15:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-02323502": {
+   "00065": {
+    "value": 2.93,
+    "unit": "ft",
+    "at": "2026-12-04T13:45:00Z",
+    "approval": "Provisional"
+   },
+   "00060": {
+    "value": 85.6,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T13:45:00Z",
+    "approval": "Provisional"
+   },
+   "00010": {
+    "value": 23.0,
+    "unit": "degC",
+    "at": "2026-12-04T13:45:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-02236160": {
+   "00060": {
+    "value": 70.4,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T13:45:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": 3.47,
+    "unit": "ft",
+    "at": "2026-12-04T13:45:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-02234610": {
+   "00010": {
+    "value": 24.0,
+    "unit": "degC",
+    "at": "2026-12-04T13:45:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-07064533": {
+   "00065": {
+    "value": 0.77,
+    "unit": "ft",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   },
+   "00060": {
+    "value": 196.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-07061270": {
+   "00010": {
+    "value": 10.8,
+    "unit": "degC",
+    "at": "2026-12-04T14:00:00Z",
+    "approval": "Provisional"
+   },
+   "00060": {
+    "value": 35.7,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T14:15:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": 1.32,
+    "unit": "ft",
+    "at": "2026-12-04T14:15:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-07329780": {
+   "00060": {
+    "value": 8.38,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": 1.42,
+    "unit": "ft",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-07331300": {
+   "00060": {
+    "value": 29.1,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": 10.9,
+    "unit": "ft",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-08155500": {
+   "00060": {
+    "value": 10.5,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T14:00:00Z",
+    "approval": "Provisional"
+   },
+   "00010": {
+    "value": 21.9,
+    "unit": "degC",
+    "at": "2026-12-04T14:00:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": 21.59,
+    "unit": "ft",
+    "at": "2026-12-04T14:00:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-08153500": {
+   "00065": {
+    "value": 10.35,
+    "unit": "ft",
+    "at": "2026-12-04T14:00:00Z",
+    "approval": "Provisional"
+   },
+   "00060": {
+    "value": 28.7,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T14:00:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-08168913": {
+   "00065": {
+    "value": 1.92,
+    "unit": "ft",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   },
+   "00060": {
+    "value": 49.2,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T13:30:00Z",
+    "approval": "Provisional"
+   }
+  },
+  "USGS-08169000": {
+   "00060": {
+    "value": 165.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-04T13:45:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": 3.71,
+    "unit": "ft",
+    "at": "2026-12-04T13:45:00Z",
+    "approval": "Provisional"
+   }
+  }
+ },
+ "errors": {},
+ "sources": {
+  "swpa": "https://www.energy.gov/swpa/generation-schedules",
+  "lrn": "https://www.lrn-wc.usace.army.mil/preschedule.shtml",
+  "sam": "https://spatialdata.usace.army.mil/Hydropower/"
+ }
+}

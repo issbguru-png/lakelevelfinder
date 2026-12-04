@@ -1,0 +1,728 @@
+[
+ {
+  "id": "broken-bow-dam",
+  "name": "Broken Bow Dam",
+  "short": "Broken Bow",
+  "also": [],
+  "river": "Mountain Fork River",
+  "state": "OK",
+  "states": [
+   "OK"
+  ],
+  "tz": "America/Chicago",
+  "lake_id": "broken-bow-lake-ok",
+  "schedule": {
+   "source": "swpa",
+   "code": "BBD"
+  },
+  "gauge": {
+   "site": "USGS-07339000",
+   "state": "OK",
+   "name": "Mountain Fork near Eagletown, OK"
+  }
+ },
+ {
+  "id": "denison-dam",
+  "name": "Denison Dam",
+  "short": "Denison",
+  "also": [
+   "Lake Texoma dam"
+  ],
+  "river": "Red River",
+  "state": "TX",
+  "states": [
+   "TX",
+   "OK"
+  ],
+  "tz": "America/Chicago",
+  "lake_id": "lake-texoma-tx",
+  "schedule": {
+   "source": "swpa",
+   "code": "DEN"
+  },
+  "gauge": {
+   "site": "USGS-07331600",
+   "state": "TX",
+   "name": "Red River at Denison Dam near Denison, TX"
+  }
+ },
+ {
+  "id": "keystone-dam",
+  "name": "Keystone Dam",
+  "short": "Keystone",
+  "also": [],
+  "river": "Arkansas River",
+  "state": "OK",
+  "states": [
+   "OK"
+  ],
+  "tz": "America/Chicago",
+  "lake_id": "keystone-lake-ok",
+  "schedule": {
+   "source": "swpa",
+   "code": "KEY"
+  },
+  "gauge": {
+   "site": "USGS-07164480",
+   "state": "OK",
+   "name": "Arkansas River at SH 344 near Tulsa, OK"
+  }
+ },
+ {
+  "id": "fort-gibson-dam",
+  "name": "Fort Gibson Dam",
+  "short": "Fort Gibson",
+  "also": [],
+  "river": "Grand (Neosho) River",
+  "state": "OK",
+  "states": [
+   "OK"
+  ],
+  "tz": "America/Chicago",
+  "lake_id": "fort-gibson-lake-ok",
+  "schedule": {
+   "source": "swpa",
+   "code": "FGD"
+  },
+  "gauge": null
+ },
+ {
+  "id": "webbers-falls-lock-and-dam",
+  "name": "Webbers Falls Lock and Dam",
+  "short": "Webbers Falls",
+  "also": [
+   "Webber Falls dam"
+  ],
+  "river": "Arkansas River",
+  "state": "OK",
+  "states": [
+   "OK"
+  ],
+  "tz": "America/Chicago",
+  "lake_id": null,
+  "schedule": {
+   "source": "swpa",
+   "code": "WFD"
+  },
+  "gauge": null
+ },
+ {
+  "id": "tenkiller-ferry-dam",
+  "name": "Tenkiller Ferry Dam",
+  "short": "Tenkiller",
+  "also": [
+   "Tenkiller Dam"
+  ],
+  "river": "Illinois River",
+  "state": "OK",
+  "states": [
+   "OK"
+  ],
+  "tz": "America/Chicago",
+  "lake_id": "lake-tenkiller-ok",
+  "schedule": {
+   "source": "swpa",
+   "code": "TKD"
+  },
+  "gauge": {
+   "site": "USGS-07198000",
+   "state": "OK",
+   "name": "Illinois River near Gore, OK"
+  }
+ },
+ {
+  "id": "eufaula-dam-ok",
+  "name": "Eufaula Dam",
+  "short": "Eufaula",
+  "also": [
+   "Lake Eufaula dam"
+  ],
+  "river": "Canadian River",
+  "state": "OK",
+  "states": [
+   "OK"
+  ],
+  "tz": "America/Chicago",
+  "lake_id": "lake-eufaula-ok",
+  "schedule": {
+   "source": "swpa",
+   "code": "EUF"
+  },
+  "gauge": {
+   "site": "USGS-07245000",
+   "state": "OK",
+   "name": "Canadian River near Whitefield, OK"
+  }
+ },
+ {
+  "id": "robert-s-kerr-lock-and-dam",
+  "name": "Robert S. Kerr Lock and Dam",
+  "short": "Robert S. Kerr",
+  "also": [],
+  "river": "Arkansas River",
+  "state": "OK",
+  "states": [
+   "OK"
+  ],
+  "tz": "America/Chicago",
+  "lake_id": null,
+  "schedule": {
+   "source": "swpa",
+   "code": "RSK"
+  },
+  "gauge": null
+ },
+ {
+  "id": "ozark-jeta-taylor-lock-and-dam",
+  "name": "Ozark-Jeta Taylor Lock and Dam",
+  "short": "Ozark",
+  "also": [
+   "Ozark Lock and Dam"
+  ],
+  "river": "Arkansas River",
+  "state": "AR",
+  "states": [
+   "AR"
+  ],
+  "tz": "America/Chicago",
+  "lake_id": null,
+  "schedule": {
+   "source": "swpa",
+   "code": "OZK"
+  },
+  "gauge": null
+ },
+ {
+  "id": "dardanelle-lock-and-dam",
+  "name": "Dardanelle Lock and Dam",
+  "short": "Dardanelle",
+  "also": [],
+  "river": "Arkansas River",
+  "state": "AR",
+  "states": [
+   "AR"
+  ],
+  "tz": "America/Chicago",
+  "lake_id": null,
+  "schedule": {
+   "source": "swpa",
+   "code": "DAD"
+  },
+  "gauge": null
+ },
+ {
+  "id": "beaver-dam-ar",
+  "name": "Beaver Dam",
+  "short": "Beaver",
+  "also": [
+   "Beaver Lake dam"
+  ],
+  "river": "White River",
+  "state": "AR",
+  "states": [
+   "AR"
+  ],
+  "tz": "America/Chicago",
+  "lake_id": "beaver-lake-ar",
+  "schedule": {
+   "source": "swpa",
+   "code": "BEV"
+  },
+  "gauge": null
+ },
+ {
+  "id": "table-rock-dam",
+  "name": "Table Rock Dam",
+  "short": "Table Rock",
+  "also": [
+   "Lake Taneycomo"
+  ],
+  "river": "White River (Lake Taneycomo)",
+  "state": "MO",
+  "states": [
+   "MO"
+  ],
+  "tz": "America/Chicago",
+  "lake_id": "table-rock-lake-mo",
+  "schedule": {
+   "source": "swpa",
+   "code": "TRD"
+  },
+  "gauge": null
+ },
+ {
+  "id": "bull-shoals-dam",
+  "name": "Bull Shoals Dam",
+  "short": "Bull Shoals",
+  "also": [],
+  "river": "White River",
+  "state": "AR",
+  "states": [
+   "AR"
+  ],
+  "tz": "America/Chicago",
+  "lake_id": "bull-shoals-lake-ar",
+  "schedule": {
+   "source": "swpa",
+   "code": "BSD"
+  },
+  "gauge": null
+ },
+ {
+  "id": "norfork-dam",
+  "name": "Norfork Dam",
+  "short": "Norfork",
+  "also": [],
+  "river": "North Fork River",
+  "state": "AR",
+  "states": [
+   "AR"
+  ],
+  "tz": "America/Chicago",
+  "lake_id": "norfork-lake-ar",
+  "schedule": {
+   "source": "swpa",
+   "code": "NFD"
+  },
+  "gauge": null
+ },
+ {
+  "id": "greers-ferry-dam",
+  "name": "Greers Ferry Dam",
+  "short": "Greers Ferry",
+  "also": [],
+  "river": "Little Red River",
+  "state": "AR",
+  "states": [
+   "AR"
+  ],
+  "tz": "America/Chicago",
+  "lake_id": "greers-ferry-lake-ar",
+  "schedule": {
+   "source": "swpa",
+   "code": "GFD"
+  },
+  "gauge": {
+   "site": "USGS-07076517",
+   "state": "AR",
+   "name": "Little Red River near Dewey, AR"
+  }
+ },
+ {
+  "id": "stockton-dam",
+  "name": "Stockton Dam",
+  "short": "Stockton",
+  "also": [],
+  "river": "Sac River",
+  "state": "MO",
+  "states": [
+   "MO"
+  ],
+  "tz": "America/Chicago",
+  "lake_id": "stockton-lake-mo",
+  "schedule": {
+   "source": "swpa",
+   "code": "STD"
+  },
+  "gauge": {
+   "site": "USGS-06919020",
+   "state": "MO",
+   "name": "Sac River at Hwy J below Stockton, MO"
+  }
+ },
+ {
+  "id": "harry-s-truman-dam",
+  "name": "Harry S. Truman Dam",
+  "short": "Truman",
+  "also": [
+   "Truman Dam"
+  ],
+  "river": "Osage River",
+  "state": "MO",
+  "states": [
+   "MO"
+  ],
+  "tz": "America/Chicago",
+  "lake_id": "truman-lake-mo",
+  "schedule": {
+   "source": "swpa",
+   "code": "HST"
+  },
+  "gauge": null
+ },
+ {
+  "id": "clarence-cannon-dam",
+  "name": "Clarence Cannon Dam",
+  "short": "Clarence Cannon",
+  "also": [
+   "Mark Twain Lake dam"
+  ],
+  "river": "Salt River",
+  "state": "MO",
+  "states": [
+   "MO"
+  ],
+  "tz": "America/Chicago",
+  "lake_id": "mark-twain-lake-mo",
+  "schedule": {
+   "source": "swpa",
+   "code": "CAN"
+  },
+  "gauge": {
+   "site": "USGS-05507800",
+   "state": "MO",
+   "name": "Salt River near Center, MO"
+  }
+ },
+ {
+  "id": "wolf-creek-dam",
+  "name": "Wolf Creek Dam",
+  "short": "Wolf Creek",
+  "also": [
+   "Lake Cumberland dam"
+  ],
+  "river": "Cumberland River",
+  "state": "KY",
+  "states": [
+   "KY"
+  ],
+  "tz": "America/Chicago",
+  "lake_id": "lake-cumberland-ky",
+  "schedule": {
+   "source": "lrn",
+   "code": "Wolf Creek"
+  },
+  "gauge": {
+   "site": "USGS-03414100",
+   "state": "KY",
+   "name": "Cumberland River at Burkesville, KY"
+  }
+ },
+ {
+  "id": "dale-hollow-dam",
+  "name": "Dale Hollow Dam",
+  "short": "Dale Hollow",
+  "also": [],
+  "river": "Obey River",
+  "state": "TN",
+  "states": [
+   "TN"
+  ],
+  "tz": "America/Chicago",
+  "lake_id": "dale-hollow-lake-tn",
+  "schedule": {
+   "source": "lrn",
+   "code": "Dale Hollow"
+  },
+  "gauge": null
+ },
+ {
+  "id": "cordell-hull-dam",
+  "name": "Cordell Hull Dam",
+  "short": "Cordell Hull",
+  "also": [
+   "Cordell Hull Lock and Dam"
+  ],
+  "river": "Cumberland River",
+  "state": "TN",
+  "states": [
+   "TN"
+  ],
+  "tz": "America/Chicago",
+  "lake_id": null,
+  "schedule": {
+   "source": "lrn",
+   "code": "Cordell Hull"
+  },
+  "gauge": null
+ },
+ {
+  "id": "center-hill-dam",
+  "name": "Center Hill Dam",
+  "short": "Center Hill",
+  "also": [
+   "Caney Fork"
+  ],
+  "river": "Caney Fork River",
+  "state": "TN",
+  "states": [
+   "TN"
+  ],
+  "tz": "America/Chicago",
+  "lake_id": "center-hill-lake-tn",
+  "schedule": {
+   "source": "lrn",
+   "code": "Center Hill"
+  },
+  "gauge": {
+   "site": "USGS-03424860",
+   "state": "TN",
+   "name": "Caney Fork at Stonewall, TN"
+  }
+ },
+ {
+  "id": "old-hickory-dam",
+  "name": "Old Hickory Dam",
+  "short": "Old Hickory",
+  "also": [
+   "Old Hickory Lock and Dam"
+  ],
+  "river": "Cumberland River",
+  "state": "TN",
+  "states": [
+   "TN"
+  ],
+  "tz": "America/Chicago",
+  "lake_id": "old-hickory-lake-tn",
+  "schedule": {
+   "source": "lrn",
+   "code": "Old Hickory"
+  },
+  "gauge": {
+   "site": "USGS-03431500",
+   "state": "TN",
+   "name": "Cumberland River at Nashville, TN"
+  }
+ },
+ {
+  "id": "j-percy-priest-dam",
+  "name": "J. Percy Priest Dam",
+  "short": "Percy Priest",
+  "also": [
+   "Percy Priest Dam"
+  ],
+  "river": "Stones River",
+  "state": "TN",
+  "states": [
+   "TN"
+  ],
+  "tz": "America/Chicago",
+  "lake_id": "percy-priest-lake-tn",
+  "schedule": {
+   "source": "lrn",
+   "code": "J Percy Priest"
+  },
+  "gauge": {
+   "site": "USGS-03430200",
+   "state": "TN",
+   "name": "Stones River at US Hwy 70 near Donelson, TN"
+  }
+ },
+ {
+  "id": "cheatham-dam",
+  "name": "Cheatham Dam",
+  "short": "Cheatham",
+  "also": [
+   "Cheatham Lock and Dam"
+  ],
+  "river": "Cumberland River",
+  "state": "TN",
+  "states": [
+   "TN"
+  ],
+  "tz": "America/Chicago",
+  "lake_id": null,
+  "schedule": {
+   "source": "lrn",
+   "code": "Cheatham"
+  },
+  "gauge": null
+ },
+ {
+  "id": "barkley-dam",
+  "name": "Barkley Dam",
+  "short": "Barkley",
+  "also": [],
+  "river": "Cumberland River",
+  "state": "KY",
+  "states": [
+   "KY"
+  ],
+  "tz": "America/Chicago",
+  "lake_id": "lake-barkley-ky",
+  "schedule": {
+   "source": "lrn",
+   "code": "Barkley"
+  },
+  "gauge": null
+ },
+ {
+  "id": "allatoona-dam",
+  "name": "Allatoona Dam",
+  "short": "Allatoona",
+  "also": [],
+  "river": "Etowah River",
+  "state": "GA",
+  "states": [
+   "GA"
+  ],
+  "tz": "America/New_York",
+  "lake_id": "lake-allatoona-ga",
+  "schedule": {
+   "source": "sam",
+   "code": "1"
+  },
+  "gauge": {
+   "site": "USGS-02394000",
+   "state": "GA",
+   "name": "Etowah River at Allatoona Dam above Cartersville, GA"
+  }
+ },
+ {
+  "id": "buford-dam",
+  "name": "Buford Dam",
+  "short": "Buford",
+  "also": [
+   "Lake Lanier dam"
+  ],
+  "river": "Chattahoochee River",
+  "state": "GA",
+  "states": [
+   "GA"
+  ],
+  "tz": "America/New_York",
+  "lake_id": "lake-lanier-ga",
+  "schedule": {
+   "source": "sam",
+   "code": "2"
+  },
+  "gauge": {
+   "site": "USGS-02334430",
+   "state": "GA",
+   "name": "Chattahoochee River at Buford Dam near Buford, GA"
+  }
+ },
+ {
+  "id": "carters-dam",
+  "name": "Carters Dam",
+  "short": "Carters",
+  "also": [],
+  "river": "Coosawattee River",
+  "state": "GA",
+  "states": [
+   "GA"
+  ],
+  "tz": "America/New_York",
+  "lake_id": "carters-lake-ga",
+  "schedule": {
+   "source": "sam",
+   "code": "3"
+  },
+  "gauge": {
+   "site": "USGS-02382500",
+   "state": "GA",
+   "name": "Coosawattee River at Carters, GA"
+  }
+ },
+ {
+  "id": "jim-woodruff-dam",
+  "name": "Jim Woodruff Dam",
+  "short": "Jim Woodruff",
+  "also": [
+   "Lake Seminole dam"
+  ],
+  "river": "Apalachicola River",
+  "state": "FL",
+  "states": [
+   "FL",
+   "GA"
+  ],
+  "tz": "America/New_York",
+  "lake_id": "lake-seminole-fl",
+  "schedule": {
+   "source": "sam",
+   "code": "8"
+  },
+  "gauge": {
+   "site": "USGS-02358000",
+   "state": "FL",
+   "name": "Apalachicola River at Chattahoochee, FL"
+  }
+ },
+ {
+  "id": "robert-f-henry-lock-and-dam",
+  "name": "Robert F. Henry Lock and Dam",
+  "short": "Jones Bluff",
+  "also": [
+   "Jones Bluff"
+  ],
+  "river": "Alabama River",
+  "state": "AL",
+  "states": [
+   "AL"
+  ],
+  "tz": "America/Chicago",
+  "lake_id": null,
+  "schedule": {
+   "source": "sam",
+   "code": "7"
+  },
+  "gauge": null
+ },
+ {
+  "id": "millers-ferry-lock-and-dam",
+  "name": "Millers Ferry Lock and Dam",
+  "short": "Millers Ferry",
+  "also": [],
+  "river": "Alabama River",
+  "state": "AL",
+  "states": [
+   "AL"
+  ],
+  "tz": "America/Chicago",
+  "lake_id": null,
+  "schedule": {
+   "source": "sam",
+   "code": "5"
+  },
+  "gauge": null
+ },
+ {
+  "id": "walter-f-george-dam",
+  "name": "Walter F. George Dam",
+  "short": "Walter F. George",
+  "also": [
+   "Fort Gaines dam",
+   "Lake Eufaula (Alabama-Georgia)"
+  ],
+  "river": "Chattahoochee River",
+  "state": "GA",
+  "states": [
+   "GA",
+   "AL"
+  ],
+  "tz": "America/New_York",
+  "lake_id": "walter-f-george-lake-ga",
+  "schedule": {
+   "source": "sam",
+   "code": "6"
+  },
+  "gauge": {
+   "site": "USGS-023432415",
+   "state": "AL",
+   "name": "Chattahoochee River 0.36 mi below Walter F. George Dam near Fort Gaines, GA"
+  }
+ },
+ {
+  "id": "west-point-dam",
+  "name": "West Point Dam",
+  "short": "West Point",
+  "also": [],
+  "river": "Chattahoochee River",
+  "state": "GA",
+  "states": [
+   "GA"
+  ],
+  "tz": "America/New_York",
+  "lake_id": "west-point-lake-ga",
+  "schedule": {
+   "source": "sam",
+   "code": "4"
+  },
+  "gauge": {
+   "site": "USGS-02339500",
+   "state": "GA",
+   "name": "Chattahoochee River at West Point, GA"
+  }
+ }
+]

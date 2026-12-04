@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=UA-173926168-1"></script>
+        <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'UA-173926168-1');
+        </script>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0">
+        <meta name="description" content="Water Management - Nashville District - USACE">
+        <meta name="keywords" content="wolf creek,dale hollow,center hill,j percy priest, cordell hull, old hickory, cheatham, barkley, laurel, martins fork,water,gages,flow,stage,lakes,water quality,elevation,precipitation,basin conditions,hydropower,preschedule">
+        <meta name="author" content="LRN Water Management">
+
+        <title>Project Hydropower Schedule</title>
+        <!-- Bootstrap core CSS -->
+        <link rel="stylesheet" type="text/css" href="package/bootstrap/dist/css/bootstrap.min.css">
+        <link rel="stylesheet" type="text/css" href="css/local/local.css">
+        <link rel="shortcut icon" href="favicon.ico">
+    </head>
+    <body>
+        
+<!-- START OF HEADER -->
+    <div class="container-fluid bg-dark">
+    <div class="container">
+        <nav class="navbar navbar-expand-md navbar-dark navbar-sticky-top">
+            <img id="logo" src="https://www.lrn-wc.usace.army.mil/assets/img/usace-logo.png" style="height: 50px;" alt="usace-logo">
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mr-auto">
+                    <li class="nav-item active">
+                        <a class="nav-link" href="https://www.lrn-wc.usace.army.mil">Home <span class="sr-only">(current)</span></a>
+                    </li>
+                    <li class="nav-item dropdown active">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownRivers" role="button" data-toggle="dropdown" aria-haspopup="true">Rivers</a>
+                        <div class="dropdown-menu">
+                            <a class="dropdown-item" href="basin_gages.shtml">Cumberland River Summary</a>
+<!--
+                            <div class="dropdown-divider"></div>
+                            <a class="dropdown-item" href="#">Martins Fork</a>
+                            <a class="dropdown-item" href="#">Obey River</a>
+                            <a class="dropdown-item" href="#">Caney Fork River</a>
+                            <a class="dropdown-item" href="#">Stones River</a>
+                            <a class="dropdown-item" href="#">Harpeth River</a>
+-->
+                        </div>
+                    </li>
+                    <li class="nav-item dropdown active">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownBasins" role="button" data-toggle="dropdown" aria-haspopup="true">Basins</a>
+                        <div class="dropdown-menu">
+                            <a class="dropdown-item" href="https://www.lrn-wc.usace.army.mil/basin_projects.shtml">Project Summary</a>
+                            <h6 class="dropdown-header bg-light alert-dark">Upper Cumberland River</h6>
+                            <a class="dropdown-item" href="https://www.lrn-wc.usace.army.mil/basin_project.shtml?p=mar">Martins Fork</a>
+                            <a class="dropdown-item" href="https://www.lrn-wc.usace.army.mil/basin_project.shtml?p=lau">Laurel</a>
+                            <h6 class="dropdown-header bg-light alert-dark">Flood Damage Reduction</h6>
+                            <a class="dropdown-item" href="https://www.lrn-wc.usace.army.mil/basin_project.shtml?p=wol">Wolf Creek (Lake Cumberland)</a>
+                            <a class="dropdown-item" href="https://www.lrn-wc.usace.army.mil/basin_project.shtml?p=dal">Dale Hollow</a>
+                            <a class="dropdown-item" href="https://www.lrn-wc.usace.army.mil/basin_project.shtml?p=cen">Center Hill</a>
+                            <a class="dropdown-item" href="https://www.lrn-wc.usace.army.mil/basin_project.shtml?p=jpp">J. Percy Priest</a>
+                            <h6 class="dropdown-header bg-light alert-dark">Run-of-River</h6>
+                            <a class="dropdown-item" href="https://www.lrn-wc.usace.army.mil/basin_project.shtml?p=cor">Cordell Hull</a>
+                            <a class="dropdown-item" href="https://www.lrn-wc.usace.army.mil/basin_project.shtml?p=old">Old Hickory</a>
+                            <a class="dropdown-item" href="https://www.lrn-wc.usace.army.mil/basin_project.shtml?p=che">Cheatham</a>
+                            <a class="dropdown-item" href="https://www.lrn-wc.usace.army.mil/basin_project.shtml?p=bar">Barkley</a>
+                        </div>
+                    </li>
+                    <li class="nav-item dropdown active">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownBasins" role="button" data-toggle="dropdown" aria-haspopup="true">Reports</a>
+                        <div class="dropdown-menu">
+                            <a class="dropdown-item" href="https://www.lrn-wc.usace.army.mil/project84.shtml">Hourly Project Data</a>
+                            <a class="dropdown-item" href="https://www.lrn-wc.usace.army.mil/precipsummary.shtml">Precipitation Summary</a>
+                            <a class="dropdown-item" href="https://www.lrn-wc.usace.army.mil/rtos.shtml">Reservoir Forecasts</a>
+                            <a class="dropdown-item" href="https://www.lrn-wc.usace.army.mil/preschedule.shtml">Cumberland River Generation Schedule</a>
+                        </div>
+                    </li>
+                    <li class="nav-item dropdown active">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownBasins" role="button" data-toggle="dropdown" aria-haspopup="true">Links</a>
+                        <div class="dropdown-menu">
+                            <a class="dropdown-item" href="http://riverstatus.usace.army.mil/">River Status</a>
+                            <a class="dropdown-item" href="http://water.usace.army.mil/">Access2Water</a>
+                            <a class="dropdown-item" href="http://cwms-data.usace.army.mil/">CWMS Data</a>
+                        </div>
+                    </li>
+                    <li class="nav-item dropdown active">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownBasins" role="button" data-toggle="dropdown" aria-haspopup="true">Contact</a>
+                        <div class="dropdown-menu">
+                            <a class="dropdown-item" href="contact.shtml">Contact Water Management</a>
+                            <a class="dropdown-item" href="https://www.lrn.usace.army.mil/Contact/Contact-a-Lake/">Contact a Lake</a>
+                            <a class="dropdown-item" href="https://www.lrn.usace.army.mil/Contact/Contact-a-Navigation-Lock/">Contact a Navigation Lock</a>
+                            <a class="dropdown-item" href="https://www.lrn.usace.army.mil/Contact/Contact-an-Office/">Contact an Office</a>
+                            <a class="dropdown-item" href="https://www.lrn.usace.army.mil/Contact/FOIA-Requests/">FOIA Requests</a>
+                            <a class="dropdown-item" href="http://www.usace.army.mil/Contact/OfficeLocator.aspx">USACE Office Locator</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+    </div>
+    <div class="container-fluid" style="background-color: lightgray">
+    <div class="container">
+        <nav class="navbar navbar-expand-md mb-md-4"><div class="navbar-brand"><span style="font-weight: bold">US Army Corps of Engineers</span> Nashville District</div></nav>
+    </div>
+    </div>
+<!-- END OF HEADER -->
+
+<!-- BREADCRUMB -->
+<div class="container">
+    
+                <!-- HOT TOPICS INCLUDE -->
+                <div class="row pb-md-4"> <!-- HOT TOPIC ROW-->
+    <div class="col">
+        <div class="card rounded">
+            <div class="accordion" id="accordionHotTopic">
+                <div class="card-header" id="hottopic">
+                    <button class="btn btn-danger" type="button" data-toggle="collapse" data-target="#callapsehottopic"
+                        aria-controls="callapsehottopic">
+                        Website Migration
+                    </button>
+                </div>
+                <div id="callapsehottopic" class="collapse" aria-labelledby="hottopic" aria-expanded="true"
+                    data-parent="#accordionHotTopic">
+                    <div class="card-body">
+                        <p>
+                            This website is scheduled to be decommissioned and replaced in the coming
+                            months. Information and services currently available here may be moved,
+                            modified, or discontinued without prior notice.
+                        </p>
+
+                        <p>
+                            For current information and future updates, please visit the
+                            <a href="https://water.usace.army.mil/office/lrn"  style="color: blue;">
+                                U.S. Army Corps of Engineers—LRN website
+                            </a>.
+                        </p>
+
+                        <p>
+                            Questions and comments are welcome and can be submitted to
+                            <a href="mailto:lrn.water.management@usace.army.mil">
+                                lrn.water.management@usace.army.mil
+                            </a>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+                <!-- HOT TOPICS INCLUDE -->
+    
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="./">Home</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Generation Schedule</li>
+                </ol>    
+            </nav>    
+        </div>    
+
+<!-- START OF BODY -->        
+        
+        <div class="container">     <!-- MAIN CONTAINER TO KEEP THE PAGE CENTERED -->
+            <h3 class="text-secondary py-4">Cumberland River Basin Project Generation Schedule</h3>
+            <h4 class="text-danger">Please note! Water release schedules often change without notice due to unanticipated changes in weather conditions and power system requirements.  Use caution near dams. A large amount of water may be discharged without warning at any time. Your safety depends on obeying all posted safety regulations and warnings.</h4>
+	    <h5 class="text-success">NOTE: Wolf Creek Megawatts (MW) ranging from 40-50 indicate 1 unit generation, Center Hill MW ranging from 45-55 indicate 1 unit generation, Dale Hollow MW ranging from 14-18 indicate 1 unit generation. MWs above the stated ranges indicate 2+ unit generation.</h5>
+
+            <div class="bg-white rounded overflow-auto">            <table class="table table-sm table-bordered table-hover text-center">
+                <thead>
+                <tr>
+                    <th scope="col">04Dec2026</th>
+                    <th scope="col">Wolf Creek</th>
+                    <th scope="col">Dale Hollow</th>
+                    <th scope="col">Cordell Hull</th>
+                    <th scope="col">Center Hill</th>
+                    <th scope="col">Old Hickory</th>
+                    <th scope="col">J Percy Priest</th>
+                    <th scope="col">Cheatham</th>
+                    <th scope="col">Barkley</th>
+                </tr>
+                </thead>
+                <tbody>
+                    <tr><th scope="row">0100</th><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>   12</td><td>   35</td></tr>
+                    <tr><th scope="row">0200</th><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>   12</td><td>   35</td></tr>
+                    <tr><th scope="row">0300</th><td>   40</td><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>   12</td><td>   35</td></tr>
+                    <tr><th scope="row">0400</th><td>   40</td><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>   12</td><td>   35</td></tr>
+                    <tr><th scope="row">0500</th><td>   40</td><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>   30</td><td>   12</td><td>   35</td></tr>
+                    <tr><th scope="row">0600</th><td>   80</td><td>    0</td><td>   33</td><td>    0</td><td>   25</td><td>   30</td><td>   12</td><td>   35</td></tr>
+                    <tr><th scope="row">0700</th><td>  120</td><td>    0</td><td>   33</td><td>    0</td><td>   25</td><td>   30</td><td>   24</td><td>   35</td></tr>
+                    <tr><th scope="row">0800</th><td>  120</td><td>    0</td><td>   33</td><td>    0</td><td>   25</td><td>   30</td><td>   24</td><td>   35</td></tr>
+                    <tr><th scope="row">0900</th><td>  120</td><td>    0</td><td>    0</td><td>    0</td><td>   25</td><td>   30</td><td>   24</td><td>   35</td></tr>
+                    <tr><th scope="row">1000</th><td>   40</td><td>    0</td><td>    0</td><td>    0</td><td>   25</td><td>   30</td><td>   24</td><td>   35</td></tr>
+                    <tr><th scope="row">1100</th><td>   40</td><td>    0</td><td>    0</td><td>    0</td><td>   25</td><td>   30</td><td>   24</td><td>   35</td></tr>
+                    <tr><th scope="row">1200</th><td>   40</td><td>    0</td><td>    0</td><td>    0</td><td>   25</td><td>   30</td><td>   24</td><td>   35</td></tr>
+                    <tr><th scope="row">1300</th><td>   40</td><td>    0</td><td>    0</td><td>    0</td><td>   50</td><td>   30</td><td>   24</td><td>   35</td></tr>
+                    <tr><th scope="row">1400</th><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>   50</td><td>   30</td><td>   24</td><td>   35</td></tr>
+                    <tr><th scope="row">1500</th><td>    0</td><td>   15</td><td>   33</td><td>    0</td><td>   50</td><td>   30</td><td>   24</td><td>   35</td></tr>
+                    <tr><th scope="row">1600</th><td>    0</td><td>   30</td><td>   66</td><td>   45</td><td>   50</td><td>   30</td><td>   24</td><td>   35</td></tr>
+                    <tr><th scope="row">1700</th><td>   80</td><td>   30</td><td>   66</td><td>   45</td><td>   50</td><td>   30</td><td>   24</td><td>   35</td></tr>
+                    <tr><th scope="row">1800</th><td>   80</td><td>   30</td><td>   66</td><td>   45</td><td>   50</td><td>   30</td><td>   36</td><td>   35</td></tr>
+                    <tr><th scope="row">1900</th><td>   80</td><td>   30</td><td>   66</td><td>   45</td><td>   50</td><td>   30</td><td>   36</td><td>   35</td></tr>
+                    <tr><th scope="row">2000</th><td>   80</td><td>   30</td><td>   66</td><td>   45</td><td>   50</td><td>    0</td><td>   36</td><td>   35</td></tr>
+                    <tr><th scope="row">2100</th><td>   40</td><td>    0</td><td>   33</td><td>   45</td><td>   50</td><td>    0</td><td>   36</td><td>   35</td></tr>
+                    <tr><th scope="row">2200</th><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>   50</td><td>    0</td><td>   24</td><td>   35</td></tr>
+                    <tr><th scope="row">2300</th><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>   50</td><td>    0</td><td>   24</td><td>   35</td></tr>
+                    <tr><th scope="row">2400</th><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>   25</td><td>    0</td><td>   12</td><td>   35</td></tr>
+                    <tr><th scope="row">Totals</th><td> 1080</td><td>  165</td><td>  495</td><td>  270</td><td>  750</td><td>  450</td><td>  540</td><td>  840</td></tr>
+                </tbody>
+            </table>
+            <table class="table table-sm table-bordered table-hover text-center">
+                <thead>
+                <tr>
+                    <th scope="col">05Dec2026</th>
+                    <th scope="col">Wolf Creek</th>
+                    <th scope="col">Dale Hollow</th>
+                    <th scope="col">Cordell Hull</th>
+                    <th scope="col">Center Hill</th>
+                    <th scope="col">Old Hickory</th>
+                    <th scope="col">J Percy Priest</th>
+                    <th scope="col">Cheatham</th>
+                    <th scope="col">Barkley</th>
+                </tr>
+                </thead>
+                <tbody>
+                    <tr><th scope="row">0100</th><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>   35</td></tr>
+                    <tr><th scope="row">0200</th><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>   35</td></tr>
+                    <tr><th scope="row">0300</th><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>   35</td></tr>
+                    <tr><th scope="row">0400</th><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>   12</td><td>   35</td></tr>
+                    <tr><th scope="row">0500</th><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>   25</td><td>    0</td><td>   24</td><td>   35</td></tr>
+                    <tr><th scope="row">0600</th><td>   40</td><td>    0</td><td>   33</td><td>    0</td><td>   25</td><td>    0</td><td>   24</td><td>   35</td></tr>
+                    <tr><th scope="row">0700</th><td>   40</td><td>    0</td><td>   33</td><td>    0</td><td>   25</td><td>    0</td><td>   24</td><td>   35</td></tr>
+                    <tr><th scope="row">0800</th><td>   40</td><td>    0</td><td>   33</td><td>    0</td><td>   25</td><td>    0</td><td>   24</td><td>   35</td></tr>
+                    <tr><th scope="row">0900</th><td>   40</td><td>    0</td><td>   33</td><td>    0</td><td>   25</td><td>    0</td><td>   24</td><td>   35</td></tr>
+                    <tr><th scope="row">1000</th><td>   40</td><td>    0</td><td>    0</td><td>    0</td><td>   25</td><td>    0</td><td>   12</td><td>   35</td></tr>
+                    <tr><th scope="row">1100</th><td>   40</td><td>    0</td><td>    0</td><td>    0</td><td>   25</td><td>    0</td><td>   12</td><td>   35</td></tr>
+                    <tr><th scope="row">1200</th><td>   40</td><td>    0</td><td>    0</td><td>    0</td><td>   25</td><td>    0</td><td>   12</td><td>   35</td></tr>
+                    <tr><th scope="row">1300</th><td>   40</td><td>    0</td><td>    0</td><td>    0</td><td>   25</td><td>    0</td><td>   12</td><td>   35</td></tr>
+                    <tr><th scope="row">1400</th><td>   40</td><td>    0</td><td>    0</td><td>    0</td><td>   25</td><td>    0</td><td>   12</td><td>   35</td></tr>
+                    <tr><th scope="row">1500</th><td>   40</td><td>    0</td><td>    0</td><td>   45</td><td>   25</td><td>    0</td><td>   12</td><td>   35</td></tr>
+                    <tr><th scope="row">1600</th><td>   40</td><td>   15</td><td>   33</td><td>   45</td><td>   25</td><td>   30</td><td>   12</td><td>   35</td></tr>
+                    <tr><th scope="row">1700</th><td>   40</td><td>   15</td><td>   33</td><td>    0</td><td>   25</td><td>   30</td><td>   24</td><td>   35</td></tr>
+                    <tr><th scope="row">1800</th><td>   40</td><td>   15</td><td>   33</td><td>    0</td><td>   25</td><td>   30</td><td>   24</td><td>   35</td></tr>
+                    <tr><th scope="row">1900</th><td>   40</td><td>   15</td><td>   33</td><td>    0</td><td>   25</td><td>   30</td><td>   24</td><td>   35</td></tr>
+                    <tr><th scope="row">2000</th><td>   40</td><td>    0</td><td>    0</td><td>    0</td><td>   25</td><td>   30</td><td>   24</td><td>   35</td></tr>
+                    <tr><th scope="row">2100</th><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>   25</td><td>   30</td><td>   12</td><td>   35</td></tr>
+                    <tr><th scope="row">2200</th><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>   25</td><td>   30</td><td>   12</td><td>   35</td></tr>
+                    <tr><th scope="row">2300</th><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>   25</td><td>    0</td><td>    0</td><td>   35</td></tr>
+                    <tr><th scope="row">2400</th><td>    0</td><td>    0</td><td>    0</td><td>    0</td><td>   25</td><td>    0</td><td>    0</td><td>   35</td></tr>
+                    <tr><th scope="row">Totals</th><td>  600</td><td>   60</td><td>  264</td><td>   90</td><td>  500</td><td>  210</td><td>  336</td><td>  840</td></tr>
+                </tbody>
+            </table>
+</div>
+            
+        </div>
+<!-- END OF BODY -->
+
+
+<!-- START OF FOOTER -->
+        <div class="container-fluid mt-md-4" style="background-color: lightgrey;">
+            <div class="container">
+                <div class="row py-md-4">
+                    <div class="col-md-6">Our Mission<br><br>The mission of the U.S. Army Corps of Engineers is to deliver vital public and military engineering services; partnering in peace and war to strengthen our nation’s security, energize the economy and reduce risks from disasters.</div>
+                    <div class="col-md-2">
+                        <ul style="list-style-type: none">
+                            <li class="pb-md-2">
+                                <a href="" title="Facebook" target="_blank"><img style="width: 25px;" src="https://www.lrn-wc.usace.army.mil/assets/img/icon/facebook.svg" alt="Link to Facebook"></a>
+                                <a href="" title="Twitter" target="_blank"><img style="width: 25px;" src="https://www.lrn-wc.usace.army.mil/assets/img/icon/twitter.svg" alt="Link to Twitter"></a>
+                                <a href="" title="YouTube" target="_blank"><img style="width: 25px;" src="https://www.lrn-wc.usace.army.mil/assets/img/icon/youtube.svg" alt="Link to YouTube"></a>
+                                <a href="" title="Flickr" target="_blank"><img style="width: 18px;" src="https://www.lrn-wc.usace.army.mil/assets/img/icon/flickr.png" alt="Link to Flickr"></a>
+                            </li>
+                            <li>
+                                <a href="https://dodcio.defense.gov/DoDSection508/Std_Stmt.aspx" title="Accessibility" target="_blank">Accessibility</a>
+                            </li>
+                            <li>
+                                <a href="https://www.lrn.usace.army.mil/Contact.aspx" title="Contact Us" target="_blank">Contact Us</a>
+                            </li>
+                            <li>
+                                <a href="https://www.usace.army.mil/FOIA.aspx" title="FOIA" target="_blank">FOIA</a>
+                            </li>
+                            <li>
+                                <a href="https://www.usace.army.mil/InformationQualityAct.aspx" title="Information Quality Act" target="_blank">Information Quality Act</a>
+                            </li>
+                            <li>
+                                <a href="https://www.usace.army.mil/LinkDisclaimer.aspx" title="Link Disclaimer" target="_blank">Link Disclaimer</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-md-2">
+                        <ul class="pt-md-4" style="list-style-type: none">
+                            <li>
+                                <a href="https://prhome.defense.gov/nofear" title="No Fear Act" target="_blank">No Fear Act</a>
+                            </li>
+                            <li>
+                                <a href="https://www.usace.army.mil/PrivacyandSecurity.aspx" title="Privacy & Security" target="_blank">Privacy & Security</a>
+                            </li>
+                            <li>
+                                <a href="chief.public-affairs@usace.army.mil" title="Public Inquiries" target="_blank">Public Inquiries</a>
+                            </li>
+                            <li>
+                                <a href="https://www.lrn.usace.army.mil/SiteMap.aspx" title="Site Map" target="_blank">Site Map</a>
+                            </li>
+                            <li>
+                                <a href="https://www.usa.gov/" title="USA.gov" target="_blank">USA.gov</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-md-2">
+                        <a href="https://www.army.mil/" title="" target="_blank"><img style="width: 60px;" src="https://www.lrn-wc.usace.army.mil/assets/img/icon/army-logo-color.svg" alt="Link to US Army"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+<!-- END OF FOOTER -->
+
+
+        <!-- Bootstrap core JavaScript -->
+        <script src="js/libs/jquery/jquery.min.js" defer></script>
+        <script src="js/libs/popper/popper.min.js" defer></script>
+        <script src="package/bootstrap/dist/js/bootstrap.min.js" defer></script>
+
+        <script src="js/libs/local/local.js" defer></script>
+    </body>
+</html>

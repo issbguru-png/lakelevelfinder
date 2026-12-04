@@ -161,3 +161,35 @@
     });
   }
 })();
+// Dam generation schedule: which hour it is now in the dam's time zone, from the posted days in the page.
+(function () {
+  var d = document;
+    var box = d.getElementById("dam-now"), raw = d.getElementById("dam-sched");
+    if (!box || !raw) return;
+    var S; try { S = JSON.parse(raw.textContent); } catch (e) { return; }
+    var parts; try {
+      parts = new Intl.DateTimeFormat("en-CA", { timeZone: S.tz, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", hourCycle: "h23" })
+        .formatToParts(new Date());
+    } catch (e) { return; }
+    var p = {}; parts.forEach(function (x) { p[x.type] = x.value; });
+    var day = p.year + "-" + p.month + "-" + p.day, h = (+p.hour) % 24, mw = S.days[day];
+    var lab = function (x) { x %= 24; return x === 0 ? "midnight" : x === 12 ? "noon" : (x % 12) + (x < 12 ? " am" : " pm"); };
+    var tzw = S.tz === "America/New_York" ? "Eastern" : "Central";
+    var nxt = d.getElementById("dam-next");
+    if (!mw) {
+      var nice = day; try { nice = new Date(day + "T12:00:00Z").toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", timeZone: "UTC" }); } catch (e) {}
+      box.textContent = "Today’s schedule (" + nice + ") is not posted yet."; box.className += " dpn__now--na"; return;
+    }
+    var v = mw[h], all = mw.every(function (x) { return x > 0; }), base = all ? Math.min.apply(null, mw) : 0;
+    if (v > 0 && base && v <= base) box.innerHTML = "<strong>Base output</strong> only, " + v + " MW this hour (" + lab(h) + "–" + lab(h + 1) + " " + tzw + ")";
+    else if (v > 0) box.innerHTML = "<strong>Generating</strong> " + v + " MW this hour (" + lab(h) + "–" + lab(h + 1) + " " + tzw + ")";
+    else if (v < 0) box.innerHTML = "<strong>Pumping</strong> water back up this hour (" + lab(h) + "–" + lab(h + 1) + " " + tzw + ")";
+    else box.innerHTML = "<strong>Not generating</strong> this hour (" + lab(h) + "–" + lab(h + 1) + " " + tzw + ")";
+    var on = v > base;
+    box.className += on ? " dpn__now--on" : " dpn__now--off";
+    var k = h + 1;
+    if (on) { while (k < 24 && mw[k] > base) k++; if (nxt) { nxt.textContent = k < 24 ? "Scheduled to stop at " + lab(k) + "." : "Scheduled to run until midnight or later."; nxt.hidden = false; } }
+    else { while (k < 24 && !(mw[k] > base)) k++; if (nxt) { nxt.textContent = k < 24 ? "Next " + (base ? "larger release" : "generation") + " scheduled at " + lab(k) + " (" + mw[k] + " MW)." : "No more " + (base ? "larger releases" : "generation") + " scheduled today."; nxt.hidden = false; } }
+    var tb = d.querySelector('table.dt[data-day="' + day + '"]');
+    if (tb) { var tr = tb.querySelector('tr[data-h="' + h + '"]'); if (tr) { tr.className += " now"; tr.setAttribute("aria-current", "time"); } }
+  })();
