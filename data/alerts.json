@@ -1,7 +1,9 @@
 {
- "generated_at": "2026-12-03T23:30:33Z",
+ "generated_at": "2026-12-04T00:30:42Z",
  "alerts": [
-  "datum-mismatch: barker-reservoir-tx twdb 69.39 ft (2026-12-03) vs USGS-08072500 70.53 ft (2026-12-03T23:15:00Z): intraday hidden",
-  "datum-mismatch: murvaul-lake-tx twdb 263.61 ft (2026-12-03) vs USGS-08022200 264.16 ft (2026-12-03T23:00:00Z): intraday hidden"
+  "datum-mismatch: addicks-reservoir-tx twdb 76.38 ft (2026-12-03) vs USGS-08073000 75.21 ft (2026-12-04T00:00:00Z): intraday hidden",
+  "datum-mismatch: barker-reservoir-tx twdb 69.39 ft (2026-12-03) vs USGS-08072500 70.8 ft (2026-12-04T00:15:00Z): intraday hidden",
+  "range-reject: don-pedro-reservoir-ca primary cdec DNP: timestamp 2026-12-01 older than the accepted 2026-12-02",
+  "datum-mismatch: murvaul-lake-tx twdb 263.61 ft (2026-12-03) vs USGS-08022200 264.23 ft (2026-12-04T00:00:00Z): intraday hidden"
  ]
 }
