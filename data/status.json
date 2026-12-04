@@ -2,10 +2,10 @@
  "sources": {
   "twdb": {
    "ok": true,
-   "last_success": "2026-12-04T01:30:31Z",
+   "last_success": "2026-12-04T04:30:30Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-04T01:30:31Z",
+   "last_attempt": "2026-12-04T04:30:30Z",
    "series_errors": 0,
    "lakes": 123,
    "current": 123,
@@ -14,18 +14,18 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-04T03:30:30Z",
+   "last_success": "2026-12-04T04:30:30Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-04T03:30:30Z",
+   "last_attempt": "2026-12-04T04:30:30Z",
    "series_errors": 0
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-04T03:30:30Z",
+   "last_success": "2026-12-04T04:30:30Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-04T03:30:30Z",
+   "last_attempt": "2026-12-04T04:30:30Z",
    "series_errors": 0,
    "lakes": 73,
    "current": 73,
@@ -57,18 +57,18 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-04T03:30:30Z",
+ "generated_at": "2026-12-04T04:30:30Z",
  "lakes_total": 233,
  "lakes_current": 228,
  "lakes_delayed": 5,
  "lakes_unknown": 0,
  "pages_built": null,
- "build_id": "8edc4e3",
+ "build_id": "93c6b4b",
  "lake_notes": {},
  "held": {},
  "alerts": [
-  "datum-mismatch: barker-reservoir-tx twdb 69.55 ft (2026-12-03) vs USGS-08072500 71.35 ft (2026-12-04T03:15:00Z): intraday hidden",
-  "datum-mismatch: murvaul-lake-tx twdb 263.74 ft (2026-12-03) vs USGS-08022200 264.38 ft (2026-12-04T03:00:00Z): intraday hidden"
+  "datum-mismatch: barker-reservoir-tx twdb 69.55 ft (2026-12-03) vs USGS-08072500 71.42 ft (2026-12-04T04:15:00Z): intraday hidden",
+  "datum-mismatch: murvaul-lake-tx twdb 263.74 ft (2026-12-03) vs USGS-08022200 264.42 ft (2026-12-04T04:00:00Z): intraday hidden"
  ],
  "last_daily": "2026-12-03"
 }
