@@ -48,7 +48,8 @@ jobs:
       # Dam generation schedules (SWPA, USACE Nashville and Mobile) and the USGS gauge below each dam -> data/dams/.
       # A failure keeps the last good schedules (each shows its own date) and never stops the lake update.
       - name: Dam schedules
-        run: python3 pipeline/dams.py || echo "dam schedules: fetch failed, last good data kept"
+        run: |
+          python3 pipeline/dams.py || echo "dam schedules - fetch failed, last good data kept"
         env: { USGS_API_KEY: "${{ secrets.USGS_API_KEY }}" }
       - name: Unit tests (fixtures only, no network)
         run: python3 -m unittest discover -s tests
