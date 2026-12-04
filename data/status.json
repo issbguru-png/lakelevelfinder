@@ -2,10 +2,10 @@
  "sources": {
   "twdb": {
    "ok": true,
-   "last_success": "2026-12-04T19:20:28Z",
+   "last_success": "2026-12-04T22:20:31Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-04T19:20:28Z",
+   "last_attempt": "2026-12-04T22:20:31Z",
    "series_errors": 0,
    "lakes": 123,
    "current": 123,
@@ -14,19 +14,19 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-04T21:20:30Z",
+   "last_success": "2026-12-04T22:20:31Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-04T21:20:30Z",
+   "last_attempt": "2026-12-04T22:20:31Z",
    "series_errors": 0
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-04T21:20:30Z",
+   "last_success": "2026-12-04T22:20:31Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-04T21:20:30Z",
-   "series_errors": 6,
+   "last_attempt": "2026-12-04T22:20:31Z",
+   "series_errors": 0,
    "lakes": 73,
    "current": 73,
    "delayed": 0,
@@ -57,21 +57,14 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-04T21:20:30Z",
+ "generated_at": "2026-12-04T22:20:31Z",
  "lakes_total": 233,
  "lakes_current": 232,
  "lakes_delayed": 1,
  "lakes_unknown": 0,
  "pages_built": null,
- "build_id": "f239560",
- "lake_notes": {
-  "kerr-lake-va": "primary cwms SAW:ROA JHK.Elev.Inst.5Minutes.0.USGS-raw: URLError: <urlopen error [SSL] record layer failure (_ssl.c:1011)> (https://cwms-data.usace.army.mil/cwms-data/timeseries?office=SAW&name=ROA+JHK.Elev.Inst.5Minutes.0.USGS-raw&begin=2026-11-26T21%3A20%3A30Z&end=2026-12-04T21%3A20%3A30Z&unit=EN&page=MTc5NTg3ODMwMDAwMHx8MjI5M3x8NTAw)",
-  "lake-lanier-ga": "primary cwms SAM:Buford.Elev.Inst.15Minutes.0.Raw-USGS: URLError: <urlopen error [SSL] record layer failure (_ssl.c:1011)> (https://cwms-data.usace.army.mil/cwms-data/timeseries?office=SAM&name=Buford.Elev.Inst.15Minutes.0.Raw-USGS&begin=2026-11-26T21%3A20%3A30Z&end=2026-12-04T21%3A20%3A30Z&unit=EN)",
-  "norfork-lake-ar": "primary cwms SWL:Norfork_Dam-Headwater.Elev.Inst.1Hour.0.Decodes-rev: URLError: <urlopen error [SSL] record layer failure (_ssl.c:1011)> (https://cwms-data.usace.army.mil/cwms-data/timeseries?office=SWL&name=Norfork_Dam-Headwater.Elev.Inst.1Hour.0.Decodes-rev&begin=2026-11-26T21%3A20%3A30Z&end=2026-12-04T21%3A20%3A30Z&unit=EN)",
-  "sardis-lake-ms": "primary cwms MVK:Sardis Lake.Elev.Inst.1Hour.0.DCP-rev: URLError: <urlopen error [SSL] record layer failure (_ssl.c:1011)> (https://cwms-data.usace.army.mil/cwms-data/timeseries?office=MVK&name=Sardis+Lake.Elev.Inst.1Hour.0.DCP-rev&begin=2026-11-26T21%3A20%3A30Z&end=2026-12-04T21%3A20%3A30Z&unit=EN)",
-  "walter-f-george-lake-ga": "primary cwms SAM:WalterFGeorge.Elev.Inst.15Minutes.0.Raw-USGS: URLError: <urlopen error [SSL] record layer failure (_ssl.c:1011)> (https://cwms-data.usace.army.mil/cwms-data/timeseries?office=SAM&name=WalterFGeorge.Elev.Inst.15Minutes.0.Raw-USGS&begin=2026-11-26T21%3A20%3A30Z&end=2026-12-04T21%3A20%3A30Z&unit=EN)",
-  "youghiogheny-river-lake-pa": "primary cwms LRP:Youghiogheny-Lake.Elev.Inst.1Hour.0.OBS: URLError: <urlopen error [SSL] record layer failure (_ssl.c:1011)> (https://cwms-data.usace.army.mil/cwms-data/timeseries?office=LRP&name=Youghiogheny-Lake.Elev.Inst.1Hour.0.OBS&begin=2026-11-26T21%3A20%3A30Z&end=2026-12-04T21%3A20%3A30Z&unit=EN)"
- },
+ "build_id": "d81b283",
+ "lake_notes": {},
  "held": {},
  "alerts": [],
  "last_daily": "2026-12-04"
