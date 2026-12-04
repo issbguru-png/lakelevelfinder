@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-04T04:30:30Z",
+ "generated_at": "2026-12-04T05:30:30Z",
  "alerts": [
-  "datum-mismatch: barker-reservoir-tx twdb 69.55 ft (2026-12-03) vs USGS-08072500 71.42 ft (2026-12-04T04:15:00Z): intraday hidden",
-  "datum-mismatch: murvaul-lake-tx twdb 263.74 ft (2026-12-03) vs USGS-08022200 264.42 ft (2026-12-04T04:00:00Z): intraday hidden"
+  "datum-mismatch: barker-reservoir-tx twdb 69.55 ft (2026-12-03) vs USGS-08072500 71.52 ft (2026-12-04T05:15:00Z): intraday hidden",
+  "datum-mismatch: murvaul-lake-tx twdb 263.74 ft (2026-12-03) vs USGS-08022200 264.48 ft (2026-12-04T05:00:00Z): intraday hidden"
  ]
 }
