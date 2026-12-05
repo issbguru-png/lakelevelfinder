@@ -1,6 +1,8 @@
 {
- "generated_at": "2026-12-05T17:20:31Z",
+ "generated_at": "2026-12-05T18:20:38Z",
  "alerts": [
-  "datum-mismatch: eagle-mountain-lake-tx twdb 642.95 ft (2026-12-05) vs USGS-08045000 644.42 ft (2026-12-05T17:00:00Z): intraday hidden"
+  "datum-mismatch: addicks-reservoir-tx twdb 76.38 ft (2026-12-05) vs USGS-08073000 73.23 ft (2026-12-05T18:00:00Z): intraday hidden",
+  "range-reject: don-pedro-reservoir-ca primary cdec DNP: timestamp 2026-12-03 older than the accepted 2026-12-04",
+  "range-reject: lake-mcclure-ca primary cdec EXC: timestamp 2026-12-03 older than the accepted 2026-12-04"
  ]
 }
