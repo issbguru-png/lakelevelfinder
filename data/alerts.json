@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T12:20:28Z",
+ "generated_at": "2026-12-06T13:20:31Z",
  "alerts": [
-  "range-reject: don-pedro-reservoir-ca primary cdec DNP: timestamp 2026-12-03 older than the accepted 2026-12-04"
+  "datum-mismatch: addicks-reservoir-tx twdb 76.38 ft (2026-12-06) vs USGS-08073000 72.78 ft (2026-12-06T13:00:00Z): intraday hidden"
  ]
 }

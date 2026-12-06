@@ -2,10 +2,10 @@
  "sources": {
   "twdb": {
    "ok": true,
-   "last_success": "2026-12-06T10:20:28Z",
+   "last_success": "2026-12-06T13:20:31Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-06T10:20:28Z",
+   "last_attempt": "2026-12-06T13:20:31Z",
    "series_errors": 0,
    "lakes": 123,
    "current": 123,
@@ -14,22 +14,22 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-06T12:20:28Z",
+   "last_success": "2026-12-06T13:20:31Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-06T12:20:28Z",
+   "last_attempt": "2026-12-06T13:20:31Z",
    "series_errors": 0
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-06T12:20:28Z",
+   "last_success": "2026-12-06T13:20:31Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-06T12:20:28Z",
+   "last_attempt": "2026-12-06T13:20:31Z",
    "series_errors": 0,
    "lakes": 73,
-   "current": 64,
-   "delayed": 9,
+   "current": 73,
+   "delayed": 0,
    "unknown": 0
   },
   "rise": {
@@ -57,19 +57,17 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-06T12:20:28Z",
+ "generated_at": "2026-12-06T13:20:31Z",
  "lakes_total": 233,
- "lakes_current": 219,
- "lakes_delayed": 13,
+ "lakes_current": 228,
+ "lakes_delayed": 4,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "94d3132",
- "lake_notes": {
-  "don-pedro-reservoir-ca": "primary cdec: reject: timestamp 2026-12-03 older than the accepted 2026-12-04"
- },
+ "build_id": "6d4fcaa",
+ "lake_notes": {},
  "held": {},
  "alerts": [
-  "range-reject: don-pedro-reservoir-ca primary cdec DNP: timestamp 2026-12-03 older than the accepted 2026-12-04"
+  "datum-mismatch: addicks-reservoir-tx twdb 76.38 ft (2026-12-06) vs USGS-08073000 72.78 ft (2026-12-06T13:00:00Z): intraday hidden"
  ],
  "last_daily": "2026-12-06"
 }
