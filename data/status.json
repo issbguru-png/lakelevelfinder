@@ -14,18 +14,18 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-06T13:20:31Z",
+   "last_success": "2026-12-06T14:20:29Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-06T13:20:31Z",
+   "last_attempt": "2026-12-06T14:20:29Z",
    "series_errors": 0
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-06T13:20:31Z",
+   "last_success": "2026-12-06T14:20:29Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-06T13:20:31Z",
+   "last_attempt": "2026-12-06T14:20:29Z",
    "series_errors": 0,
    "lakes": 73,
    "current": 73,
@@ -57,17 +57,15 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-06T13:20:31Z",
+ "generated_at": "2026-12-06T14:20:29Z",
  "lakes_total": 233,
  "lakes_current": 228,
  "lakes_delayed": 4,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "6d4fcaa",
+ "build_id": "f0497b9",
  "lake_notes": {},
  "held": {},
- "alerts": [
-  "datum-mismatch: addicks-reservoir-tx twdb 76.38 ft (2026-12-06) vs USGS-08073000 72.78 ft (2026-12-06T13:00:00Z): intraday hidden"
- ],
+ "alerts": [],
  "last_daily": "2026-12-06"
 }
