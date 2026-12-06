@@ -1,6 +1,4 @@
 {
- "generated_at": "2026-12-06T06:20:29Z",
- "alerts": [
-  "range-reject: don-pedro-reservoir-ca primary cdec DNP: timestamp 2026-12-03 older than the accepted 2026-12-04"
- ]
+ "generated_at": "2026-12-06T07:20:29Z",
+ "alerts": []
 }
