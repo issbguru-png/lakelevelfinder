@@ -14,18 +14,18 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-06T01:20:28Z",
+   "last_success": "2026-12-06T02:20:28Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-06T01:20:28Z",
+   "last_attempt": "2026-12-06T02:20:28Z",
    "series_errors": 0
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-06T01:20:28Z",
+   "last_success": "2026-12-06T02:20:28Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-06T01:20:28Z",
+   "last_attempt": "2026-12-06T02:20:28Z",
    "series_errors": 0,
    "lakes": 73,
    "current": 73,
@@ -57,13 +57,13 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-06T01:20:28Z",
+ "generated_at": "2026-12-06T02:20:28Z",
  "lakes_total": 233,
  "lakes_current": 232,
  "lakes_delayed": 0,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "fc9c1e0",
+ "build_id": "2c294da",
  "lake_notes": {},
  "held": {},
  "alerts": [],
