@@ -1,6 +1,7 @@
 {
- "generated_at": "2026-12-07T18:20:30Z",
+ "generated_at": "2026-12-07T19:50:29Z",
  "alerts": [
-  "datum-mismatch: addicks-reservoir-tx twdb 76.39 ft (2026-12-07) vs USGS-08073000 71.28 ft (2026-12-07T18:00:00Z): intraday hidden"
+  "datum-mismatch: addicks-reservoir-tx twdb 76.39 ft (2026-12-07) vs USGS-08073000 71.17 ft (2026-12-07T19:30:00Z): intraday hidden",
+  "datum-mismatch: ray-roberts-lake-tx twdb 630.25 ft (2026-12-07) vs USGS-08051100 631.8 ft (2026-12-07T19:15:00Z): intraday hidden"
  ]
 }
