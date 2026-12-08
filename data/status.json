@@ -3,9 +3,9 @@
   "twdb": {
    "ok": false,
    "last_success": "2026-12-08T01:50:29Z",
-   "last_error": "2026-12-08T11:10:31Z URLError: <urlopen error timed out> (https://www.waterdatafortexas.org/reservoirs/recent-conditions.json)",
-   "consecutive_failures": 7,
-   "last_attempt": "2026-12-08T11:10:31Z",
+   "last_error": "2026-12-08T12:10:30Z URLError: <urlopen error timed out> (https://www.waterdatafortexas.org/reservoirs/recent-conditions.json)",
+   "consecutive_failures": 8,
+   "last_attempt": "2026-12-08T12:10:30Z",
    "series_errors": 0,
    "lakes": 123,
    "current": 123,
@@ -14,22 +14,22 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-08T11:10:31Z",
+   "last_success": "2026-12-08T12:10:30Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-08T11:10:31Z",
+   "last_attempt": "2026-12-08T12:10:30Z",
    "series_errors": 0
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-08T11:10:31Z",
+   "last_success": "2026-12-08T12:10:30Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-08T11:10:31Z",
+   "last_attempt": "2026-12-08T12:10:30Z",
    "series_errors": 0,
    "lakes": 73,
-   "current": 70,
-   "delayed": 3,
+   "current": 69,
+   "delayed": 4,
    "unknown": 0
   },
   "rise": {
@@ -57,17 +57,17 @@
    "unknown": 4
   }
  },
- "generated_at": "2026-12-08T11:10:31Z",
+ "generated_at": "2026-12-08T12:10:30Z",
  "lakes_total": 233,
- "lakes_current": 225,
- "lakes_delayed": 3,
+ "lakes_current": 224,
+ "lakes_delayed": 4,
  "lakes_unknown": 5,
  "pages_built": null,
- "build_id": "c314e1e",
+ "build_id": "672092f",
  "lake_notes": {},
  "held": {},
  "alerts": [
-  "feed-down: twdb failed 7 times: URLError: <urlopen error timed out> (https://www.waterdatafortexas.org/reservoirs/recent-conditions.json)"
+  "feed-down: twdb failed 8 times: URLError: <urlopen error timed out> (https://www.waterdatafortexas.org/reservoirs/recent-conditions.json)"
  ],
  "last_daily": "2026-12-08"
 }
