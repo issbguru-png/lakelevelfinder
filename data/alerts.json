@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T06:10:37Z",
+ "generated_at": "2026-12-08T07:10:30Z",
  "alerts": [
-  "datum-mismatch: addicks-reservoir-tx twdb 76.39 ft (2026-12-07) vs USGS-08073000 70.74 ft (2026-12-08T05:45:00Z): intraday hidden"
+  "feed-down: twdb failed 3 times: URLError: <urlopen error timed out> (https://www.waterdatafortexas.org/reservoirs/recent-conditions.json)"
  ]
 }
