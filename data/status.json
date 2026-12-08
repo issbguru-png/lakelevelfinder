@@ -3,9 +3,9 @@
   "twdb": {
    "ok": false,
    "last_success": "2026-12-08T01:50:29Z",
-   "last_error": "2026-12-08T08:10:29Z URLError: <urlopen error timed out> (https://www.waterdatafortexas.org/reservoirs/recent-conditions.json)",
-   "consecutive_failures": 4,
-   "last_attempt": "2026-12-08T08:10:29Z",
+   "last_error": "2026-12-08T09:10:30Z URLError: <urlopen error timed out> (https://www.waterdatafortexas.org/reservoirs/recent-conditions.json)",
+   "consecutive_failures": 5,
+   "last_attempt": "2026-12-08T09:10:30Z",
    "series_errors": 0,
    "lakes": 123,
    "current": 123,
@@ -14,18 +14,18 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-08T08:10:29Z",
+   "last_success": "2026-12-08T09:10:30Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-08T08:10:29Z",
+   "last_attempt": "2026-12-08T09:10:30Z",
    "series_errors": 0
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-08T08:10:29Z",
+   "last_success": "2026-12-08T09:10:30Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-08T08:10:29Z",
+   "last_attempt": "2026-12-08T09:10:30Z",
    "series_errors": 0,
    "lakes": 73,
    "current": 73,
@@ -57,17 +57,24 @@
    "unknown": 4
   }
  },
- "generated_at": "2026-12-08T08:10:29Z",
+ "generated_at": "2026-12-08T09:10:30Z",
  "lakes_total": 233,
  "lakes_current": 228,
  "lakes_delayed": 0,
  "lakes_unknown": 5,
  "pages_built": null,
- "build_id": "24de7e4",
- "lake_notes": {},
+ "build_id": "85786f8",
+ "lake_notes": {
+  "camanche-reservoir-ca": "series gaps in the last 30 days: 1",
+  "falls-lake-nc": "series gaps in the last 30 days: 1",
+  "jordan-lake-nc": "series gaps in the last 30 days: 1",
+  "kerr-lake-va": "series gaps in the last 30 days: 1",
+  "lake-casitas-ca": "series gaps in the last 30 days: 1",
+  "new-bullards-bar-reservoir-ca": "series gaps in the last 30 days: 1"
+ },
  "held": {},
  "alerts": [
-  "feed-down: twdb failed 4 times: URLError: <urlopen error timed out> (https://www.waterdatafortexas.org/reservoirs/recent-conditions.json)"
+  "feed-down: twdb failed 5 times: URLError: <urlopen error timed out> (https://www.waterdatafortexas.org/reservoirs/recent-conditions.json)"
  ],
- "last_daily": "2026-12-07"
+ "last_daily": "2026-12-08"
 }

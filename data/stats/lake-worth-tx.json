@@ -759,10 +759,10 @@
   },
   {
    "date": "2026-12-07",
-   "elev_ft": 591.61,
-   "pct_full": 67.9,
-   "storage_af": 25647,
-   "change_ft": -0.06
+   "elev_ft": 591.63,
+   "pct_full": 68.1,
+   "storage_af": 25710,
+   "change_ft": -0.04
   }
  ],
  "spark_30": [
@@ -884,7 +884,7 @@
   },
   {
    "date": "2026-12-07",
-   "elev_ft": 591.61
+   "elev_ft": 591.63
   }
  ],
  "gaps": [],
