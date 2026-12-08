@@ -1,8 +1,6 @@
 {
- "generated_at": "2026-12-08T16:10:31Z",
+ "generated_at": "2026-12-08T17:10:30Z",
  "alerts": [
-  "feed-down: twdb failed 12 times: URLError: <urlopen error timed out> (https://www.waterdatafortexas.org/reservoirs/recent-conditions.json)",
-  "range-reject: don-pedro-reservoir-ca primary cdec DNP: timestamp 2026-12-06 older than the accepted 2026-12-07",
-  "range-reject: lake-mcclure-ca primary cdec EXC: timestamp 2026-12-06 older than the accepted 2026-12-07"
+  "feed-down: twdb failed 13 times: URLError: <urlopen error timed out> (https://www.waterdatafortexas.org/reservoirs/recent-conditions.json)"
  ]
 }
