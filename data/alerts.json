@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T14:10:31Z",
+ "generated_at": "2026-12-08T15:10:32Z",
  "alerts": [
-  "feed-down: twdb failed 10 times: URLError: <urlopen error timed out> (https://www.waterdatafortexas.org/reservoirs/recent-conditions.json)"
+  "feed-down: twdb failed 11 times: URLError: <urlopen error timed out> (https://www.waterdatafortexas.org/reservoirs/recent-conditions.json)"
  ]
 }
