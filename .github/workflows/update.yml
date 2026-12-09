@@ -63,7 +63,12 @@ jobs:
         run: ./scripts/commit-data.sh
       - name: Deploy
         if: ${{ vars.DEPLOY == 'true' }}
-        run: npx --yes wrangler@4 deploy
+        run: |
+          for i in 1 2 3; do
+            npx --yes wrangler@4 deploy && exit 0
+            echo "deploy attempt $i failed; retrying in 20 s"; sleep 20
+          done
+          exit 1
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
