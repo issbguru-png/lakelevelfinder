@@ -14,18 +14,18 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-09T16:50:37Z",
+   "last_success": "2026-12-09T17:50:30Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-09T16:50:37Z",
+   "last_attempt": "2026-12-09T17:50:30Z",
    "series_errors": 0
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-09T16:50:37Z",
+   "last_success": "2026-12-09T17:50:30Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-09T16:50:37Z",
+   "last_attempt": "2026-12-09T17:50:30Z",
    "series_errors": 0,
    "lakes": 73,
    "current": 73,
@@ -57,22 +57,17 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-09T16:50:37Z",
+ "generated_at": "2026-12-09T17:50:30Z",
  "lakes_total": 233,
  "lakes_current": 228,
  "lakes_delayed": 4,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "79280eb",
- "lake_notes": {
-  "don-pedro-reservoir-ca": "primary cdec: reject: timestamp 2026-12-07 older than the accepted 2026-12-08",
-  "lake-mcclure-ca": "primary cdec: reject: timestamp 2026-12-07 older than the accepted 2026-12-08"
- },
+ "build_id": "dd7920c",
+ "lake_notes": {},
  "held": {},
  "alerts": [
-  "range-reject: don-pedro-reservoir-ca primary cdec DNP: timestamp 2026-12-07 older than the accepted 2026-12-08",
-  "range-reject: lake-mcclure-ca primary cdec EXC: timestamp 2026-12-07 older than the accepted 2026-12-08",
-  "datum-mismatch: lake-nacogdoches-tx twdb 275.66 ft (2026-12-09) vs USGS-08036700 276.45 ft (2026-12-09T15:45:00Z): intraday hidden"
+  "datum-mismatch: addicks-reservoir-tx twdb 76.38 ft (2026-12-09) vs USGS-08073000 71.04 ft (2026-12-09T17:30:00Z): intraday hidden"
  ],
  "last_daily": "2026-12-09"
 }
