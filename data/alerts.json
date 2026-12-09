@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T21:50:30Z",
+ "generated_at": "2026-12-09T22:50:30Z",
  "alerts": [
-  "datum-mismatch: lake-nacogdoches-tx twdb 275.21 ft (2026-12-09) vs USGS-08036700 275.75 ft (2026-12-09T20:45:00Z): intraday hidden"
+  "datum-mismatch: lake-nacogdoches-tx twdb 275.21 ft (2026-12-09) vs USGS-08036700 275.75 ft (2026-12-09T21:45:00Z): intraday hidden"
  ]
 }
