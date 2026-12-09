@@ -14,18 +14,18 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-09T22:50:30Z",
+   "last_success": "2026-12-09T23:50:30Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-09T22:50:30Z",
+   "last_attempt": "2026-12-09T23:50:30Z",
    "series_errors": 0
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-09T22:50:30Z",
+   "last_success": "2026-12-09T23:50:30Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-09T22:50:30Z",
+   "last_attempt": "2026-12-09T23:50:30Z",
    "series_errors": 0,
    "lakes": 73,
    "current": 73,
@@ -57,17 +57,18 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-09T22:50:30Z",
+ "generated_at": "2026-12-09T23:50:30Z",
  "lakes_total": 233,
  "lakes_current": 232,
  "lakes_delayed": 0,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "7865793",
+ "build_id": "9af9a81",
  "lake_notes": {},
  "held": {},
  "alerts": [
-  "datum-mismatch: lake-nacogdoches-tx twdb 275.21 ft (2026-12-09) vs USGS-08036700 275.75 ft (2026-12-09T21:45:00Z): intraday hidden"
+  "datum-mismatch: addicks-reservoir-tx twdb 76.38 ft (2026-12-09) vs USGS-08073000 68.75 ft (2026-12-09T23:30:00Z): intraday hidden",
+  "datum-mismatch: lake-nacogdoches-tx twdb 275.21 ft (2026-12-09) vs USGS-08036700 275.75 ft (2026-12-09T22:45:00Z): intraday hidden"
  ],
  "last_daily": "2026-12-09"
 }
