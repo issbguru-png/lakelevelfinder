@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T13:50:50Z",
+ "generated_at": "2026-12-10T14:50:57Z",
  "schedules": {
   "broken-bow-dam": {
    "tz": "America/Chicago",
@@ -65,7 +65,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "denison-dam": {
    "tz": "America/Chicago",
@@ -131,7 +131,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "keystone-dam": {
    "tz": "America/Chicago",
@@ -197,7 +197,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "fort-gibson-dam": {
    "tz": "America/Chicago",
@@ -263,7 +263,7 @@
      24.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "webbers-falls-lock-and-dam": {
    "tz": "America/Chicago",
@@ -329,7 +329,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "tenkiller-ferry-dam": {
    "tz": "America/Chicago",
@@ -395,7 +395,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "eufaula-dam-ok": {
    "tz": "America/Chicago",
@@ -461,7 +461,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "robert-s-kerr-lock-and-dam": {
    "tz": "America/Chicago",
@@ -527,7 +527,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "ozark-jeta-taylor-lock-and-dam": {
    "tz": "America/Chicago",
@@ -593,7 +593,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "dardanelle-lock-and-dam": {
    "tz": "America/Chicago",
@@ -659,7 +659,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "beaver-dam-ar": {
    "tz": "America/Chicago",
@@ -725,7 +725,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "table-rock-dam": {
    "tz": "America/Chicago",
@@ -791,7 +791,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "bull-shoals-dam": {
    "tz": "America/Chicago",
@@ -857,7 +857,7 @@
      7.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "norfork-dam": {
    "tz": "America/Chicago",
@@ -923,7 +923,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "greers-ferry-dam": {
    "tz": "America/Chicago",
@@ -989,7 +989,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "stockton-dam": {
    "tz": "America/Chicago",
@@ -1055,7 +1055,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "harry-s-truman-dam": {
    "tz": "America/Chicago",
@@ -1121,7 +1121,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "clarence-cannon-dam": {
    "tz": "America/Chicago",
@@ -1187,7 +1187,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "wolf-creek-dam": {
    "tz": "America/Chicago",
@@ -1277,7 +1277,7 @@
      40.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "dale-hollow-dam": {
    "tz": "America/Chicago",
@@ -1367,7 +1367,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "cordell-hull-dam": {
    "tz": "America/Chicago",
@@ -1453,7 +1453,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "center-hill-dam": {
    "tz": "America/Chicago",
@@ -1543,7 +1543,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "old-hickory-dam": {
    "tz": "America/Chicago",
@@ -1629,7 +1629,7 @@
      25.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "j-percy-priest-dam": {
    "tz": "America/Chicago",
@@ -1715,7 +1715,7 @@
      30.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "cheatham-dam": {
    "tz": "America/Chicago",
@@ -1801,7 +1801,7 @@
      24.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "barkley-dam": {
    "tz": "America/Chicago",
@@ -1887,7 +1887,7 @@
      95.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "allatoona-dam": {
    "tz": "America/New_York",
@@ -1947,7 +1947,7 @@
      2.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "buford-dam": {
    "tz": "America/New_York",
@@ -2007,7 +2007,7 @@
      6.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "carters-dam": {
    "tz": "America/New_York",
@@ -2067,7 +2067,7 @@
      -282.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "robert-f-henry-lock-and-dam": {
    "tz": "America/Chicago",
@@ -2127,7 +2127,7 @@
      40.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "millers-ferry-lock-and-dam": {
    "tz": "America/New_York",
@@ -2187,7 +2187,7 @@
      72.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "walter-f-george-dam": {
    "tz": "America/Chicago",
@@ -2247,7 +2247,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   },
   "west-point-dam": {
    "tz": "America/New_York",
@@ -2307,7 +2307,7 @@
      3.0
     ]
    },
-   "fetched_at": "2026-12-10T13:50:50Z"
+   "fetched_at": "2026-12-10T14:50:57Z"
   }
  },
  "gauges": {
@@ -2325,9 +2325,9 @@
     "approval": "Provisional"
    },
    "00060": {
-    "value": 12500.0,
+    "value": 12300.0,
     "unit": "ft^3/s",
-    "at": "2026-12-10T13:15:00Z",
+    "at": "2026-12-10T13:30:00Z",
     "approval": "Provisional"
    }
   },
@@ -2570,16 +2570,16 @@
    }
   },
   "USGS-03431500": {
+   "00060": {
+    "value": 15200.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-10T13:30:00Z",
+    "approval": "Provisional"
+   },
    "00065": {
     "value": 18.99,
     "unit": "ft",
     "at": "2026-12-10T13:30:00Z",
-    "approval": "Provisional"
-   },
-   "00060": {
-    "value": 15300.0,
-    "unit": "ft^3/s",
-    "at": "2026-12-10T12:30:00Z",
     "approval": "Provisional"
    }
   },
