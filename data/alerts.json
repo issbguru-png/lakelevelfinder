@@ -1,4 +1,7 @@
 {
- "generated_at": "2026-12-10T15:50:42Z",
- "alerts": []
+ "generated_at": "2026-12-10T16:50:31Z",
+ "alerts": [
+  "range-reject: don-pedro-reservoir-ca primary cdec DNP: timestamp 2026-12-08 older than the accepted 2026-12-09",
+  "range-reject: lake-mcclure-ca primary cdec EXC: timestamp 2026-12-08 older than the accepted 2026-12-09"
+ ]
 }
