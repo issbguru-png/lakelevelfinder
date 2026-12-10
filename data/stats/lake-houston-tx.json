@@ -1,7 +1,7 @@
 {
  "period_start": "1996-07-19",
- "period_end": "2026-12-07",
- "n_days": 11064,
+ "period_end": "2026-12-09",
+ "n_days": 11065,
  "has_history": true,
  "backfilled_days": 11048,
  "records_from": null,
@@ -22,11 +22,11 @@
   "date": "2026-04-17"
  },
  "same_day_last_year": {
-  "elev_ft": 42.65,
-  "date": "2025-12-07"
+  "elev_ft": 42.48,
+  "date": "2025-12-09"
  },
  "median_this_date": {
-  "elev_ft": 42.59,
+  "elev_ft": 42.49,
   "years": 31,
   "first_year": 1996,
   "last_year": 2026
@@ -308,7 +308,7 @@
    "high_date": "2026-07-15",
    "low": 40.93,
    "low_date": "2026-04-17",
-   "n": 341,
+   "n": 342,
    "partial": false
   }
  ],
@@ -670,25 +670,11 @@
   {
    "year": 2026,
    "month": 12,
-   "avg": 42.37,
-   "n": 7
+   "avg": 42.38,
+   "n": 8
   }
  ],
  "last_14": [
-  {
-   "date": "2026-11-24",
-   "elev_ft": 42.34,
-   "pct_full": 99.7,
-   "storage_af": 135662,
-   "change_ft": -0.04
-  },
-  {
-   "date": "2026-11-25",
-   "elev_ft": 42.24,
-   "pct_full": 98.8,
-   "storage_af": 134522,
-   "change_ft": -0.1
-  },
   {
    "date": "2026-11-26",
    "elev_ft": 42.17,
@@ -772,17 +758,23 @@
    "pct_full": 100.0,
    "storage_af": 138532,
    "change_ft": -0.1
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null,
+   "pct_full": null,
+   "storage_af": null,
+   "change_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 42.45,
+   "pct_full": 100.0,
+   "storage_af": 136922,
+   "change_ft": null
   }
  ],
  "spark_30": [
-  {
-   "date": "2026-11-08",
-   "elev_ft": 42.36
-  },
-  {
-   "date": "2026-11-09",
-   "elev_ft": 42.34
-  },
   {
    "date": "2026-11-10",
    "elev_ft": 42.34
@@ -894,8 +886,21 @@
   {
    "date": "2026-12-07",
    "elev_ft": 42.59
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 42.45
   }
  ],
- "gaps": [],
+ "gaps": [
+  [
+   "2026-12-08",
+   "2026-12-08"
+  ]
+ ],
  "lake_id": "lake-houston-tx"
 }

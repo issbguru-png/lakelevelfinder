@@ -1,7 +1,7 @@
 {
  "period_start": "1988-09-30",
- "period_end": "2026-12-07",
- "n_days": 13171,
+ "period_end": "2026-12-09",
+ "n_days": 13172,
  "has_history": true,
  "backfilled_days": 13156,
  "records_from": null,
@@ -22,12 +22,12 @@
   "date": "2026-09-30"
  },
  "same_day_last_year": {
-  "elev_ft": 692.27,
-  "date": "2025-12-07"
+  "elev_ft": 692.21,
+  "date": "2025-12-09"
  },
  "median_this_date": {
-  "elev_ft": 690.12,
-  "years": 36,
+  "elev_ft": 690.24,
+  "years": 38,
   "first_year": 1988,
   "last_year": 2026
  },
@@ -380,7 +380,7 @@
    "high_date": "2026-06-10",
    "low": 686.14,
    "low_date": "2026-09-30",
-   "n": 341,
+   "n": 342,
    "partial": false
   }
  ],
@@ -742,25 +742,11 @@
   {
    "year": 2026,
    "month": 12,
-   "avg": 687.17,
-   "n": 7
+   "avg": 687.16,
+   "n": 8
   }
  ],
  "last_14": [
-  {
-   "date": "2026-11-24",
-   "elev_ft": 687.32,
-   "pct_full": 74.0,
-   "storage_af": 63344,
-   "change_ft": -0.01
-  },
-  {
-   "date": "2026-11-25",
-   "elev_ft": 687.31,
-   "pct_full": 73.9,
-   "storage_af": 63314,
-   "change_ft": -0.01
-  },
   {
    "date": "2026-11-26",
    "elev_ft": 687.24,
@@ -844,17 +830,23 @@
    "pct_full": 73.5,
    "storage_af": 62951,
    "change_ft": 0.08
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null,
+   "pct_full": null,
+   "storage_af": null,
+   "change_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 687.03,
+   "pct_full": 72.9,
+   "storage_af": 62468,
+   "change_ft": null
   }
  ],
  "spark_30": [
-  {
-   "date": "2026-11-08",
-   "elev_ft": 687.41
-  },
-  {
-   "date": "2026-11-09",
-   "elev_ft": 687.39
-  },
   {
    "date": "2026-11-10",
    "elev_ft": 687.33
@@ -966,8 +958,21 @@
   {
    "date": "2026-12-07",
    "elev_ft": 687.19
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 687.03
   }
  ],
- "gaps": [],
+ "gaps": [
+  [
+   "2026-12-08",
+   "2026-12-08"
+  ]
+ ],
  "lake_id": "benbrook-lake-tx"
 }

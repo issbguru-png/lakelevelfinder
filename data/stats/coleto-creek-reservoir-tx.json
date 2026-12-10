@@ -1,7 +1,7 @@
 {
  "period_start": "1998-11-06",
- "period_end": "2026-12-07",
- "n_days": 10196,
+ "period_end": "2026-12-09",
+ "n_days": 10197,
  "has_history": true,
  "backfilled_days": 10181,
  "records_from": null,
@@ -22,11 +22,11 @@
   "date": "2026-10-01"
  },
  "same_day_last_year": {
-  "elev_ft": 95.06,
-  "date": "2025-12-07"
+  "elev_ft": 95.01,
+  "date": "2025-12-09"
  },
  "median_this_date": {
-  "elev_ft": 95.78,
+  "elev_ft": 95.77,
   "years": 29,
   "first_year": 1998,
   "last_year": 2026
@@ -290,7 +290,7 @@
    "high_date": "2026-07-24",
    "low": 94.1,
    "low_date": "2026-10-01",
-   "n": 341,
+   "n": 342,
    "partial": false
   }
  ],
@@ -652,25 +652,11 @@
   {
    "year": 2026,
    "month": 12,
-   "avg": 95.11,
-   "n": 7
+   "avg": 95.1,
+   "n": 8
   }
  ],
  "last_14": [
-  {
-   "date": "2026-11-24",
-   "elev_ft": 95.2,
-   "pct_full": 78.7,
-   "storage_af": 24415,
-   "change_ft": -0.02
-  },
-  {
-   "date": "2026-11-25",
-   "elev_ft": 95.19,
-   "pct_full": 78.6,
-   "storage_af": 24392,
-   "change_ft": -0.01
-  },
   {
    "date": "2026-11-26",
    "elev_ft": 95.17,
@@ -754,17 +740,23 @@
    "pct_full": 77.8,
    "storage_af": 24162,
    "change_ft": -0.03
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null,
+   "pct_full": null,
+   "storage_af": null,
+   "change_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 95.05,
+   "pct_full": 77.5,
+   "storage_af": 24070,
+   "change_ft": null
   }
  ],
  "spark_30": [
-  {
-   "date": "2026-11-08",
-   "elev_ft": 94.74
-  },
-  {
-   "date": "2026-11-09",
-   "elev_ft": 94.84
-  },
   {
    "date": "2026-11-10",
    "elev_ft": 94.92
@@ -876,8 +868,21 @@
   {
    "date": "2026-12-07",
    "elev_ft": 95.09
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 95.05
   }
  ],
- "gaps": [],
+ "gaps": [
+  [
+   "2026-12-08",
+   "2026-12-08"
+  ]
+ ],
  "lake_id": "coleto-creek-reservoir-tx"
 }

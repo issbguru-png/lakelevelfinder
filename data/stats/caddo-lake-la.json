@@ -1,7 +1,7 @@
 {
  "period_start": "2012-06-17",
- "period_end": "2026-12-07",
- "n_days": 4766,
+ "period_end": "2026-12-09",
+ "n_days": 4767,
  "has_history": true,
  "backfilled_days": 4750,
  "records_from": null,
@@ -22,11 +22,11 @@
   "date": "2026-11-03"
  },
  "same_day_last_year": {
-  "elev_ft": 169.04,
-  "date": "2025-12-07"
+  "elev_ft": 169.0,
+  "date": "2025-12-09"
  },
  "median_this_date": {
-  "elev_ft": 168.92,
+  "elev_ft": 168.94,
   "years": 14,
   "first_year": 2012,
   "last_year": 2026
@@ -164,7 +164,7 @@
    "high_date": "2026-06-27",
    "low": 167.06,
    "low_date": "2026-11-03",
-   "n": 341,
+   "n": 342,
    "partial": false
   }
  ],
@@ -526,25 +526,11 @@
   {
    "year": 2026,
    "month": 12,
-   "avg": 167.41,
-   "n": 7
+   "avg": 167.44,
+   "n": 8
   }
  ],
  "last_14": [
-  {
-   "date": "2026-11-24",
-   "elev_ft": 167.13,
-   "pct_full": 41.0,
-   "storage_af": 93696,
-   "change_ft": -0.05
-  },
-  {
-   "date": "2026-11-25",
-   "elev_ft": 167.19,
-   "pct_full": 43.3,
-   "storage_af": 95073,
-   "change_ft": 0.06
-  },
   {
    "date": "2026-11-26",
    "elev_ft": 167.26,
@@ -628,17 +614,23 @@
    "pct_full": 63.0,
    "storage_af": 106889,
    "change_ft": 0.01
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null,
+   "pct_full": null,
+   "storage_af": null,
+   "change_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 167.64,
+   "pct_full": 61.0,
+   "storage_af": 105687,
+   "change_ft": null
   }
  ],
  "spark_30": [
-  {
-   "date": "2026-11-08",
-   "elev_ft": 167.24
-  },
-  {
-   "date": "2026-11-09",
-   "elev_ft": 167.27
-  },
   {
    "date": "2026-11-10",
    "elev_ft": 167.28
@@ -750,8 +742,21 @@
   {
    "date": "2026-12-07",
    "elev_ft": 167.69
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 167.64
   }
  ],
- "gaps": [],
+ "gaps": [
+  [
+   "2026-12-08",
+   "2026-12-08"
+  ]
+ ],
  "lake_id": "caddo-lake-la"
 }

@@ -1,7 +1,7 @@
 {
  "period_start": "1996-10-02",
- "period_end": "2026-12-07",
- "n_days": 11004,
+ "period_end": "2026-12-10",
+ "n_days": 11006,
  "has_history": true,
  "backfilled_days": 10989,
  "records_from": null,
@@ -18,15 +18,15 @@
   "date": "2026-05-27"
  },
  "year_low": {
-  "elev_ft": 431.14,
-  "date": "2026-12-05"
+  "elev_ft": 431.08,
+  "date": "2026-12-10"
  },
  "same_day_last_year": {
-  "elev_ft": 434.44,
-  "date": "2025-12-07"
+  "elev_ft": 434.34,
+  "date": "2025-12-10"
  },
  "median_this_date": {
-  "elev_ft": 433.71,
+  "elev_ft": 433.83,
   "years": 31,
   "first_year": 1996,
   "last_year": 2026
@@ -306,9 +306,9 @@
    "year": 2026,
    "high": 435.98,
    "high_date": "2026-05-27",
-   "low": 431.14,
-   "low_date": "2026-12-05",
-   "n": 341,
+   "low": 431.08,
+   "low_date": "2026-12-10",
+   "n": 343,
    "partial": false
   }
  ],
@@ -670,32 +670,11 @@
   {
    "year": 2026,
    "month": 12,
-   "avg": 431.16,
-   "n": 7
+   "avg": 431.14,
+   "n": 9
   }
  ],
  "last_14": [
-  {
-   "date": "2026-11-24",
-   "elev_ft": 431.39,
-   "pct_full": 81.4,
-   "storage_af": 357856,
-   "change_ft": -0.04
-  },
-  {
-   "date": "2026-11-25",
-   "elev_ft": 431.35,
-   "pct_full": 81.2,
-   "storage_af": 357089,
-   "change_ft": -0.04
-  },
-  {
-   "date": "2026-11-26",
-   "elev_ft": 431.33,
-   "pct_full": 81.2,
-   "storage_af": 356705,
-   "change_ft": -0.02
-  },
   {
    "date": "2026-11-27",
    "elev_ft": 431.26,
@@ -772,21 +751,30 @@
    "pct_full": 80.5,
    "storage_af": 353645,
    "change_ft": -0.02
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null,
+   "pct_full": null,
+   "storage_af": null,
+   "change_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 431.09,
+   "pct_full": 80.1,
+   "storage_af": 352118,
+   "change_ft": null
+  },
+  {
+   "date": "2026-12-10",
+   "elev_ft": 431.08,
+   "pct_full": 80.1,
+   "storage_af": 351927,
+   "change_ft": -0.01
   }
  ],
  "spark_30": [
-  {
-   "date": "2026-11-08",
-   "elev_ft": 431.6
-  },
-  {
-   "date": "2026-11-09",
-   "elev_ft": 431.58
-  },
-  {
-   "date": "2026-11-10",
-   "elev_ft": 431.55
-  },
   {
    "date": "2026-11-11",
    "elev_ft": 431.54
@@ -894,8 +882,25 @@
   {
    "date": "2026-12-07",
    "elev_ft": 431.17
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 431.09
+  },
+  {
+   "date": "2026-12-10",
+   "elev_ft": 431.08
   }
  ],
- "gaps": [],
+ "gaps": [
+  [
+   "2026-12-08",
+   "2026-12-08"
+  ]
+ ],
  "lake_id": "lake-ray-hubbard-tx"
 }

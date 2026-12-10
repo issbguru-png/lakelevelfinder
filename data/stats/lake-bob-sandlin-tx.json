@@ -1,7 +1,7 @@
 {
  "period_start": "1987-10-02",
- "period_end": "2026-12-07",
- "n_days": 14109,
+ "period_end": "2026-12-09",
+ "n_days": 14110,
  "has_history": true,
  "backfilled_days": 14094,
  "records_from": null,
@@ -22,11 +22,11 @@
   "date": "2026-12-02"
  },
  "same_day_last_year": {
-  "elev_ft": 336.28,
-  "date": "2025-12-07"
+  "elev_ft": 336.27,
+  "date": "2025-12-09"
  },
  "median_this_date": {
-  "elev_ft": 336.36,
+  "elev_ft": 336.38,
   "years": 40,
   "first_year": 1987,
   "last_year": 2026
@@ -389,7 +389,7 @@
    "high_date": "2026-06-25",
    "low": 334.19,
    "low_date": "2026-12-02",
-   "n": 341,
+   "n": 342,
    "partial": false
   }
  ],
@@ -752,24 +752,10 @@
    "year": 2026,
    "month": 12,
    "avg": 334.2,
-   "n": 7
+   "n": 8
   }
  ],
  "last_14": [
-  {
-   "date": "2026-11-24",
-   "elev_ft": 334.32,
-   "pct_full": 85.8,
-   "storage_af": 175868,
-   "change_ft": -0.03
-  },
-  {
-   "date": "2026-11-25",
-   "elev_ft": 334.31,
-   "pct_full": 85.8,
-   "storage_af": 175785,
-   "change_ft": -0.01
-  },
   {
    "date": "2026-11-26",
    "elev_ft": 334.29,
@@ -853,17 +839,23 @@
    "pct_full": 85.4,
    "storage_af": 174959,
    "change_ft": -0.04
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null,
+   "pct_full": null,
+   "storage_af": null,
+   "change_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 334.19,
+   "pct_full": 85.3,
+   "storage_af": 174794,
+   "change_ft": null
   }
  ],
  "spark_30": [
-  {
-   "date": "2026-11-08",
-   "elev_ft": 334.48
-  },
-  {
-   "date": "2026-11-09",
-   "elev_ft": 334.47
-  },
   {
    "date": "2026-11-10",
    "elev_ft": 334.45
@@ -975,8 +967,21 @@
   {
    "date": "2026-12-07",
    "elev_ft": 334.21
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 334.19
   }
  ],
- "gaps": [],
+ "gaps": [
+  [
+   "2026-12-08",
+   "2026-12-08"
+  ]
+ ],
  "lake_id": "lake-bob-sandlin-tx"
 }

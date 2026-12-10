@@ -1,7 +1,7 @@
 {
  "period_start": "2026-11-02",
- "period_end": "2026-12-07",
- "n_days": 36,
+ "period_end": "2026-12-09",
+ "n_days": 37,
  "has_history": false,
  "backfilled_days": 20,
  "records_from": null,
@@ -24,7 +24,7 @@
    "high_date": "2026-11-02",
    "low": 98.48,
    "low_date": "2026-11-29",
-   "n": 36,
+   "n": 37,
    "partial": true
   }
  ],
@@ -38,25 +38,11 @@
   {
    "year": 2026,
    "month": 12,
-   "avg": 100.65,
-   "n": 7
+   "avg": 101.0,
+   "n": 8
   }
  ],
  "last_14": [
-  {
-   "date": "2026-11-24",
-   "elev_ft": 102.0,
-   "pct_full": 72.3,
-   "storage_af": 30317,
-   "change_ft": -0.89
-  },
-  {
-   "date": "2026-11-25",
-   "elev_ft": 101.09,
-   "pct_full": 69.9,
-   "storage_af": 29335,
-   "change_ft": -0.91
-  },
   {
    "date": "2026-11-26",
    "elev_ft": 100.19,
@@ -140,17 +126,23 @@
    "pct_full": 72.9,
    "storage_af": 30577,
    "change_ft": 0.62
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null,
+   "pct_full": null,
+   "storage_af": null,
+   "change_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 103.42,
+   "pct_full": 76.0,
+   "storage_af": 31854,
+   "change_ft": null
   }
  ],
  "spark_30": [
-  {
-   "date": "2026-11-08",
-   "elev_ft": 110.34
-  },
-  {
-   "date": "2026-11-09",
-   "elev_ft": 109.57
-  },
   {
    "date": "2026-11-10",
    "elev_ft": 108.83
@@ -262,8 +254,21 @@
   {
    "date": "2026-12-07",
    "elev_ft": 102.24
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 103.42
   }
  ],
- "gaps": [],
+ "gaps": [
+  [
+   "2026-12-08",
+   "2026-12-08"
+  ]
+ ],
  "lake_id": "arbuckle-reservoir-tx"
 }

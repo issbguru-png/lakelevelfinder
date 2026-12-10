@@ -1,7 +1,7 @@
 {
  "period_start": "1988-09-30",
- "period_end": "2026-12-07",
- "n_days": 12637,
+ "period_end": "2026-12-09",
+ "n_days": 12638,
  "has_history": true,
  "backfilled_days": 12621,
  "records_from": null,
@@ -22,11 +22,11 @@
   "date": "2026-11-22"
  },
  "same_day_last_year": {
-  "elev_ft": 536.52,
-  "date": "2025-12-07"
+  "elev_ft": 536.48,
+  "date": "2025-12-09"
  },
  "median_this_date": {
-  "elev_ft": 536.29,
+  "elev_ft": 536.38,
   "years": 36,
   "first_year": 1988,
   "last_year": 2026
@@ -362,7 +362,7 @@
    "high_date": "2026-07-16",
    "low": 533.18,
    "low_date": "2026-11-22",
-   "n": 341,
+   "n": 342,
    "partial": false
   }
  ],
@@ -724,25 +724,11 @@
   {
    "year": 2026,
    "month": 12,
-   "avg": 534.45,
-   "n": 7
+   "avg": 534.44,
+   "n": 8
   }
  ],
  "last_14": [
-  {
-   "date": "2026-11-24",
-   "elev_ft": 534.6,
-   "pct_full": 80.6,
-   "storage_af": 34911,
-   "change_ft": -0.02
-  },
-  {
-   "date": "2026-11-25",
-   "elev_ft": 534.58,
-   "pct_full": 80.5,
-   "storage_af": 34858,
-   "change_ft": -0.02
-  },
   {
    "date": "2026-11-26",
    "elev_ft": 534.56,
@@ -826,17 +812,23 @@
    "pct_full": 79.7,
    "storage_af": 34487,
    "change_ft": -0.02
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null,
+   "pct_full": null,
+   "storage_af": null,
+   "change_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 534.4,
+   "pct_full": 79.4,
+   "storage_af": 34381,
+   "change_ft": null
   }
  ],
  "spark_30": [
-  {
-   "date": "2026-11-08",
-   "elev_ft": 534.28
-  },
-  {
-   "date": "2026-11-09",
-   "elev_ft": 534.21
-  },
   {
    "date": "2026-11-10",
    "elev_ft": 534.19
@@ -948,8 +940,21 @@
   {
    "date": "2026-12-07",
    "elev_ft": 534.44
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 534.4
   }
  ],
- "gaps": [],
+ "gaps": [
+  [
+   "2026-12-08",
+   "2026-12-08"
+  ]
+ ],
  "lake_id": "aquilla-lake-tx"
 }

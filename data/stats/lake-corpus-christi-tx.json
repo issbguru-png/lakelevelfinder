@@ -1,7 +1,7 @@
 {
  "period_start": "1998-09-01",
- "period_end": "2026-12-07",
- "n_days": 10215,
+ "period_end": "2026-12-09",
+ "n_days": 10216,
  "has_history": true,
  "backfilled_days": 10200,
  "records_from": null,
@@ -22,11 +22,11 @@
   "date": "2026-04-17"
  },
  "same_day_last_year": {
-  "elev_ft": 76.75,
-  "date": "2025-12-07"
+  "elev_ft": 76.7,
+  "date": "2025-12-09"
  },
  "median_this_date": {
-  "elev_ft": 90.98,
+  "elev_ft": 90.97,
   "years": 29,
   "first_year": 1998,
   "last_year": 2026
@@ -290,7 +290,7 @@
    "high_date": "2026-08-16",
    "low": 74.73,
    "low_date": "2026-04-17",
-   "n": 341,
+   "n": 342,
    "partial": false
   }
  ],
@@ -652,25 +652,11 @@
   {
    "year": 2026,
    "month": 12,
-   "avg": 92.78,
-   "n": 7
+   "avg": 92.79,
+   "n": 8
   }
  ],
  "last_14": [
-  {
-   "date": "2026-11-24",
-   "elev_ft": 92.36,
-   "pct_full": 87.7,
-   "storage_af": 224749,
-   "change_ft": 0.05
-  },
-  {
-   "date": "2026-11-25",
-   "elev_ft": 92.42,
-   "pct_full": 88.1,
-   "storage_af": 225876,
-   "change_ft": 0.06
-  },
   {
    "date": "2026-11-26",
    "elev_ft": 92.47,
@@ -754,17 +740,23 @@
    "pct_full": 91.4,
    "storage_af": 234211,
    "change_ft": 0.0
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null,
+   "pct_full": null,
+   "storage_af": null,
+   "change_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 92.84,
+   "pct_full": 91.2,
+   "storage_af": 233830,
+   "change_ft": null
   }
  ],
  "spark_30": [
-  {
-   "date": "2026-11-08",
-   "elev_ft": 91.17
-  },
-  {
-   "date": "2026-11-09",
-   "elev_ft": 91.29
-  },
   {
    "date": "2026-11-10",
    "elev_ft": 91.32
@@ -876,8 +868,21 @@
   {
    "date": "2026-12-07",
    "elev_ft": 92.86
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 92.84
   }
  ],
- "gaps": [],
+ "gaps": [
+  [
+   "2026-12-08",
+   "2026-12-08"
+  ]
+ ],
  "lake_id": "lake-corpus-christi-tx"
 }

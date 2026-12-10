@@ -1,7 +1,7 @@
 {
  "period_start": "1988-10-02",
- "period_end": "2026-12-07",
- "n_days": 13838,
+ "period_end": "2026-12-09",
+ "n_days": 13839,
  "has_history": true,
  "backfilled_days": 13823,
  "records_from": null,
@@ -22,11 +22,11 @@
   "date": "2026-12-03"
  },
  "same_day_last_year": {
-  "elev_ft": 155.15,
-  "date": "2025-12-07"
+  "elev_ft": 155.17,
+  "date": "2025-12-09"
  },
  "median_this_date": {
-  "elev_ft": 159.54,
+  "elev_ft": 159.52,
   "years": 39,
   "first_year": 1988,
   "last_year": 2026
@@ -380,7 +380,7 @@
    "high_date": "2026-07-04",
    "low": 152.37,
    "low_date": "2026-12-03",
-   "n": 341,
+   "n": 342,
    "partial": false
   }
  ],
@@ -743,24 +743,10 @@
    "year": 2026,
    "month": 12,
    "avg": 152.39,
-   "n": 7
+   "n": 8
   }
  ],
  "last_14": [
-  {
-   "date": "2026-11-24",
-   "elev_ft": 152.5,
-   "pct_full": 59.8,
-   "storage_af": 1727397,
-   "change_ft": -0.01
-  },
-  {
-   "date": "2026-11-25",
-   "elev_ft": 152.5,
-   "pct_full": 59.8,
-   "storage_af": 1727397,
-   "change_ft": 0.0
-  },
   {
    "date": "2026-11-26",
    "elev_ft": 152.49,
@@ -844,17 +830,23 @@
    "pct_full": 59.6,
    "storage_af": 1720990,
    "change_ft": 0.02
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null,
+   "pct_full": null,
+   "storage_af": null,
+   "change_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 152.38,
+   "pct_full": 59.5,
+   "storage_af": 1717791,
+   "change_ft": null
   }
  ],
  "spark_30": [
-  {
-   "date": "2026-11-08",
-   "elev_ft": 152.69
-  },
-  {
-   "date": "2026-11-09",
-   "elev_ft": 152.67
-  },
   {
    "date": "2026-11-10",
    "elev_ft": 152.64
@@ -966,8 +958,21 @@
   {
    "date": "2026-12-07",
    "elev_ft": 152.42
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 152.38
   }
  ],
- "gaps": [],
+ "gaps": [
+  [
+   "2026-12-08",
+   "2026-12-08"
+  ]
+ ],
  "lake_id": "sam-rayburn-reservoir-tx"
 }

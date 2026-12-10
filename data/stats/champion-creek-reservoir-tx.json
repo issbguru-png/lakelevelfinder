@@ -1,7 +1,7 @@
 {
  "period_start": "1997-05-30",
- "period_end": "2026-12-07",
- "n_days": 10659,
+ "period_end": "2026-12-09",
+ "n_days": 10660,
  "has_history": true,
  "backfilled_days": 10644,
  "records_from": null,
@@ -22,11 +22,11 @@
   "date": "2026-07-12"
  },
  "same_day_last_year": {
-  "elev_ft": 2062.31,
-  "date": "2025-12-07"
+  "elev_ft": 2062.29,
+  "date": "2025-12-09"
  },
  "median_this_date": {
-  "elev_ft": 2050.66,
+  "elev_ft": 2050.68,
   "years": 30,
   "first_year": 1997,
   "last_year": 2026
@@ -299,7 +299,7 @@
    "high_date": "2026-07-21",
    "low": 2060.43,
    "low_date": "2026-07-12",
-   "n": 334,
+   "n": 335,
    "partial": false
   }
  ],
@@ -661,25 +661,11 @@
   {
    "year": 2026,
    "month": 12,
-   "avg": 2063.7,
-   "n": 7
+   "avg": 2063.69,
+   "n": 8
   }
  ],
  "last_14": [
-  {
-   "date": "2026-11-24",
-   "elev_ft": 2063.8,
-   "pct_full": 45.2,
-   "storage_af": 18781,
-   "change_ft": -0.01
-  },
-  {
-   "date": "2026-11-25",
-   "elev_ft": 2063.78,
-   "pct_full": 45.1,
-   "storage_af": 18763,
-   "change_ft": -0.02
-  },
   {
    "date": "2026-11-26",
    "elev_ft": 2063.77,
@@ -763,17 +749,23 @@
    "pct_full": 44.9,
    "storage_af": 18664,
    "change_ft": -0.02
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null,
+   "pct_full": null,
+   "storage_af": null,
+   "change_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 2063.65,
+   "pct_full": 44.8,
+   "storage_af": 18646,
+   "change_ft": null
   }
  ],
  "spark_30": [
-  {
-   "date": "2026-11-08",
-   "elev_ft": 2063.79
-  },
-  {
-   "date": "2026-11-09",
-   "elev_ft": 2063.78
-  },
   {
    "date": "2026-11-10",
    "elev_ft": 2063.78
@@ -885,12 +877,24 @@
   {
    "date": "2026-12-07",
    "elev_ft": 2063.67
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 2063.65
   }
  ],
  "gaps": [
   [
    "2026-01-29",
    "2026-02-04"
+  ],
+  [
+   "2026-12-08",
+   "2026-12-08"
   ]
  ],
  "lake_id": "champion-creek-reservoir-tx"

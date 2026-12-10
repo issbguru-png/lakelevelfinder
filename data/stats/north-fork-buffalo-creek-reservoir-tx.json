@@ -1,7 +1,7 @@
 {
  "period_start": "1998-08-15",
- "period_end": "2026-12-07",
- "n_days": 10213,
+ "period_end": "2026-12-09",
+ "n_days": 10214,
  "has_history": true,
  "backfilled_days": 10197,
  "records_from": null,
@@ -22,12 +22,12 @@
   "date": "2026-10-13"
  },
  "same_day_last_year": {
-  "elev_ft": 1046.6,
-  "date": "2025-12-07"
+  "elev_ft": 1046.58,
+  "date": "2025-12-09"
  },
  "median_this_date": {
-  "elev_ft": 1037.98,
-  "years": 29,
+  "elev_ft": 1038.24,
+  "years": 28,
   "first_year": 1998,
   "last_year": 2026
  },
@@ -290,7 +290,7 @@
    "high_date": "2026-06-09",
    "low": 1044.95,
    "low_date": "2026-10-13",
-   "n": 338,
+   "n": 339,
    "partial": false
   }
  ],
@@ -652,25 +652,11 @@
   {
    "year": 2026,
    "month": 12,
-   "avg": 1045.71,
-   "n": 7
+   "avg": 1045.74,
+   "n": 8
   }
  ],
  "last_14": [
-  {
-   "date": "2026-11-24",
-   "elev_ft": 1045.78,
-   "pct_full": 77.5,
-   "storage_af": 11940,
-   "change_ft": -0.01
-  },
-  {
-   "date": "2026-11-25",
-   "elev_ft": 1045.77,
-   "pct_full": 77.4,
-   "storage_af": 11925,
-   "change_ft": -0.01
-  },
   {
    "date": "2026-11-26",
    "elev_ft": 1045.76,
@@ -754,17 +740,23 @@
    "pct_full": 78.8,
    "storage_af": 12141,
    "change_ft": 0.07
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null,
+   "pct_full": null,
+   "storage_af": null,
+   "change_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 1045.93,
+   "pct_full": 78.9,
+   "storage_af": 12156,
+   "change_ft": null
   }
  ],
  "spark_30": [
-  {
-   "date": "2026-11-08",
-   "elev_ft": 1045.75
-  },
-  {
-   "date": "2026-11-09",
-   "elev_ft": 1045.75
-  },
   {
    "date": "2026-11-10",
    "elev_ft": 1045.75
@@ -876,12 +868,24 @@
   {
    "date": "2026-12-07",
    "elev_ft": 1045.92
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 1045.93
   }
  ],
  "gaps": [
   [
    "2026-06-26",
    "2026-06-28"
+  ],
+  [
+   "2026-12-08",
+   "2026-12-08"
   ]
  ],
  "lake_id": "north-fork-buffalo-creek-reservoir-tx"

@@ -1,7 +1,7 @@
 {
  "period_start": "1995-10-03",
- "period_end": "2026-12-07",
- "n_days": 11350,
+ "period_end": "2026-12-10",
+ "n_days": 11352,
  "has_history": true,
  "backfilled_days": 11335,
  "records_from": null,
@@ -18,15 +18,15 @@
   "date": "2026-06-20"
  },
  "year_low": {
-  "elev_ft": 359.31,
-  "date": "2026-12-05"
+  "elev_ft": 359.28,
+  "date": "2026-12-09"
  },
  "same_day_last_year": {
-  "elev_ft": 361.34,
-  "date": "2025-12-07"
+  "elev_ft": 361.29,
+  "date": "2025-12-10"
  },
  "median_this_date": {
-  "elev_ft": 361.11,
+  "elev_ft": 361.06,
   "years": 31,
   "first_year": 1995,
   "last_year": 2026
@@ -315,9 +315,9 @@
    "year": 2026,
    "high": 363.73,
    "high_date": "2026-06-20",
-   "low": 359.31,
-   "low_date": "2026-12-05",
-   "n": 341,
+   "low": 359.28,
+   "low_date": "2026-12-09",
+   "n": 343,
    "partial": false
   }
  ],
@@ -679,32 +679,11 @@
   {
    "year": 2026,
    "month": 12,
-   "avg": 359.34,
-   "n": 7
+   "avg": 359.32,
+   "n": 9
   }
  ],
  "last_14": [
-  {
-   "date": "2026-11-24",
-   "elev_ft": 359.57,
-   "pct_full": 80.2,
-   "storage_af": 163496,
-   "change_ft": -0.04
-  },
-  {
-   "date": "2026-11-25",
-   "elev_ft": 359.54,
-   "pct_full": 80.1,
-   "storage_af": 163165,
-   "change_ft": -0.03
-  },
-  {
-   "date": "2026-11-26",
-   "elev_ft": 359.52,
-   "pct_full": 80.0,
-   "storage_af": 162944,
-   "change_ft": -0.02
-  },
   {
    "date": "2026-11-27",
    "elev_ft": 359.44,
@@ -781,21 +760,30 @@
    "pct_full": 78.9,
    "storage_af": 160856,
    "change_ft": -0.02
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null,
+   "pct_full": null,
+   "storage_af": null,
+   "change_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 359.28,
+   "pct_full": 78.7,
+   "storage_af": 160308,
+   "change_ft": null
+  },
+  {
+   "date": "2026-12-10",
+   "elev_ft": 359.29,
+   "pct_full": 78.7,
+   "storage_af": 160418,
+   "change_ft": 0.01
   }
  ],
  "spark_30": [
-  {
-   "date": "2026-11-08",
-   "elev_ft": 359.75
-  },
-  {
-   "date": "2026-11-09",
-   "elev_ft": 359.73
-  },
-  {
-   "date": "2026-11-10",
-   "elev_ft": 359.71
-  },
   {
    "date": "2026-11-11",
    "elev_ft": 359.69
@@ -903,8 +891,25 @@
   {
    "date": "2026-12-07",
    "elev_ft": 359.33
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 359.28
+  },
+  {
+   "date": "2026-12-10",
+   "elev_ft": 359.29
   }
  ],
- "gaps": [],
+ "gaps": [
+  [
+   "2026-12-08",
+   "2026-12-08"
+  ]
+ ],
  "lake_id": "lake-limestone-tx"
 }

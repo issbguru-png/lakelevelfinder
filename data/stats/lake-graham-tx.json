@@ -1,7 +1,7 @@
 {
  "period_start": "1996-10-02",
- "period_end": "2026-12-07",
- "n_days": 10905,
+ "period_end": "2026-12-09",
+ "n_days": 10906,
  "has_history": true,
  "backfilled_days": 10890,
  "records_from": null,
@@ -14,19 +14,19 @@
   "date": "2015-04-16"
  },
  "year_high": {
-  "elev_ft": 1071.26,
-  "date": "2025-12-08"
+  "elev_ft": 1071.25,
+  "date": "2025-12-10"
  },
  "year_low": {
   "elev_ft": 1067.63,
   "date": "2026-09-30"
  },
  "same_day_last_year": {
-  "elev_ft": 1071.29,
-  "date": "2025-12-07"
+  "elev_ft": 1071.25,
+  "date": "2025-12-09"
  },
  "median_this_date": {
-  "elev_ft": 1071.33,
+  "elev_ft": 1071.31,
   "years": 31,
   "first_year": 1996,
   "last_year": 2026
@@ -308,7 +308,7 @@
    "high_date": "2026-04-23",
    "low": 1067.63,
    "low_date": "2026-09-30",
-   "n": 334,
+   "n": 335,
    "partial": false
   }
  ],
@@ -671,24 +671,10 @@
    "year": 2026,
    "month": 12,
    "avg": 1067.72,
-   "n": 7
+   "n": 8
   }
  ],
  "last_14": [
-  {
-   "date": "2026-11-24",
-   "elev_ft": 1067.76,
-   "pct_full": 64.8,
-   "storage_af": 29348,
-   "change_ft": -0.02
-  },
-  {
-   "date": "2026-11-25",
-   "elev_ft": 1067.74,
-   "pct_full": 64.7,
-   "storage_af": 29310,
-   "change_ft": -0.02
-  },
   {
    "date": "2026-11-26",
    "elev_ft": 1067.75,
@@ -772,17 +758,23 @@
    "pct_full": 64.6,
    "storage_af": 29291,
    "change_ft": -0.02
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null,
+   "pct_full": null,
+   "storage_af": null,
+   "change_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 1067.69,
+   "pct_full": 64.5,
+   "storage_af": 29215,
+   "change_ft": null
   }
  ],
  "spark_30": [
-  {
-   "date": "2026-11-08",
-   "elev_ft": 1067.8
-  },
-  {
-   "date": "2026-11-09",
-   "elev_ft": 1067.79
-  },
   {
    "date": "2026-11-10",
    "elev_ft": 1067.78
@@ -894,6 +886,14 @@
   {
    "date": "2026-12-07",
    "elev_ft": 1067.73
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 1067.69
   }
  ],
  "gaps": [
@@ -904,6 +904,10 @@
   [
    "2026-03-25",
    "2026-03-25"
+  ],
+  [
+   "2026-12-08",
+   "2026-12-08"
   ]
  ],
  "lake_id": "lake-graham-tx"

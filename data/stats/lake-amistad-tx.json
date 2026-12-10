@@ -1,7 +1,7 @@
 {
  "period_start": "1968-06-08",
- "period_end": "2026-12-07",
- "n_days": 21322,
+ "period_end": "2026-12-10",
+ "n_days": 21324,
  "has_history": true,
  "backfilled_days": 21306,
  "records_from": "1971-10-17",
@@ -14,19 +14,19 @@
   "date": "2024-07-11"
  },
  "year_high": {
-  "elev_ft": 1071.0,
-  "date": "2026-12-07"
+  "elev_ft": 1071.09,
+  "date": "2026-12-10"
  },
  "year_low": {
   "elev_ft": 1047.17,
   "date": "2026-06-02"
  },
  "same_day_last_year": {
-  "elev_ft": 1056.18,
-  "date": "2025-12-07"
+  "elev_ft": 1056.13,
+  "date": "2025-12-10"
  },
  "median_this_date": {
-  "elev_ft": 1104.41,
+  "elev_ft": 1104.47,
   "years": 56,
   "first_year": 1971,
   "last_year": 2026
@@ -556,11 +556,11 @@
   },
   {
    "year": 2026,
-   "high": 1071.0,
-   "high_date": "2026-12-07",
+   "high": 1071.09,
+   "high_date": "2026-12-10",
    "low": 1047.17,
    "low_date": "2026-06-02",
-   "n": 341,
+   "n": 343,
    "partial": false
   }
  ],
@@ -922,32 +922,11 @@
   {
    "year": 2026,
    "month": 12,
-   "avg": 1070.85,
-   "n": 7
+   "avg": 1070.9,
+   "n": 9
   }
  ],
  "last_14": [
-  {
-   "date": "2026-11-24",
-   "elev_ft": 1070.4,
-   "pct_full": 53.5,
-   "storage_af": 1116318,
-   "change_ft": 0.05
-  },
-  {
-   "date": "2026-11-25",
-   "elev_ft": 1070.44,
-   "pct_full": 53.6,
-   "storage_af": 1117379,
-   "change_ft": 0.04
-  },
-  {
-   "date": "2026-11-26",
-   "elev_ft": 1070.49,
-   "pct_full": 53.7,
-   "storage_af": 1118742,
-   "change_ft": 0.05
-  },
   {
    "date": "2026-11-27",
    "elev_ft": 1070.53,
@@ -1024,21 +1003,30 @@
    "pct_full": 54.3,
    "storage_af": 1133703,
    "change_ft": 0.03
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null,
+   "pct_full": null,
+   "storage_af": null,
+   "change_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 1071.06,
+   "pct_full": 54.4,
+   "storage_af": 1135583,
+   "change_ft": null
+  },
+  {
+   "date": "2026-12-10",
+   "elev_ft": 1071.09,
+   "pct_full": 54.4,
+   "storage_af": 1136345,
+   "change_ft": 0.03
   }
  ],
  "spark_30": [
-  {
-   "date": "2026-11-08",
-   "elev_ft": 1067.05
-  },
-  {
-   "date": "2026-11-09",
-   "elev_ft": 1067.45
-  },
-  {
-   "date": "2026-11-10",
-   "elev_ft": 1068.53
-  },
   {
    "date": "2026-11-11",
    "elev_ft": 1069.22
@@ -1146,8 +1134,25 @@
   {
    "date": "2026-12-07",
    "elev_ft": 1071.0
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 1071.06
+  },
+  {
+   "date": "2026-12-10",
+   "elev_ft": 1071.09
   }
  ],
- "gaps": [],
+ "gaps": [
+  [
+   "2026-12-08",
+   "2026-12-08"
+  ]
+ ],
  "lake_id": "lake-amistad-tx"
 }

@@ -1,7 +1,7 @@
 {
  "period_start": "2017-01-30",
- "period_end": "2026-12-07",
- "n_days": 3553,
+ "period_end": "2026-12-09",
+ "n_days": 3554,
  "has_history": true,
  "backfilled_days": 3537,
  "records_from": null,
@@ -22,11 +22,11 @@
   "date": "2026-11-29"
  },
  "same_day_last_year": {
-  "elev_ft": 293.19,
-  "date": "2025-12-07"
+  "elev_ft": 292.86,
+  "date": "2025-12-09"
  },
  "median_this_date": {
-  "elev_ft": 292.94,
+  "elev_ft": 292.88,
   "years": 10,
   "first_year": 2017,
   "last_year": 2026
@@ -119,7 +119,7 @@
    "high_date": "2026-01-19",
    "low": 290.42,
    "low_date": "2026-11-29",
-   "n": 297,
+   "n": 298,
    "partial": true
   }
  ],
@@ -481,25 +481,11 @@
   {
    "year": 2026,
    "month": 12,
-   "avg": 290.52,
-   "n": 7
+   "avg": 290.54,
+   "n": 8
   }
  ],
  "last_14": [
-  {
-   "date": "2026-11-24",
-   "elev_ft": 290.48,
-   "pct_full": 72.0,
-   "storage_af": 17075,
-   "change_ft": -0.02
-  },
-  {
-   "date": "2026-11-25",
-   "elev_ft": 290.47,
-   "pct_full": 71.9,
-   "storage_af": 17057,
-   "change_ft": -0.01
-  },
   {
    "date": "2026-11-26",
    "elev_ft": 290.45,
@@ -583,17 +569,23 @@
    "pct_full": 73.5,
    "storage_af": 17328,
    "change_ft": -0.01
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null,
+   "pct_full": null,
+   "storage_af": null,
+   "change_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 290.66,
+   "pct_full": 73.9,
+   "storage_af": 17401,
+   "change_ft": null
   }
  ],
  "spark_30": [
-  {
-   "date": "2026-11-08",
-   "elev_ft": 290.57
-  },
-  {
-   "date": "2026-11-09",
-   "elev_ft": 290.55
-  },
   {
    "date": "2026-11-10",
    "elev_ft": 290.55
@@ -705,6 +697,14 @@
   {
    "date": "2026-12-07",
    "elev_ft": 290.62
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 290.66
   }
  ],
  "gaps": [
@@ -715,6 +715,10 @@
   [
    "2026-09-09",
    "2026-10-14"
+  ],
+  [
+   "2026-12-08",
+   "2026-12-08"
   ]
  ],
  "lake_id": "lake-striker-tx"

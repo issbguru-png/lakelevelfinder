@@ -1,7 +1,7 @@
 {
  "period_start": "1966-01-01",
- "period_end": "2026-12-07",
- "n_days": 18684,
+ "period_end": "2026-12-10",
+ "n_days": 18686,
  "has_history": true,
  "backfilled_days": 18668,
  "records_from": null,
@@ -23,10 +23,10 @@
  },
  "same_day_last_year": {
   "elev_ft": 492.25,
-  "date": "2025-12-07"
+  "date": "2025-12-10"
  },
  "median_this_date": {
-  "elev_ft": 492.13,
+  "elev_ft": 492.11,
   "years": 51,
   "first_year": 1976,
   "last_year": 2026
@@ -578,7 +578,7 @@
    "high_date": "2026-01-02",
    "low": 491.94,
    "low_date": "2026-05-08",
-   "n": 341,
+   "n": 343,
    "partial": false
   }
  ],
@@ -940,32 +940,11 @@
   {
    "year": 2026,
    "month": 12,
-   "avg": 492.2,
-   "n": 7
+   "avg": 492.21,
+   "n": 9
   }
  ],
  "last_14": [
-  {
-   "date": "2026-11-24",
-   "elev_ft": 492.27,
-   "pct_full": 96.5,
-   "storage_af": 23752,
-   "change_ft": -0.05
-  },
-  {
-   "date": "2026-11-25",
-   "elev_ft": 492.37,
-   "pct_full": 97.2,
-   "storage_af": 23907,
-   "change_ft": 0.1
-  },
-  {
-   "date": "2026-11-26",
-   "elev_ft": 492.31,
-   "pct_full": 96.8,
-   "storage_af": 23814,
-   "change_ft": -0.06
-  },
   {
    "date": "2026-11-27",
    "elev_ft": 492.3,
@@ -1042,21 +1021,30 @@
    "pct_full": 96.7,
    "storage_af": 23783,
    "change_ft": 0.04
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null,
+   "pct_full": null,
+   "storage_af": null,
+   "change_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 492.24,
+   "pct_full": 96.3,
+   "storage_af": 23705,
+   "change_ft": null
+  },
+  {
+   "date": "2026-12-10",
+   "elev_ft": 492.23,
+   "pct_full": 96.3,
+   "storage_af": 23690,
+   "change_ft": -0.01
   }
  ],
  "spark_30": [
-  {
-   "date": "2026-11-08",
-   "elev_ft": 492.26
-  },
-  {
-   "date": "2026-11-09",
-   "elev_ft": 492.39
-  },
-  {
-   "date": "2026-11-10",
-   "elev_ft": 492.23
-  },
   {
    "date": "2026-11-11",
    "elev_ft": 491.98
@@ -1164,8 +1152,25 @@
   {
    "date": "2026-12-07",
    "elev_ft": 492.29
+  },
+  {
+   "date": "2026-12-08",
+   "elev_ft": null
+  },
+  {
+   "date": "2026-12-09",
+   "elev_ft": 492.24
+  },
+  {
+   "date": "2026-12-10",
+   "elev_ft": 492.23
   }
  ],
- "gaps": [],
+ "gaps": [
+  [
+   "2026-12-08",
+   "2026-12-08"
+  ]
+ ],
  "lake_id": "lake-austin-tx"
 }
