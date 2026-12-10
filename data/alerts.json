@@ -1,7 +1,4 @@
 {
- "generated_at": "2026-12-09T23:50:30Z",
- "alerts": [
-  "datum-mismatch: addicks-reservoir-tx twdb 76.38 ft (2026-12-09) vs USGS-08073000 68.75 ft (2026-12-09T23:30:00Z): intraday hidden",
-  "datum-mismatch: lake-nacogdoches-tx twdb 275.21 ft (2026-12-09) vs USGS-08036700 275.75 ft (2026-12-09T22:45:00Z): intraday hidden"
- ]
+ "generated_at": "2026-12-10T00:50:38Z",
+ "alerts": []
 }
