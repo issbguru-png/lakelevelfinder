@@ -1,6 +1,8 @@
 {
- "generated_at": "2026-12-11T00:50:32Z",
+ "generated_at": "2026-12-11T01:50:30Z",
  "alerts": [
-  "datum-mismatch: addicks-reservoir-tx twdb 76.38 ft (2026-12-10) vs USGS-08073000 68.53 ft (2026-12-11T00:30:00Z): intraday hidden"
+  "datum-mismatch: addicks-reservoir-tx twdb 76.38 ft (2026-12-10) vs USGS-08073000 68.54 ft (2026-12-11T01:30:00Z): intraday hidden",
+  "range-reject: don-pedro-reservoir-ca primary cdec DNP: timestamp 2026-12-08 older than the accepted 2026-12-09",
+  "range-reject: lake-mcclure-ca primary cdec EXC: timestamp 2026-12-08 older than the accepted 2026-12-09"
  ]
 }
