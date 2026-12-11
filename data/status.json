@@ -14,10 +14,10 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-11T19:10:30Z",
+   "last_success": "2026-12-11T20:10:30Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-11T19:10:30Z",
+   "last_attempt": "2026-12-11T20:10:30Z",
    "series_errors": 0,
    "lakes": 1,
    "current": 1,
@@ -26,10 +26,10 @@
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-11T19:10:30Z",
+   "last_success": "2026-12-11T20:10:30Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-11T19:10:30Z",
+   "last_attempt": "2026-12-11T20:10:30Z",
    "series_errors": 0,
    "lakes": 73,
    "current": 73,
@@ -50,10 +50,10 @@
   },
   "cdec": {
    "ok": true,
-   "last_success": "2026-12-11T16:50:30Z",
+   "last_success": "2026-12-11T20:10:30Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-11T16:50:30Z",
+   "last_attempt": "2026-12-11T20:10:30Z",
    "series_errors": 0,
    "lakes": 20,
    "current": 20,
@@ -61,14 +61,17 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-11T19:10:30Z",
+ "generated_at": "2026-12-11T20:10:30Z",
  "lakes_total": 233,
  "lakes_current": 232,
  "lakes_delayed": 0,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "be24eed",
- "lake_notes": {},
+ "build_id": "549887c",
+ "lake_notes": {
+  "don-pedro-reservoir-ca": "primary cdec: reject: timestamp 2026-12-08 older than the accepted 2026-12-10",
+  "lake-mcclure-ca": "primary cdec: reject: timestamp 2026-12-08 older than the accepted 2026-12-10"
+ },
  "held": {},
  "alerts": [],
  "last_daily": "2026-12-11"
