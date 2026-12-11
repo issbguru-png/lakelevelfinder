@@ -14,22 +14,22 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-11T10:50:29Z",
+   "last_success": "2026-12-11T11:50:31Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-11T10:50:29Z",
+   "last_attempt": "2026-12-11T11:50:31Z",
    "series_errors": 0
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-11T10:50:29Z",
+   "last_success": "2026-12-11T11:50:31Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-11T10:50:29Z",
+   "last_attempt": "2026-12-11T11:50:31Z",
    "series_errors": 0,
    "lakes": 73,
-   "current": 73,
-   "delayed": 0,
+   "current": 71,
+   "delayed": 2,
    "unknown": 0
   },
   "rise": {
@@ -57,22 +57,15 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-11T10:50:29Z",
+ "generated_at": "2026-12-11T11:50:31Z",
  "lakes_total": 233,
- "lakes_current": 232,
- "lakes_delayed": 0,
+ "lakes_current": 230,
+ "lakes_delayed": 2,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "7983bb5",
- "lake_notes": {
-  "cachuma-lake-ca": "primary rise 10786: rise: item 10786 returned no values in 10 days",
-  "don-pedro-reservoir-ca": "primary cdec: reject: timestamp 2026-12-08 older than the accepted 2026-12-09",
-  "lake-mcclure-ca": "primary cdec: reject: timestamp 2026-12-08 older than the accepted 2026-12-09"
- },
+ "build_id": "30b4322",
+ "lake_notes": {},
  "held": {},
- "alerts": [
-  "range-reject: don-pedro-reservoir-ca primary cdec DNP: timestamp 2026-12-08 older than the accepted 2026-12-09",
-  "range-reject: lake-mcclure-ca primary cdec EXC: timestamp 2026-12-08 older than the accepted 2026-12-09"
- ],
+ "alerts": [],
  "last_daily": "2026-12-11"
 }
