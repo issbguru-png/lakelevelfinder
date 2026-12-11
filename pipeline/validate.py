@@ -69,7 +69,9 @@ def check_reading(cand, prev, lake, now):
         _, p_end = ts_bounds(prev, lake)
         _, c_end = ts_bounds(cand, lake)
         if c_end < p_end:
-            return "range-reject", f"timestamp {cand['reading_at']} older than the accepted {prev['reading_at']}"
+            # a source that withdraws its newest days (CDEC DNP/EXC do) or serves an older copy: keep the accepted
+            # reading, no alert (freshness still turns the lake 'delayed'/'unknown' if nothing newer arrives)
+            return "older-reading", f"timestamp {cand['reading_at']} older than the accepted {prev['reading_at']}"
     return None
 
 

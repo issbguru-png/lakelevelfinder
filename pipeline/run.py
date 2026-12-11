@@ -164,6 +164,8 @@ def process_slot(lake, role, results, state, now, log, alerts, notes, sources, r
     if action == "hold":
         pend[role] = new_pend
         alerts.append(f"{label}: {lake['id']} {reason}")
+    elif label == "older-reading":
+        log.append(f"  {lake['id']}: {role} {sid} {key}: {reason}; accepted reading kept")
     else:
         alerts.append(f"{label}: {lake['id']} {role} {sid} {key}: {reason}")
     notes[lake["id"]] = f"{role} {sid}: {action}: {reason}"

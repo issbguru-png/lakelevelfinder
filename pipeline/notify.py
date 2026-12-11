@@ -5,9 +5,13 @@
 Labels: feed-down, schema-change, count-mismatch, range-reject, jump-held, datum-mismatch, override-expired,
 accuracy-mismatch, workflow-failed. Uses GITHUB_TOKEN + GITHUB_REPOSITORY (set in Actions); without them it
 only prints, e.g. on the Mac. Alerts are strings "label: text".
+The same alert (its text with the numbers taken out) is posted at most once per REPEAT_HOURS; the times are kept
+in data/notify-state.json (committed with the data). workflow-failed is never held back.
 """
+import datetime as dt
 import json
 import os
+import re
 import sys
 import urllib.parse
 import urllib.request
@@ -19,6 +23,27 @@ from pipeline import common  # noqa: E402
 API = "https://api.github.com"
 LABELS = ("feed-down", "schema-change", "count-mismatch", "range-reject", "jump-held", "datum-mismatch",
           "override-expired", "accuracy-mismatch", "workflow-failed")
+REPEAT_HOURS = 24
+
+
+def alert_key(a):
+    """An alert's identity without the readings and times that change every run."""
+    return re.sub(r"[-+]?\d[\d.:TZ+-]*", "#", a).strip()
+
+
+def fresh_only(alerts, state, now, hours=REPEAT_HOURS):
+    """Alerts not posted in the last `hours`; updates state {key: iso time} and drops keys older than a week."""
+    out = []
+    for a in alerts:
+        k = alert_key(a)
+        last = state.get(k)
+        if last and now - dt.datetime.fromisoformat(last) < dt.timedelta(hours=hours):
+            continue
+        state[k] = now.isoformat(timespec="seconds")
+        out.append(a)
+    for k in [k for k, t in state.items() if now - dt.datetime.fromisoformat(t) > dt.timedelta(days=7)]:
+        del state[k]
+    return out
 
 
 def gh(method, path, body=None):
@@ -61,8 +86,15 @@ def main(argv=None):
         file_issue("workflow-failed", [f"Pipeline run failed: {run}"])
         return 0
     alerts = (common.load_json(common.DATA / "alerts.json", {}) or {}).get("alerts", [])
-    for label, lines in group(alerts).items():
+    sp = common.DATA / "notify-state.json"
+    state = common.load_json(sp, {}) or {}
+    now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
+    new = fresh_only(alerts, state, now)
+    if len(new) < len(alerts):
+        print(f"[notify] {len(alerts) - len(new)} alert(s) already posted in the last {REPEAT_HOURS} h")
+    for label, lines in group(new).items():
         file_issue(label, lines)
+    common.save_json(sp, state)
     return 0
 
 

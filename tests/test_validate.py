@@ -39,12 +39,17 @@ class Rules(unittest.TestCase):
 
     def test_rejections(self):
         cases = [cand(elev_ft=800.0), cand(elev_ft=1200.0), cand(pct_full=101.0), cand(pct_full=-1.0),
-                 cand(units="m"), cand(elev_ft=None), cand(reading_at="2026-11-24T12:00:00Z"),
-                 cand(reading_at="2026-11-21")]
+                 cand(units="m"), cand(elev_ft=None), cand(reading_at="2026-11-24T12:00:00Z")]
         for c in cases:
             action, reason, label, _ = decide(c, PREV, None, MEDINA, T)
             self.assertEqual(action, "reject", c)
             self.assertEqual(label, "range-reject", c)
+
+    def test_older_than_accepted_is_kept_quietly(self):
+        # CDEC withdrew its newest days (DNP/EXC, Dec 2026): reject the older copy, but under its own label,
+        # which run.py logs instead of filing an alert
+        action, _, label, _ = decide(cand(reading_at="2026-11-21"), PREV, None, MEDINA, T)
+        self.assertEqual((action, label), ("reject", "older-reading"))
 
     def test_future_rule(self):
         self.assertEqual(decide(cand(reading_at="2026-11-23"), PREV, None, MEDINA, T)[0], "accept")  # today: partial day
@@ -239,3 +244,18 @@ class Pipeline(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class NotifyRepeat(unittest.TestCase):
+    def test_same_alert_once_a_day(self):
+        from pipeline.notify import fresh_only
+        state, t0 = {}, dt.datetime(2026, 12, 11, 12, tzinfo=dt.timezone.utc)
+        a1 = "datum-mismatch: x twdb 76.38 ft (2026-12-11) vs USGS-1 68.66 ft (2026-12-11T17:30:00Z): intraday hidden"
+        a2 = "datum-mismatch: x twdb 76.38 ft (2026-12-11) vs USGS-1 68.70 ft (2026-12-11T18:30:00Z): intraday hidden"
+        self.assertEqual(fresh_only([a1], state, t0), [a1])
+        self.assertEqual(fresh_only([a2], state, t0 + dt.timedelta(hours=1)), [])
+        self.assertEqual(fresh_only(["feed-down: cdec failed 3 times: x"], state, t0 + dt.timedelta(hours=2)),
+                         ["feed-down: cdec failed 3 times: x"])
+        self.assertEqual(fresh_only([a2], state, t0 + dt.timedelta(hours=25)), [a2])
+        fresh_only([], state, t0 + dt.timedelta(days=9))
+        self.assertEqual(state, {})

@@ -212,6 +212,40 @@ class CDEC(unittest.TestCase):
             cdec.parse_daily_csv(b"STATION,VALUE\nSHA,972.6\n")
 
 
+class USGSSeriesPick(unittest.TestCase):
+    """One site, several series of one parameter (Addicks high/low orifice, Barker retired sensor)."""
+
+    @staticmethod
+    def row(ts, t, v, q=None):
+        return {"monitoring_location_id": "USGS-1", "parameter_code": "62615", "time": t, "value": v,
+                "unit_of_measure": "ft", "approval_status": "Provisional", "qualifier": q, "time_series_id": ts}
+
+    def test_censored_dry_sensor_dropped(self):
+        rows = [self.row("low", "2026-12-11T17:45:00+00:00", "68.65"),
+                self.row("high", "2026-12-11T17:45:00+00:00", "76.38", ["LESSTHAN"])]
+        s = usgs.to_series(rows, "62615", "USGS-1")
+        self.assertEqual(s["points"][-1][1], 68.65)
+
+    def test_stale_series_dropped(self):
+        rows = [self.row("old", "2026-10-12T05:00:00+00:00", "81.45"),
+                self.row("radar", "2026-12-11T17:45:00+00:00", "69.70")]
+        s = usgs.to_series(rows, "62615", "USGS-1")
+        self.assertEqual([v for _, v in s["points"]], [69.70])
+
+    def test_live_series_that_disagree_refused(self):
+        rows = [self.row("a", "2026-12-11T13:30:00+00:00", "808.10"),
+                self.row("b", "2026-12-11T13:30:00+00:00", "799.30")]
+        with self.assertRaises(SourceError):
+            usgs.to_series(rows, "62615", "USGS-1")
+
+    def test_agreeing_series_not_mixed(self):
+        rows = [self.row("a", "2026-12-11T13:30:00+00:00", "199.11"),
+                self.row("b", "2026-12-11T13:30:00+00:00", "199.12"),
+                self.row("a", "2026-12-11T13:15:00+00:00", "199.10")]
+        s = usgs.to_series(rows, "62615", "USGS-1")
+        self.assertEqual([v for _, v in s["points"]], [199.10, 199.11])
+
+
 class USGS(unittest.TestCase):
     def test_latest_follows_next(self):
         get = FixtureGet()

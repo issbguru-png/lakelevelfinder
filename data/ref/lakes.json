@@ -15,18 +15,12 @@
     "operator": null,
     "system": null,
     "primary": {
-      "source": "twdb",
-      "series_id": "Addicks",
-      "param": "elevation",
-      "twdb_slug": "addicks",
-      "csv_slug": "addicks"
-    },
-    "fallback": null,
-    "intraday": {
       "source": "usgs",
       "series_id": "USGS-08073000",
       "param": "62615"
     },
+    "fallback": null,
+    "intraday": null,
     "extra": {
       "storage": null,
       "water_temp": null,
@@ -47,8 +41,9 @@
     "published": true,
     "page": "live",
     "demand": 0,
-    "source_url": "https://www.waterdatafortexas.org/reservoirs/individual/addicks",
-    "full_pool_note": "Flood-detention reservoir: TWDB lists no conservation storage or percent full, so no full pool is shown."
+    "source_url": "https://waterdata.usgs.gov/monitoring-location/USGS-08073000/",
+    "full_pool_note": "Flood-detention reservoir: TWDB lists no conservation storage or percent full, so no full pool is shown.",
+    "mapping_note": "TWDB repeats the dry high-orifice sensor (USGS LESSTHAN 76.38 ft) since 2026-11-02"
   },
   {
     "id": "allegheny-reservoir-pa",

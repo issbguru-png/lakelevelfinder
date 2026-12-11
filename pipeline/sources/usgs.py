@@ -8,6 +8,8 @@ approval_status, qualifier, time_series_id, last_modified. Paging: follow the 'n
 (it points at /ogcapi/v1/ with a cursor). Optional key: USGS_API_KEY env, sent as X-Api-Key.
 
 Refuses: values whose parameter_code differs from the mapped code (a datum change), units other than ft.
+Several series of one parameter at one site: censored values (LESSTHAN, a dry sensor) and series a day behind
+the newest are dropped; live series that still disagree by > 0.5 ft are refused (pick_series).
 """
 import datetime as dt
 import json
@@ -100,9 +102,48 @@ def _time(s):
     return dt.datetime.fromisoformat(s.replace("Z", "+00:00")).astimezone(dt.timezone.utc)
 
 
+CENSORED = ("LESSTHAN", "GREATERTHAN", "DISCONTINUED")
+STALE_SERIES = dt.timedelta(days=1)
+DISAGREE_FT = 0.5
+
+
+def censored(r):
+    """True for a value USGS marks as a bound, not a reading (e.g. a dry high-orifice sensor: 'LESSTHAN')."""
+    q = r.get("qualifier") or []
+    q = [q] if isinstance(q, str) else q
+    return any(str(x).upper() in CENSORED for x in q)
+
+
+def pick_series(rows, site):
+    """One USGS site can publish several series of the same parameter (high and low orifice, radar, a retired
+    sensor). Keep one: drop censored values, drop series more than a day behind the newest, and refuse when the
+    remaining live series disagree by more than DISAGREE_FT. Mixing them made the level jump between sensors."""
+    groups = {}
+    for r in rows:
+        if censored(r) or num(r.get("value")) is None:
+            continue
+        groups.setdefault(r.get("time_series_id") or "", []).append(r)
+    if len(groups) <= 1:
+        return next(iter(groups.values()), [])
+    last = {k: max(g, key=lambda r: _time(r["time"])) for k, g in groups.items()}
+    newest = max(_as_dt(_time(r["time"])) for r in last.values())
+    live = {k: g for k, g in groups.items() if newest - _as_dt(_time(last[k]["time"])) <= STALE_SERIES}
+    vals = sorted(num(last[k]["value"]) for k in live)
+    if len(live) > 1 and vals[-1] - vals[0] > DISAGREE_FT:
+        raise SourceError(f"usgs: {site} publishes {len(live)} live series that disagree "
+                          f"({', '.join(f'{v:g}' for v in vals)} ft)")
+    k = sorted(live, key=lambda k: (-len(live[k]), k))[0]
+    return live[k]
+
+
+def _as_dt(t):
+    return t if isinstance(t, dt.datetime) else dt.datetime(t.year, t.month, t.day, tzinfo=dt.timezone.utc)
+
+
 def to_series(rows, param, site=None, kind="15min"):
     """Rows of one site -> series entry. Rows with another parameter_code or units != ft raise SourceError."""
     pts, approval = {}, {}
+    mine = []
     for r in rows:
         if site and r["monitoring_location_id"] != site:
             continue
@@ -111,9 +152,9 @@ def to_series(rows, param, site=None, kind="15min"):
                               f"differs from the mapped {param} (datum change?)")
         if (r.get("unit_of_measure") or "").strip().lower() not in ("ft", "feet"):
             raise SourceError(f"usgs: {r['monitoring_location_id']} unit {r.get('unit_of_measure')!r}, expected ft")
+        mine.append(r)
+    for r in pick_series(mine, site or (mine[0]["monitoring_location_id"] if mine else "")):
         v = num(r["value"])
-        if v is None:
-            continue
         t = _time(r["time"])
         pts[t] = v
         approval[iso(t) if isinstance(t, dt.datetime) else t.isoformat()] = r.get("approval_status")

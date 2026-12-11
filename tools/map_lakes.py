@@ -435,6 +435,27 @@ def usgs_intraday(lakes, twdb_data, evidence):
     return feats
 
 
+# TWDB lakes whose TWDB series is unusable, read straight from the USGS gauge instead (checked by hand).
+# Addicks: since Nov 2, 2026 TWDB republishes the dry high-orifice sensor (USGS qualifier LESSTHAN, a flat
+# 76.38 ft) as the level; the low-orifice series of the same gauge has the real pool (~68.6 ft in Dec 2026).
+USGS_PRIMARY = {
+    "addicks-reservoir-tx": {"site": "USGS-08073000", "param": "62615",
+                             "why": "TWDB repeats the dry high-orifice sensor (USGS LESSTHAN 76.38 ft) since 2026-11-02"},
+}
+
+
+def apply_usgs_primary(lakes):
+    for lake in lakes:
+        m = USGS_PRIMARY.get(lake["id"])
+        if not m:
+            continue
+        lake["primary"] = {"source": "usgs", "series_id": m["site"], "param": m["param"]}
+        lake["fallback"] = None
+        lake["intraday"] = None
+        lake["source_url"] = f"https://waterdata.usgs.gov/monitoring-location/{m['site']}/"
+        lake["mapping_note"] = m["why"]
+
+
 # ----------------------------------------------------------------------------- CWMS
 
 CWMS = "https://cwms-data.usace.army.mil/cwms-data/"
@@ -1445,6 +1466,7 @@ def main():
     except RuntimeError as e:
         print("  USGS failed:", e)
     print(f"  {len(evidence['usgs'])} intraday gauges", flush=True)
+    apply_usgs_primary(tl)
     print("CWMS ...", flush=True)
     cl, rejected["cwms"] = cwms_lakes(evidence)
     print(f"  {len(cl)} accepted, {len(rejected['cwms'])} rejected", flush=True)
