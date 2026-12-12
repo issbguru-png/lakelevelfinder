@@ -1,9 +1,9 @@
 {
  "period_start": "2002-10-01",
- "period_end": "2026-12-10",
- "n_days": 8591,
+ "period_end": "2026-12-11",
+ "n_days": 8593,
  "has_history": true,
- "backfilled_days": 8574,
+ "backfilled_days": 8585,
  "records_from": null,
  "record_high": {
   "elev_ft": 109.06,
@@ -14,7 +14,7 @@
   "date": "2020-06-18"
  },
  "year_high": {
-  "elev_ft": 89.38,
+  "elev_ft": 89.39,
   "date": "2026-10-05"
  },
  "year_low": {
@@ -22,11 +22,11 @@
   "date": "2026-04-09"
  },
  "same_day_last_year": {
-  "elev_ft": 69.1,
-  "date": "2025-12-10"
+  "elev_ft": 68.89,
+  "date": "2025-12-11"
  },
  "median_this_date": {
-  "elev_ft": 69.58,
+  "elev_ft": 70.12,
   "years": 25,
   "first_year": 2002,
   "last_year": 2026
@@ -250,11 +250,11 @@
   },
   {
    "year": 2026,
-   "high": 89.38,
+   "high": 89.39,
    "high_date": "2026-10-05",
    "low": 67.47,
    "low_date": "2026-04-09",
-   "n": 339,
+   "n": 341,
    "partial": false
   }
  ],
@@ -586,7 +586,7 @@
   {
    "year": 2026,
    "month": 7,
-   "avg": 76.85,
+   "avg": 76.65,
    "n": 29
   },
   {
@@ -598,248 +598,248 @@
   {
    "year": 2026,
    "month": 9,
-   "avg": 69.77,
+   "avg": 69.75,
    "n": 30
   },
   {
    "year": 2026,
    "month": 10,
-   "avg": 76.08,
+   "avg": 75.94,
    "n": 30
   },
   {
    "year": 2026,
    "month": 11,
-   "avg": 76.14,
+   "avg": 68.93,
    "n": 30
   },
   {
    "year": 2026,
    "month": 12,
-   "avg": 76.38,
-   "n": 9
+   "avg": 70.72,
+   "n": 11
   }
  ],
  "last_14": [
   {
-   "date": "2026-11-27",
-   "elev_ft": 76.38,
-   "pct_full": null,
-   "storage_af": null,
-   "change_ft": 0.0
-  },
-  {
    "date": "2026-11-28",
-   "elev_ft": 76.38,
+   "elev_ft": 69.21,
    "pct_full": null,
    "storage_af": null,
-   "change_ft": 0.0
+   "change_ft": -0.09
   },
   {
    "date": "2026-11-29",
-   "elev_ft": 76.39,
+   "elev_ft": 69.42,
    "pct_full": null,
    "storage_af": null,
-   "change_ft": 0.01
+   "change_ft": 0.21
   },
   {
    "date": "2026-11-30",
-   "elev_ft": 76.38,
+   "elev_ft": 69.49,
    "pct_full": null,
    "storage_af": null,
-   "change_ft": -0.01
+   "change_ft": 0.07
   },
   {
    "date": "2026-12-01",
-   "elev_ft": 76.38,
+   "elev_ft": 69.51,
    "pct_full": null,
    "storage_af": null,
-   "change_ft": 0.0
+   "change_ft": 0.02
   },
   {
    "date": "2026-12-02",
-   "elev_ft": 76.38,
+   "elev_ft": 69.73,
    "pct_full": null,
    "storage_af": null,
-   "change_ft": 0.0
+   "change_ft": 0.22
   },
   {
    "date": "2026-12-03",
-   "elev_ft": 76.38,
+   "elev_ft": 72.17,
    "pct_full": null,
    "storage_af": null,
-   "change_ft": 0.0
+   "change_ft": 2.44
   },
   {
    "date": "2026-12-04",
-   "elev_ft": 76.38,
+   "elev_ft": 74.86,
    "pct_full": null,
    "storage_af": null,
-   "change_ft": 0.0
+   "change_ft": 2.69
   },
   {
    "date": "2026-12-05",
-   "elev_ft": 76.38,
+   "elev_ft": 73.1,
    "pct_full": null,
    "storage_af": null,
-   "change_ft": 0.0
+   "change_ft": -1.76
   },
   {
    "date": "2026-12-06",
-   "elev_ft": 76.38,
+   "elev_ft": 71.44,
    "pct_full": null,
    "storage_af": null,
-   "change_ft": 0.0
+   "change_ft": -1.66
   },
   {
    "date": "2026-12-07",
-   "elev_ft": 76.39,
+   "elev_ft": 70.74,
    "pct_full": null,
    "storage_af": null,
-   "change_ft": 0.01
+   "change_ft": -0.7
   },
   {
    "date": "2026-12-08",
-   "elev_ft": null,
+   "elev_ft": 70.47,
    "pct_full": null,
    "storage_af": null,
-   "change_ft": null
+   "change_ft": -0.27
   },
   {
    "date": "2026-12-09",
-   "elev_ft": 76.38,
+   "elev_ft": 68.64,
    "pct_full": null,
    "storage_af": null,
-   "change_ft": null
+   "change_ft": -1.83
   },
   {
    "date": "2026-12-10",
-   "elev_ft": 76.38,
+   "elev_ft": 68.58,
    "pct_full": null,
    "storage_af": null,
-   "change_ft": 0.0
+   "change_ft": -0.06
+  },
+  {
+   "date": "2026-12-11",
+   "elev_ft": 68.65,
+   "pct_full": null,
+   "storage_af": null,
+   "change_ft": 0.07
   }
  ],
  "spark_30": [
   {
-   "date": "2026-11-11",
-   "elev_ft": 76.38
-  },
-  {
    "date": "2026-11-12",
-   "elev_ft": 76.38
+   "elev_ft": 68.26
   },
   {
    "date": "2026-11-13",
-   "elev_ft": 76.38
+   "elev_ft": 67.78
   },
   {
    "date": "2026-11-14",
-   "elev_ft": 76.39
+   "elev_ft": 67.61
   },
   {
    "date": "2026-11-15",
-   "elev_ft": 76.39
+   "elev_ft": 69.5
   },
   {
    "date": "2026-11-16",
-   "elev_ft": 77.69
+   "elev_ft": 77.64
   },
   {
    "date": "2026-11-17",
-   "elev_ft": 76.42
+   "elev_ft": 72.06
   },
   {
    "date": "2026-11-18",
-   "elev_ft": 76.38
+   "elev_ft": 69.14
   },
   {
    "date": "2026-11-19",
-   "elev_ft": 76.38
+   "elev_ft": 68.92
   },
   {
    "date": "2026-11-20",
-   "elev_ft": 76.38
+   "elev_ft": 68.81
   },
   {
    "date": "2026-11-21",
-   "elev_ft": 76.38
+   "elev_ft": 68.99
   },
   {
    "date": "2026-11-22",
-   "elev_ft": 76.38
+   "elev_ft": 68.99
   },
   {
    "date": "2026-11-23",
-   "elev_ft": 76.38
+   "elev_ft": 69.03
   },
   {
    "date": "2026-11-24",
-   "elev_ft": 76.38
+   "elev_ft": 69.03
   },
   {
    "date": "2026-11-25",
-   "elev_ft": 76.38
+   "elev_ft": 69.14
   },
   {
    "date": "2026-11-26",
-   "elev_ft": 76.38
+   "elev_ft": 69.24
   },
   {
    "date": "2026-11-27",
-   "elev_ft": 76.38
+   "elev_ft": 69.3
   },
   {
    "date": "2026-11-28",
-   "elev_ft": 76.38
+   "elev_ft": 69.21
   },
   {
    "date": "2026-11-29",
-   "elev_ft": 76.39
+   "elev_ft": 69.42
   },
   {
    "date": "2026-11-30",
-   "elev_ft": 76.38
+   "elev_ft": 69.49
   },
   {
    "date": "2026-12-01",
-   "elev_ft": 76.38
+   "elev_ft": 69.51
   },
   {
    "date": "2026-12-02",
-   "elev_ft": 76.38
+   "elev_ft": 69.73
   },
   {
    "date": "2026-12-03",
-   "elev_ft": 76.38
+   "elev_ft": 72.17
   },
   {
    "date": "2026-12-04",
-   "elev_ft": 76.38
+   "elev_ft": 74.86
   },
   {
    "date": "2026-12-05",
-   "elev_ft": 76.38
+   "elev_ft": 73.1
   },
   {
    "date": "2026-12-06",
-   "elev_ft": 76.38
+   "elev_ft": 71.44
   },
   {
    "date": "2026-12-07",
-   "elev_ft": 76.39
+   "elev_ft": 70.74
   },
   {
    "date": "2026-12-08",
-   "elev_ft": null
+   "elev_ft": 70.47
   },
   {
    "date": "2026-12-09",
-   "elev_ft": 76.38
+   "elev_ft": 68.64
   },
   {
    "date": "2026-12-10",
-   "elev_ft": 76.38
+   "elev_ft": 68.58
+  },
+  {
+   "date": "2026-12-11",
+   "elev_ft": 68.65
   }
  ],
  "gaps": [
@@ -854,10 +854,6 @@
   [
    "2026-10-23",
    "2026-10-23"
-  ],
-  [
-   "2026-12-08",
-   "2026-12-08"
   ]
  ],
  "lake_id": "addicks-reservoir-tx"
