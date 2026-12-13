@@ -14,10 +14,10 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-13T17:10:28Z",
+   "last_success": "2026-12-13T18:10:30Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-13T17:10:28Z",
+   "last_attempt": "2026-12-13T18:10:30Z",
    "series_errors": 0,
    "lakes": 1,
    "current": 1,
@@ -26,10 +26,10 @@
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-13T17:10:28Z",
+   "last_success": "2026-12-13T18:10:30Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-13T17:10:28Z",
+   "last_attempt": "2026-12-13T18:10:30Z",
    "series_errors": 0,
    "lakes": 73,
    "current": 73,
@@ -61,21 +61,15 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-13T17:10:28Z",
+ "generated_at": "2026-12-13T18:10:30Z",
  "lakes_total": 233,
  "lakes_current": 228,
  "lakes_delayed": 4,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "31abacb",
- "lake_notes": {
-  "cachuma-lake-ca": "primary rise 10786: rise: item 10786 returned no values in 10 days",
-  "don-pedro-reservoir-ca": "primary cdec: reject: timestamp 2026-12-10 older than the accepted 2026-12-12",
-  "lake-mcclure-ca": "primary cdec: reject: timestamp 2026-12-11 older than the accepted 2026-12-12"
- },
+ "build_id": "9ecdfe2",
+ "lake_notes": {},
  "held": {},
- "alerts": [
-  "datum-mismatch: eagle-mountain-lake-tx twdb 642.72 ft (2026-12-13) vs USGS-08045000 643.91 ft (2026-12-13T17:00:00Z): intraday hidden"
- ],
+ "alerts": [],
  "last_daily": "2026-12-13"
 }
