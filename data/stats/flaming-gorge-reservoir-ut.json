@@ -978,17 +978,17 @@
   },
   {
    "date": "2026-12-04",
-   "elev_ft": 6002.19,
+   "elev_ft": 6002.22,
    "pct_full": null,
    "storage_af": null,
-   "change_ft": -0.13
+   "change_ft": -0.1
   },
   {
    "date": "2026-12-05",
    "elev_ft": 6002.17,
    "pct_full": null,
    "storage_af": null,
-   "change_ft": -0.02
+   "change_ft": -0.05
   },
   {
    "date": "2026-12-06",
@@ -1121,7 +1121,7 @@
   },
   {
    "date": "2026-12-04",
-   "elev_ft": 6002.19
+   "elev_ft": 6002.22
   },
   {
    "date": "2026-12-05",
