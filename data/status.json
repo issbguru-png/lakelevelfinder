@@ -14,10 +14,10 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-14T04:10:30Z",
+   "last_success": "2026-12-14T05:08:32Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-14T04:10:30Z",
+   "last_attempt": "2026-12-14T05:08:32Z",
    "series_errors": 0,
    "lakes": 1,
    "current": 1,
@@ -26,10 +26,10 @@
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-14T04:10:30Z",
+   "last_success": "2026-12-14T05:08:32Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-14T04:10:30Z",
+   "last_attempt": "2026-12-14T05:08:32Z",
    "series_errors": 0,
    "lakes": 73,
    "current": 66,
@@ -38,10 +38,10 @@
   },
   "rise": {
    "ok": true,
-   "last_success": "2026-12-13T23:10:30Z",
+   "last_success": "2026-12-14T05:08:32Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-13T23:10:30Z",
+   "last_attempt": "2026-12-14T05:08:32Z",
    "series_errors": 2,
    "lakes": 17,
    "current": 16,
@@ -50,10 +50,10 @@
   },
   "cdec": {
    "ok": true,
-   "last_success": "2026-12-14T02:10:30Z",
+   "last_success": "2026-12-14T05:08:32Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-14T02:10:30Z",
+   "last_attempt": "2026-12-14T05:08:32Z",
    "series_errors": 0,
    "lakes": 20,
    "current": 16,
@@ -61,14 +61,17 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-14T04:10:30Z",
+ "generated_at": "2026-12-14T05:08:32Z",
  "lakes_total": 233,
  "lakes_current": 221,
  "lakes_delayed": 11,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "5c28d36",
- "lake_notes": {},
+ "build_id": "134b48b",
+ "lake_notes": {
+  "cachuma-lake-ca": "primary rise 10786: rise: item 10786 returned no values in 10 days",
+  "don-pedro-reservoir-ca": "primary cdec: reject: timestamp 2026-12-10 older than the accepted 2026-12-12"
+ },
  "held": {},
  "alerts": [],
  "last_daily": "2026-12-13"
