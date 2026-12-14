@@ -14,10 +14,10 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-14T10:10:34Z",
+   "last_success": "2026-12-14T11:10:30Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-14T10:10:34Z",
+   "last_attempt": "2026-12-14T11:10:30Z",
    "series_errors": 0,
    "lakes": 1,
    "current": 1,
@@ -26,22 +26,22 @@
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-14T10:10:34Z",
+   "last_success": "2026-12-14T11:10:30Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-14T10:10:34Z",
+   "last_attempt": "2026-12-14T11:10:30Z",
    "series_errors": 0,
    "lakes": 73,
-   "current": 73,
-   "delayed": 0,
+   "current": 67,
+   "delayed": 6,
    "unknown": 0
   },
   "rise": {
    "ok": true,
-   "last_success": "2026-12-14T05:08:32Z",
+   "last_success": "2026-12-14T11:10:30Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-14T05:08:32Z",
+   "last_attempt": "2026-12-14T11:10:30Z",
    "series_errors": 2,
    "lakes": 17,
    "current": 16,
@@ -50,10 +50,10 @@
   },
   "cdec": {
    "ok": true,
-   "last_success": "2026-12-14T08:10:31Z",
+   "last_success": "2026-12-14T11:10:30Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-14T08:10:31Z",
+   "last_attempt": "2026-12-14T11:10:30Z",
    "series_errors": 0,
    "lakes": 20,
    "current": 16,
@@ -61,17 +61,20 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-14T10:10:34Z",
+ "generated_at": "2026-12-14T11:10:30Z",
  "lakes_total": 233,
- "lakes_current": 228,
- "lakes_delayed": 4,
+ "lakes_current": 222,
+ "lakes_delayed": 10,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "6731231",
- "lake_notes": {},
+ "build_id": "7a4dac8",
+ "lake_notes": {
+  "cachuma-lake-ca": "primary rise 10786: rise: item 10786 returned no values in 10 days",
+  "don-pedro-reservoir-ca": "primary cdec: reject: timestamp 2026-12-10 older than the accepted 2026-12-12"
+ },
  "held": {},
  "alerts": [
-  "datum-mismatch: barker-reservoir-tx twdb 70.55 ft (2026-12-14) vs USGS-08072500 71.49 ft (2026-12-14T10:00:00Z): intraday hidden"
+  "datum-mismatch: barker-reservoir-tx twdb 70.55 ft (2026-12-14) vs USGS-08072500 71.67 ft (2026-12-14T11:00:00Z): intraday hidden"
  ],
  "last_daily": "2026-12-14"
 }
