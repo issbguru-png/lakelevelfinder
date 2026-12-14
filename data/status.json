@@ -61,17 +61,14 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-14T05:08:32Z",
+ "generated_at": "2026-12-14T05:10:37Z",
  "lakes_total": 233,
  "lakes_current": 221,
  "lakes_delayed": 11,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "134b48b",
- "lake_notes": {
-  "cachuma-lake-ca": "primary rise 10786: rise: item 10786 returned no values in 10 days",
-  "don-pedro-reservoir-ca": "primary cdec: reject: timestamp 2026-12-10 older than the accepted 2026-12-12"
- },
+ "build_id": "2bccfa2",
+ "lake_notes": {},
  "held": {},
  "alerts": [],
  "last_daily": "2026-12-13"
