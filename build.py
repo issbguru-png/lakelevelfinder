@@ -3221,7 +3221,7 @@ class Site(DamPages, SwimPages, GreatLakesPages):
         for path, m in sorted(self.pages.items()):
             groups[m["group"]].append((path, m["lastmod"]))
         idx = ['<?xml version="1.0" encoding="UTF-8"?>', '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-        for g in ("lakes", "hubs", "sub", "pages", "dams", "swim"):
+        for g in ("lakes", "hubs", "sub", "pages", "dams", "swim", "greatlakes"):
             entries = groups.get(g)
             if not entries:
                 continue
