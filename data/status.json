@@ -14,10 +14,10 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-15T17:50:32Z",
+   "last_success": "2026-12-15T18:50:29Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-15T17:50:32Z",
+   "last_attempt": "2026-12-15T18:50:29Z",
    "series_errors": 0,
    "lakes": 1,
    "current": 1,
@@ -26,10 +26,10 @@
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-15T17:50:32Z",
+   "last_success": "2026-12-15T18:50:29Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-15T17:50:32Z",
+   "last_attempt": "2026-12-15T18:50:29Z",
    "series_errors": 0,
    "lakes": 73,
    "current": 72,
@@ -61,16 +61,14 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-15T17:50:32Z",
+ "generated_at": "2026-12-15T18:50:29Z",
  "lakes_total": 233,
  "lakes_current": 231,
  "lakes_delayed": 1,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "564d9fe",
- "lake_notes": {
-  "cachuma-lake-ca": "primary rise 10786: rise: item 10786 returned no values in 10 days"
- },
+ "build_id": "dee23ce",
+ "lake_notes": {},
  "held": {},
  "alerts": [],
  "last_daily": "2026-12-15"
