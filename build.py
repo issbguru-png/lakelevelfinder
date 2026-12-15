@@ -37,6 +37,7 @@ sys.path.insert(1, str(ROOT))
 import charts  # noqa: E402
 from dampages import DamPages  # noqa: E402
 from swimpages import SwimPages  # noqa: E402
+from greatlakespages import GreatLakesPages  # noqa: E402
 from pipeline import derive  # noqa: E402
 from pipeline.effective import effective  # noqa: E402
 try:
@@ -221,7 +222,7 @@ def og_png(w=1200, h=630):
 
 
 # ---------------------------------------------------------------- the site
-class Site(DamPages, SwimPages):
+class Site(DamPages, SwimPages, GreatLakesPages):
     def __init__(self, now, data_dir, content_dir, dist, batch=None, state=None):
         self.now, self.data, self.content, self.dist = now, Path(data_dir), Path(content_dir), Path(dist)
         self.batch, self.state_filter = batch, (state or "").upper() or None
@@ -310,6 +311,7 @@ class Site(DamPages, SwimPages):
         self.live_states = sorted({s for lk in self.live for s in (lk.get("states") or [lk.get("state")])})
         self.dams_plan()
         self.swim_plan()
+        self.greatlakes_plan()
 
     def stats_from_series(self, lid):
         """Stand-in for a missing data/stats/{id}.json: the same pipeline.stats.compute(), run on the stored series."""
@@ -3291,7 +3293,7 @@ class Site(DamPages, SwimPages):
         # most searched lakes whose reading is not past the hard limit (a lake with no current level is not promoted site-wide)
         popular = [(self.lake_url(lk), lk["name"]) for lk in self.top_lakes(40) if self.view(lk)["fresh"] != "unknown"][:6]
         lists = [("/lowest-lakes/", "Lowest lakes"), ("/fullest-lakes/", "Fullest lakes"), ("/rising-fastest/", "Rising fastest"),
-                 ("/falling-fastest/", "Falling fastest")] + ([("/dam-release/", "Dam release schedules")] if "/dam-release/" in self.planned else []) + ([("/swim/", "Swimming holes")] if "/swim/" in self.planned else [])
+                 ("/falling-fastest/", "Falling fastest")] + ([("/dam-release/", "Dam release schedules")] if "/dam-release/" in self.planned else []) + ([("/swim/", "Swimming holes")] if "/swim/" in self.planned else []) + ([("/great-lakes/", "Great Lakes water temperature")] if "/great-lakes/" in self.planned else [])
         guides = [(p, (m.get("h1") or m.get("title", p).split("|")[0]).split("?")[0].split(":")[0].strip())
                   for p, m in ((p, load_fragment(f)[0]) for p, f, sub in self.content_pages if sub == "guides")]
         pages = [("/about/", "About"), ("/sources/", "Data sources and methods"), ("/corrections/", "Report a wrong level"),
@@ -3354,6 +3356,7 @@ class Site(DamPages, SwimPages):
             self.content_page(path, p, sub)
         self.build_dams()
         self.build_swim()
+        self.build_greatlakes()
         if "/guides/" in self.planned:
             self.guides_index()
         self.home()

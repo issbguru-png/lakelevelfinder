@@ -51,6 +51,11 @@ jobs:
         run: |
           python3 pipeline/dams.py || echo "dam schedules - fetch failed, last good data kept"
         env: { USGS_API_KEY: "${{ secrets.USGS_API_KEY }}" }
+      # Great Lakes water temperature: NOAA GLERL GLSEA (lake averages and the near-shore grid, fetched every 6 h),
+      # NOAA CO-OPS harbor stations and NWS beach alerts -> data/greatlakes/. A failure keeps the last good data.
+      - name: Great Lakes water temperature
+        run: |
+          python3 pipeline/greatlakes.py || echo "great lakes - fetch failed, last good data kept"
       - name: Unit tests (fixtures only, no network)
         run: python3 -m unittest discover -s tests
       - name: Build check
