@@ -14,10 +14,10 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-16T21:20:34Z",
+   "last_success": "2026-12-16T22:20:41Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-16T21:20:34Z",
+   "last_attempt": "2026-12-16T22:20:41Z",
    "series_errors": 0,
    "lakes": 1,
    "current": 1,
@@ -26,10 +26,10 @@
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-16T21:20:34Z",
+   "last_success": "2026-12-16T22:20:41Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-16T21:20:34Z",
+   "last_attempt": "2026-12-16T22:20:41Z",
    "series_errors": 0,
    "lakes": 73,
    "current": 73,
@@ -61,19 +61,17 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-16T21:20:34Z",
+ "generated_at": "2026-12-16T22:20:41Z",
  "lakes_total": 233,
  "lakes_current": 232,
  "lakes_delayed": 0,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "2662e9c",
- "lake_notes": {
-  "lake-mcclure-ca": "primary cdec: reject: timestamp 2026-12-14 older than the accepted 2026-12-15"
- },
+ "build_id": "709d054",
+ "lake_notes": {},
  "held": {},
  "alerts": [
-  "datum-mismatch: barker-reservoir-tx twdb 71.29 ft (2026-12-16) vs USGS-08072500 70.72 ft (2026-12-16T21:00:00Z): intraday hidden"
+  "datum-mismatch: barker-reservoir-tx twdb 71.29 ft (2026-12-16) vs USGS-08072500 70.78 ft (2026-12-16T22:15:00Z): intraday hidden"
  ],
  "last_daily": "2026-12-16"
 }
