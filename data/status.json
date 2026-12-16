@@ -61,18 +61,14 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-16T14:50:40Z",
+ "generated_at": "2026-12-16T15:20:30Z",
  "lakes_total": 233,
  "lakes_current": 232,
  "lakes_delayed": 0,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "92aa151",
- "lake_notes": {
-  "copan-lake-ok": "primary cwms SWT:COPA.Elev.Inst.1Hour.0.Ccp-Rev: TimeoutError: The read operation timed out (https://cwms-data.usace.army.mil/cwms-data/timeseries?office=SWT&name=COPA.Elev.Inst.1Hour.0.Ccp-Rev&begin=2026-12-08T14%3A50%3A40Z&end=2026-12-16T14%3A50%3A40Z&unit=EN)",
-  "degray-lake-ar": "primary cwms MVK:Degray Lake.Elev.Inst.1Hour.0.DCP-rev: TimeoutError: The read operation timed out (https://cwms-data.usace.army.mil/cwms-data/timeseries?office=MVK&name=Degray+Lake.Elev.Inst.1Hour.0.DCP-rev&begin=2026-12-08T14%3A50%3A40Z&end=2026-12-16T14%3A50%3A40Z&unit=EN)",
-  "west-point-lake-ga": "primary cwms SAM:WestPoint.Elev.Inst.15Minutes.0.Raw-USGS: TimeoutError: The read operation timed out (https://cwms-data.usace.army.mil/cwms-data/timeseries?office=SAM&name=WestPoint.Elev.Inst.15Minutes.0.Raw-USGS&begin=2026-12-08T14%3A50%3A40Z&end=2026-12-16T14%3A50%3A40Z&unit=EN&page=MTc5NzE5MjAwMDAwMHx8NzY2fHw1MDA%3D)"
- },
+ "build_id": "63882a8",
+ "lake_notes": {},
  "held": {},
  "alerts": [],
  "last_daily": "2026-12-16"
