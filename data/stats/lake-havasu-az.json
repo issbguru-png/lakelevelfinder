@@ -1,7 +1,7 @@
 {
  "period_start": "1938-11-15",
- "period_end": "2026-12-13",
- "n_days": 30650,
+ "period_end": "2026-12-15",
+ "n_days": 30652,
  "has_history": true,
  "backfilled_days": 30619,
  "records_from": null,
@@ -19,14 +19,14 @@
  },
  "year_low": {
   "elev_ft": 446.23,
-  "date": "2025-12-15"
+  "date": "2026-12-15"
  },
  "same_day_last_year": {
-  "elev_ft": 446.55,
-  "date": "2025-12-13"
+  "elev_ft": 446.23,
+  "date": "2025-12-15"
  },
  "median_this_date": {
-  "elev_ft": 446.55,
+  "elev_ft": 446.46,
   "years": 87,
   "first_year": 1938,
   "last_year": 2026
@@ -828,9 +828,9 @@
    "year": 2026,
    "high": 448.95,
    "high_date": "2026-07-09",
-   "low": 446.29,
-   "low_date": "2026-02-03",
-   "n": 347,
+   "low": 446.23,
+   "low_date": "2026-12-15",
+   "n": 349,
    "partial": false
   }
  ],
@@ -1192,25 +1192,11 @@
   {
    "year": 2026,
    "month": 12,
-   "avg": 446.95,
-   "n": 13
+   "avg": 446.87,
+   "n": 15
   }
  ],
  "last_14": [
-  {
-   "date": "2026-11-30",
-   "elev_ft": 446.92,
-   "pct_full": null,
-   "storage_af": null,
-   "change_ft": 0.03
-  },
-  {
-   "date": "2026-12-01",
-   "elev_ft": 446.79,
-   "pct_full": null,
-   "storage_af": null,
-   "change_ft": -0.13
-  },
   {
    "date": "2026-12-02",
    "elev_ft": 447.09,
@@ -1294,17 +1280,23 @@
    "pct_full": null,
    "storage_af": null,
    "change_ft": -0.22
+  },
+  {
+   "date": "2026-12-14",
+   "elev_ft": 446.54,
+   "pct_full": null,
+   "storage_af": null,
+   "change_ft": -0.05
+  },
+  {
+   "date": "2026-12-15",
+   "elev_ft": 446.23,
+   "pct_full": null,
+   "storage_af": null,
+   "change_ft": -0.31
   }
  ],
  "spark_30": [
-  {
-   "date": "2026-11-14",
-   "elev_ft": 447.39
-  },
-  {
-   "date": "2026-11-15",
-   "elev_ft": 447.19
-  },
   {
    "date": "2026-11-16",
    "elev_ft": 447.01
@@ -1416,6 +1408,14 @@
   {
    "date": "2026-12-13",
    "elev_ft": 446.59
+  },
+  {
+   "date": "2026-12-14",
+   "elev_ft": 446.54
+  },
+  {
+   "date": "2026-12-15",
+   "elev_ft": 446.23
   }
  ],
  "gaps": [],

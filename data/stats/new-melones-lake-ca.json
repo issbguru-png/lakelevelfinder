@@ -1,7 +1,7 @@
 {
  "period_start": "2017-01-01",
- "period_end": "2026-12-14",
- "n_days": 3627,
+ "period_end": "2026-12-16",
+ "n_days": 3628,
  "has_history": true,
  "backfilled_days": 3597,
  "records_from": null,
@@ -22,11 +22,11 @@
   "date": "2026-10-31"
  },
  "same_day_last_year": {
-  "elev_ft": 1019.16,
-  "date": "2025-12-14"
+  "elev_ft": 1019.23,
+  "date": "2025-12-16"
  },
  "median_this_date": {
-  "elev_ft": 1025.22,
+  "elev_ft": 1025.2,
   "years": 10,
   "first_year": 2017,
   "last_year": 2026
@@ -119,7 +119,7 @@
    "high_date": "2026-03-25",
    "low": 1003.56,
    "low_date": "2026-10-31",
-   "n": 345,
+   "n": 346,
    "partial": false
   }
  ],
@@ -481,25 +481,11 @@
   {
    "year": 2026,
    "month": 12,
-   "avg": 1006.94,
-   "n": 14
+   "avg": 1006.99,
+   "n": 15
   }
  ],
  "last_14": [
-  {
-   "date": "2026-12-01",
-   "elev_ft": 1006.27,
-   "pct_full": null,
-   "storage_af": 1529446,
-   "change_ft": 0.23
-  },
-  {
-   "date": "2026-12-02",
-   "elev_ft": 1006.4,
-   "pct_full": null,
-   "storage_af": 1530669,
-   "change_ft": 0.13
-  },
   {
    "date": "2026-12-03",
    "elev_ft": 1006.48,
@@ -583,17 +569,23 @@
    "pct_full": null,
    "storage_af": 1541514,
    "change_ft": 0.12
+  },
+  {
+   "date": "2026-12-15",
+   "elev_ft": null,
+   "pct_full": null,
+   "storage_af": null,
+   "change_ft": null
+  },
+  {
+   "date": "2026-12-16",
+   "elev_ft": 1007.67,
+   "pct_full": null,
+   "storage_af": 1542648,
+   "change_ft": null
   }
  ],
  "spark_30": [
-  {
-   "date": "2026-11-15",
-   "elev_ft": 1004.67
-  },
-  {
-   "date": "2026-11-16",
-   "elev_ft": 1004.81
-  },
   {
    "date": "2026-11-17",
    "elev_ft": 1004.82
@@ -705,6 +697,14 @@
   {
    "date": "2026-12-14",
    "elev_ft": 1007.55
+  },
+  {
+   "date": "2026-12-15",
+   "elev_ft": null
+  },
+  {
+   "date": "2026-12-16",
+   "elev_ft": 1007.67
   }
  ],
  "gaps": [
@@ -719,6 +719,10 @@
   [
    "2026-05-27",
    "2026-05-27"
+  ],
+  [
+   "2026-12-15",
+   "2026-12-15"
   ]
  ],
  "lake_id": "new-melones-lake-ca"
