@@ -14,10 +14,10 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-17T17:10:36Z",
+   "last_success": "2026-12-17T18:10:46Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-17T17:10:36Z",
+   "last_attempt": "2026-12-17T18:10:46Z",
    "series_errors": 0,
    "lakes": 1,
    "current": 1,
@@ -26,10 +26,10 @@
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-17T17:10:36Z",
+   "last_success": "2026-12-17T18:10:46Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-17T17:10:36Z",
+   "last_attempt": "2026-12-17T18:10:46Z",
    "series_errors": 0,
    "lakes": 73,
    "current": 73,
@@ -38,10 +38,10 @@
   },
   "rise": {
    "ok": true,
-   "last_success": "2026-12-17T12:20:29Z",
+   "last_success": "2026-12-17T18:10:46Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-17T12:20:29Z",
+   "last_attempt": "2026-12-17T18:10:46Z",
    "series_errors": 2,
    "lakes": 17,
    "current": 16,
@@ -50,10 +50,10 @@
   },
   "cdec": {
    "ok": true,
-   "last_success": "2026-12-17T15:09:24Z",
+   "last_success": "2026-12-17T18:10:46Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-17T15:09:24Z",
+   "last_attempt": "2026-12-17T18:10:46Z",
    "series_errors": 0,
    "lakes": 20,
    "current": 20,
@@ -61,14 +61,18 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-17T17:10:36Z",
+ "generated_at": "2026-12-17T18:10:46Z",
  "lakes_total": 233,
  "lakes_current": 232,
  "lakes_delayed": 0,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "9e776e5",
- "lake_notes": {},
+ "build_id": "ad4bfb2",
+ "lake_notes": {
+  "cachuma-lake-ca": "primary rise 10786: rise: item 10786 returned no values in 10 days",
+  "don-pedro-reservoir-ca": "primary cdec: reject: timestamp 2026-12-15 older than the accepted 2026-12-16",
+  "lake-mcclure-ca": "primary cdec: reject: timestamp 2026-12-15 older than the accepted 2026-12-16"
+ },
  "held": {},
  "alerts": [],
  "last_daily": "2026-12-17"
