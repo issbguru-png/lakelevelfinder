@@ -2,10 +2,10 @@
  "sources": {
   "twdb": {
    "ok": true,
-   "last_success": "2026-12-17T11:20:32Z",
+   "last_success": "2026-12-17T14:20:49Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-17T11:20:32Z",
+   "last_attempt": "2026-12-17T14:20:49Z",
    "series_errors": 0,
    "lakes": 122,
    "current": 122,
@@ -14,10 +14,10 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-17T13:20:34Z",
+   "last_success": "2026-12-17T14:20:49Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-17T13:20:34Z",
+   "last_attempt": "2026-12-17T14:20:49Z",
    "series_errors": 0,
    "lakes": 1,
    "current": 1,
@@ -26,14 +26,14 @@
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-17T13:20:34Z",
+   "last_success": "2026-12-17T14:20:49Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-17T13:20:34Z",
+   "last_attempt": "2026-12-17T14:20:49Z",
    "series_errors": 0,
    "lakes": 73,
-   "current": 70,
-   "delayed": 3,
+   "current": 69,
+   "delayed": 4,
    "unknown": 0
   },
   "rise": {
@@ -61,13 +61,13 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-17T13:20:34Z",
+ "generated_at": "2026-12-17T14:20:49Z",
  "lakes_total": 233,
- "lakes_current": 229,
- "lakes_delayed": 3,
+ "lakes_current": 228,
+ "lakes_delayed": 4,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "9a80981",
+ "build_id": "bd5bcde",
  "lake_notes": {},
  "held": {},
  "alerts": [],
