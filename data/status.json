@@ -14,10 +14,10 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-17T05:20:32Z",
+   "last_success": "2026-12-17T06:20:31Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-17T05:20:32Z",
+   "last_attempt": "2026-12-17T06:20:31Z",
    "series_errors": 0,
    "lakes": 1,
    "current": 1,
@@ -26,10 +26,10 @@
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-17T05:20:32Z",
+   "last_success": "2026-12-17T06:20:31Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-17T05:20:32Z",
+   "last_attempt": "2026-12-17T06:20:31Z",
    "series_errors": 0,
    "lakes": 73,
    "current": 73,
@@ -38,10 +38,10 @@
   },
   "rise": {
    "ok": true,
-   "last_success": "2026-12-17T00:20:33Z",
+   "last_success": "2026-12-17T06:20:31Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-17T00:20:33Z",
+   "last_attempt": "2026-12-17T06:20:31Z",
    "series_errors": 2,
    "lakes": 17,
    "current": 16,
@@ -50,10 +50,10 @@
   },
   "cdec": {
    "ok": true,
-   "last_success": "2026-12-17T03:20:32Z",
+   "last_success": "2026-12-17T06:20:31Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-17T03:20:32Z",
+   "last_attempt": "2026-12-17T06:20:31Z",
    "series_errors": 0,
    "lakes": 20,
    "current": 20,
@@ -61,17 +61,17 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-17T05:20:32Z",
+ "generated_at": "2026-12-17T06:20:31Z",
  "lakes_total": 233,
  "lakes_current": 232,
  "lakes_delayed": 0,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "ae2aa06",
- "lake_notes": {},
+ "build_id": "734d189",
+ "lake_notes": {
+  "cachuma-lake-ca": "primary rise 10786: rise: item 10786 returned no values in 10 days"
+ },
  "held": {},
- "alerts": [
-  "datum-mismatch: barker-reservoir-tx twdb 71.11 ft (2026-12-16) vs USGS-08072500 70.56 ft (2026-12-17T05:15:00Z): intraday hidden"
- ],
+ "alerts": [],
  "last_daily": "2026-12-16"
 }
