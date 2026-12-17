@@ -14,10 +14,10 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-17T00:20:33Z",
+   "last_success": "2026-12-17T01:20:32Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-17T00:20:33Z",
+   "last_attempt": "2026-12-17T01:20:32Z",
    "series_errors": 0,
    "lakes": 1,
    "current": 1,
@@ -26,11 +26,11 @@
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-17T00:20:33Z",
+   "last_success": "2026-12-17T01:20:32Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-17T00:20:33Z",
-   "series_errors": 0,
+   "last_attempt": "2026-12-17T01:20:32Z",
+   "series_errors": 4,
    "lakes": 73,
    "current": 73,
    "delayed": 0,
@@ -61,19 +61,22 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-17T00:20:33Z",
+ "generated_at": "2026-12-17T01:20:32Z",
  "lakes_total": 233,
  "lakes_current": 232,
  "lakes_delayed": 0,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "e44773c",
+ "build_id": "38a7d7f",
  "lake_notes": {
-  "cachuma-lake-ca": "primary rise 10786: rise: item 10786 returned no values in 10 days"
+  "canton-lake-ok": "primary cwms SWT:CANT.Elev.Inst.1Hour.0.Ccp-Rev: TimeoutError: The read operation timed out (https://cwms-data.usace.army.mil/cwms-data/timeseries?office=SWT&name=CANT.Elev.Inst.1Hour.0.Ccp-Rev&begin=2026-12-09T01%3A20%3A32Z&end=2026-12-17T01%3A20%3A32Z&unit=EN)",
+  "carlyle-lake-il": "primary cwms MVS:Carlyle Lk-Kaskaskia.Elev.Inst.30Minutes.0.lrgsShef-rev: TimeoutError: The read operation timed out (https://cwms-data.usace.army.mil/cwms-data/timeseries?office=MVS&name=Carlyle+Lk-Kaskaskia.Elev.Inst.30Minutes.0.lrgsShef-rev&begin=2026-12-09T01%3A20%3A32Z&end=2026-12-17T01%3A20%3A32Z&unit=EN)",
+  "carters-lake-ga": "primary cwms SAM:Carters.Elev.Inst.15Minutes.0.Raw-USGS: TimeoutError: The read operation timed out (https://cwms-data.usace.army.mil/cwms-data/timeseries?office=SAM&name=Carters.Elev.Inst.15Minutes.0.Raw-USGS&begin=2026-12-09T01%3A20%3A32Z&end=2026-12-17T01%3A20%3A32Z&unit=EN)",
+  "cave-run-lake-ky": "primary cwms LRL:CaveRun.Elev.Inst.1Hour.0.lrldlb-comp: TimeoutError: The read operation timed out (https://cwms-data.usace.army.mil/cwms-data/timeseries?office=LRL&name=CaveRun.Elev.Inst.1Hour.0.lrldlb-comp&begin=2026-12-09T01%3A20%3A32Z&end=2026-12-17T01%3A20%3A32Z&unit=EN)"
  },
  "held": {},
  "alerts": [
-  "datum-mismatch: barker-reservoir-tx twdb 71.29 ft (2026-12-16) vs USGS-08072500 70.7 ft (2026-12-17T00:15:00Z): intraday hidden"
+  "datum-mismatch: barker-reservoir-tx twdb 71.29 ft (2026-12-16) vs USGS-08072500 70.68 ft (2026-12-17T01:15:00Z): intraday hidden"
  ],
  "last_daily": "2026-12-16"
 }
