@@ -562,7 +562,7 @@
   {
    "year": 2026,
    "month": 12,
-   "avg": 70.61,
+   "avg": 70.6,
    "n": 16
   }
  ],
@@ -660,10 +660,10 @@
   },
   {
    "date": "2026-12-17",
-   "elev_ft": 70.54,
+   "elev_ft": 70.39,
    "pct_full": null,
    "storage_af": null,
-   "change_ft": -0.57
+   "change_ft": -0.72
   }
  ],
  "spark_30": [
@@ -785,7 +785,7 @@
   },
   {
    "date": "2026-12-17",
-   "elev_ft": 70.54
+   "elev_ft": 70.39
   }
  ],
  "gaps": [

@@ -1,7 +1,7 @@
 {
  "period_start": "1998-07-02",
- "period_end": "2026-12-16",
- "n_days": 10359,
+ "period_end": "2026-12-17",
+ "n_days": 10360,
  "has_history": true,
  "backfilled_days": 10335,
  "records_from": null,
@@ -23,7 +23,7 @@
  },
  "same_day_last_year": {
   "elev_ft": 377.19,
-  "date": "2025-12-16"
+  "date": "2025-12-17"
  },
  "median_this_date": {
   "elev_ft": 377.35,
@@ -290,7 +290,7 @@
    "high_date": "2026-03-11",
    "low": 374.79,
    "low_date": "2026-12-12",
-   "n": 349,
+   "n": 350,
    "partial": false
   }
  ],
@@ -653,17 +653,10 @@
    "year": 2026,
    "month": 12,
    "avg": 374.84,
-   "n": 15
+   "n": 16
   }
  ],
  "last_14": [
-  {
-   "date": "2026-12-03",
-   "elev_ft": 374.84,
-   "pct_full": 85.2,
-   "storage_af": 56892,
-   "change_ft": 0.0
-  },
   {
    "date": "2026-12-04",
    "elev_ft": 374.85,
@@ -754,13 +747,16 @@
    "pct_full": 85.3,
    "storage_af": 56952,
    "change_ft": -0.01
+  },
+  {
+   "date": "2026-12-17",
+   "elev_ft": 374.85,
+   "pct_full": 85.3,
+   "storage_af": 56922,
+   "change_ft": -0.01
   }
  ],
  "spark_30": [
-  {
-   "date": "2026-11-17",
-   "elev_ft": 375.15
-  },
   {
    "date": "2026-11-18",
    "elev_ft": 375.12
@@ -876,6 +872,10 @@
   {
    "date": "2026-12-16",
    "elev_ft": 374.86
+  },
+  {
+   "date": "2026-12-17",
+   "elev_ft": 374.85
   }
  ],
  "gaps": [

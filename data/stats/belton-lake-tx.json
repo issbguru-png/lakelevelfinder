@@ -18,8 +18,8 @@
   "date": "2026-06-08"
  },
  "year_low": {
-  "elev_ft": 591.95,
-  "date": "2026-12-16"
+  "elev_ft": 591.94,
+  "date": "2026-12-17"
  },
  "same_day_last_year": {
   "elev_ft": 593.5,
@@ -351,8 +351,8 @@
    "year": 2026,
    "high": 596.5,
    "high_date": "2026-06-08",
-   "low": 591.95,
-   "low_date": "2026-12-16",
+   "low": 591.94,
+   "low_date": "2026-12-17",
    "n": 350,
    "partial": false
   }
@@ -813,10 +813,10 @@
   },
   {
    "date": "2026-12-17",
-   "elev_ft": 591.95,
+   "elev_ft": 591.94,
    "pct_full": 94.2,
-   "storage_af": 407671,
-   "change_ft": 0.0
+   "storage_af": 407552,
+   "change_ft": -0.01
   }
  ],
  "spark_30": [
@@ -938,7 +938,7 @@
   },
   {
    "date": "2026-12-17",
-   "elev_ft": 591.95
+   "elev_ft": 591.94
   }
  ],
  "gaps": [
