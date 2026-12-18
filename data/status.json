@@ -61,16 +61,14 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-18T12:10:34Z",
+ "generated_at": "2026-12-18T12:54:46Z",
  "lakes_total": 233,
  "lakes_current": 227,
  "lakes_delayed": 5,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "b64ea4d",
- "lake_notes": {
-  "cachuma-lake-ca": "primary rise 10786: rise: item 10786 returned no values in 10 days"
- },
+ "build_id": "40a6509",
+ "lake_notes": {},
  "held": {},
  "alerts": [],
  "last_daily": "2026-12-18"
