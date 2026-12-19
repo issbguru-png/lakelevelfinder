@@ -1,349 +1,349 @@
 {
- "generated_at": "2026-12-19T06:51:20Z",
+ "generated_at": "2026-12-19T07:51:13Z",
  "grid": {
-  "checked_at": "2026-12-19T00:51:38Z",
-  "last_modified": "Fri, 18 Dec 2026 07:50:49 GMT",
-  "published": "2026-12-18T07:50:49Z"
+  "checked_at": "2026-12-19T07:51:13Z",
+  "last_modified": "Sat, 19 Dec 2026 07:50:22 GMT",
+  "published": "2026-12-19T07:50:22Z"
  },
  "towns": {
   "chicago": {
    "grid": {
-    "c": 7.38,
-    "f": 45.3,
+    "c": 7.47,
+    "f": 45.4,
     "km": 0.5,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "evanston": {
    "grid": {
-    "c": 8.57,
-    "f": 47.4,
+    "c": 8.52,
+    "f": 47.3,
     "km": 0.7,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "milwaukee": {
    "grid": {
-    "c": 7.23,
-    "f": 45.0,
+    "c": 6.93,
+    "f": 44.5,
     "km": 0.6,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "racine": {
    "grid": {
-    "c": 7.34,
-    "f": 45.2,
+    "c": 7.16,
+    "f": 44.9,
     "km": 0.5,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "sheboygan": {
    "grid": {
-    "c": 5.91,
-    "f": 42.6,
+    "c": 5.51,
+    "f": 41.9,
     "km": 0.6,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "michigan-city": {
    "grid": {
-    "c": 9.37,
-    "f": 48.9,
+    "c": 9.44,
+    "f": 49.0,
     "km": 0.2,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "new-buffalo": {
    "grid": {
-    "c": 9.28,
-    "f": 48.7,
+    "c": 9.35,
+    "f": 48.8,
     "km": 0.6,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "st-joseph": {
    "grid": {
-    "c": 8.97,
-    "f": 48.1,
+    "c": 8.9,
+    "f": 48.0,
     "km": 0.7,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "south-haven": {
    "grid": {
-    "c": 8.67,
-    "f": 47.6,
+    "c": 8.35,
+    "f": 47.0,
     "km": 0.6,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "saugatuck": {
    "grid": {
-    "c": 8.62,
-    "f": 47.5,
+    "c": 8.27,
+    "f": 46.9,
     "km": 2.4,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "holland": {
    "grid": {
-    "c": 8.5,
-    "f": 47.3,
+    "c": 8.56,
+    "f": 47.4,
     "km": 3.7,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "coops": {
     "f": 39.6,
-    "at": "2026-12-19T06:42:00Z",
+    "at": "2026-12-19T07:42:00Z",
     "name": "Holland",
     "station": "9087031"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "grand-haven": {
    "grid": {
-    "c": 7.53,
+    "c": 7.54,
     "f": 45.6,
     "km": 4.3,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "muskegon": {
    "grid": {
-    "c": 8.22,
-    "f": 46.8,
+    "c": 8.17,
+    "f": 46.7,
     "km": 8.1,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "pentwater": {
    "grid": {
-    "c": 7.36,
+    "c": 7.35,
     "f": 45.2,
     "km": 3.1,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "ludington": {
    "grid": {
-    "c": 7.43,
+    "c": 7.42,
     "f": 45.4,
     "km": 0.6,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "manistee": {
    "grid": {
-    "c": 7.2,
-    "f": 45.0,
+    "c": 7.19,
+    "f": 44.9,
     "km": 0.6,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "traverse-city": {
    "grid": {
-    "c": 8.19,
-    "f": 46.7,
+    "c": 7.96,
+    "f": 46.3,
     "km": 2.0,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "cleveland": {
    "grid": {
-    "c": 8.21,
-    "f": 46.8,
+    "c": 8.25,
+    "f": 46.9,
     "km": 0.7,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "coops": {
     "f": 44.4,
-    "at": "2026-12-19T06:42:00Z",
+    "at": "2026-12-19T07:42:00Z",
     "name": "Cleveland",
     "station": "9063063"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "erie": {
    "grid": {
-    "c": 9.6,
-    "f": 49.3,
+    "c": 9.28,
+    "f": 48.7,
     "km": 0.4,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "buffalo": {
    "grid": {
-    "c": 8.66,
-    "f": 47.6,
+    "c": 7.93,
+    "f": 46.3,
     "km": 18.5,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "coops": {
     "f": 42.3,
-    "at": "2026-12-19T06:42:00Z",
+    "at": "2026-12-19T07:42:00Z",
     "name": "Buffalo",
     "station": "9063020"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "sandusky": {
    "grid": {
-    "c": 5.98,
+    "c": 6.01,
     "f": 42.8,
     "km": 0.8,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "port-clinton": {
    "grid": {
-    "c": 5.52,
-    "f": 41.9,
+    "c": 5.57,
+    "f": 42.0,
     "km": 0.5,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "coops": {
-    "f": 39.7,
-    "at": "2026-12-19T06:42:00Z",
+    "f": 39.9,
+    "at": "2026-12-19T07:42:00Z",
     "name": "Marblehead",
     "station": "9063079"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "toledo": {
    "grid": {
-    "c": 5.77,
-    "f": 42.4,
+    "c": 5.95,
+    "f": 42.7,
     "km": 8.3,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "coops": {
-    "f": 39.6,
-    "at": "2026-12-19T06:42:00Z",
+    "f": 39.4,
+    "at": "2026-12-19T07:42:00Z",
     "name": "Toledo",
     "station": "9063085"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "fairport-harbor": {
    "grid": {
-    "c": 8.73,
-    "f": 47.7,
+    "c": 8.77,
+    "f": 47.8,
     "km": 0.8,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "coops": {
     "f": 39.0,
-    "at": "2026-12-19T06:42:00Z",
+    "at": "2026-12-19T07:42:00Z",
     "name": "Fairport",
     "station": "9063053"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "huron": {
    "grid": {
     "c": 6.59,
     "f": 43.9,
     "km": 0.5,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "geneva-on-the-lake": {
    "grid": {
-    "c": 9.09,
-    "f": 48.4,
+    "c": 9.14,
+    "f": 48.5,
     "km": 0.3,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "duluth": {
    "grid": {
-    "c": 5.81,
-    "f": 42.5,
+    "c": 5.68,
+    "f": 42.2,
     "km": 15.7,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "coops": {
-    "f": 47.5,
-    "at": "2026-12-19T06:42:00Z",
+    "f": 47.3,
+    "at": "2026-12-19T07:42:00Z",
     "name": "Duluth",
     "station": "9099064"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "marquette": {
    "grid": {
-    "c": 5.85,
-    "f": 42.5,
+    "c": 5.88,
+    "f": 42.6,
     "km": 0.4,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "grand-marais": {
    "coops": {
     "f": 48.4,
-    "at": "2026-12-19T06:42:00Z",
+    "at": "2026-12-19T07:42:00Z",
     "name": "Grand Marais, Lake Superior",
     "station": "9099090"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "alpena": {
    "grid": {
-    "c": 5.82,
-    "f": 42.5,
+    "c": 5.73,
+    "f": 42.3,
     "km": 2.8,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "coops": {
     "f": 48.4,
@@ -352,72 +352,73 @@
     "station": "9075065"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "mackinaw-city": {
    "grid": {
-    "c": 5.71,
+    "c": 5.73,
     "f": 42.3,
     "km": 0.9,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "coops": {
-    "f": 37.8,
-    "at": "2026-12-19T06:42:00Z",
+    "f": 38.1,
+    "at": "2026-12-19T07:42:00Z",
     "name": "Mackinaw City",
     "station": "9075080"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "harbor-beach": {
    "grid": {
-    "c": 7.96,
-    "f": 46.3,
+    "c": 7.91,
+    "f": 46.2,
     "km": 0.7,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "coops": {
-    "f": 37.8,
-    "at": "2026-12-19T06:42:00Z",
+    "f": 38.1,
+    "at": "2026-12-19T07:42:00Z",
     "name": "Harbor Beach",
     "station": "9075014"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "port-huron": {
    "grid": {
-    "c": 8.06,
+    "c": 8.03,
     "f": 46.5,
     "km": 0.5,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "rochester": {
    "grid": {
-    "c": 8.14,
-    "f": 46.7,
+    "c": 7.98,
+    "f": 46.4,
     "km": 0.5,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   },
   "oswego": {
    "grid": {
-    "c": 8.86,
-    "f": 47.9,
+    "c": 8.57,
+    "f": 47.4,
     "km": 0.3,
-    "published": "2026-12-18T07:50:49Z"
+    "published": "2026-12-19T07:50:22Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-19T06:51:20Z"
+   "alerts_at": "2026-12-19T07:51:13Z"
   }
  },
  "errors": [
+  "grid grand-marais: no water cell within 20 km",
   "coops 9075065 (alpena): No data was found. This product may not be offered at this station at the requested time."
  ]
 }
