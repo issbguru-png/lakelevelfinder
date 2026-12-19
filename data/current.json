@@ -6527,7 +6527,7 @@
   "hold_reason": null,
   "content_modified": "2026-12-18T19:50:34Z",
   "intraday": null,
-  "freshness": "current"
+  "freshness": "delayed"
  },
  "norfork-lake-ar": {
   "lake_id": "norfork-lake-ar",
