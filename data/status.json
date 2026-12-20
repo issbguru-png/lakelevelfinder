@@ -14,10 +14,10 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-20T04:00:45Z",
+   "last_success": "2026-12-20T05:00:37Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-20T04:00:45Z",
+   "last_attempt": "2026-12-20T05:00:37Z",
    "series_errors": 0,
    "lakes": 1,
    "current": 1,
@@ -26,14 +26,14 @@
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-20T04:00:45Z",
+   "last_success": "2026-12-20T05:00:37Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-20T04:00:45Z",
+   "last_attempt": "2026-12-20T05:00:37Z",
    "series_errors": 0,
    "lakes": 73,
-   "current": 71,
-   "delayed": 2,
+   "current": 72,
+   "delayed": 1,
    "unknown": 0
   },
   "rise": {
@@ -50,10 +50,10 @@
   },
   "cdec": {
    "ok": true,
-   "last_success": "2026-12-20T02:00:34Z",
+   "last_success": "2026-12-20T05:00:37Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-20T02:00:34Z",
+   "last_attempt": "2026-12-20T05:00:37Z",
    "series_errors": 0,
    "lakes": 20,
    "current": 20,
@@ -61,14 +61,16 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-20T04:00:45Z",
+ "generated_at": "2026-12-20T05:00:37Z",
  "lakes_total": 233,
- "lakes_current": 230,
- "lakes_delayed": 2,
+ "lakes_current": 231,
+ "lakes_delayed": 1,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "ccab315",
- "lake_notes": {},
+ "build_id": "31f4310",
+ "lake_notes": {
+  "don-pedro-reservoir-ca": "primary cdec: reject: timestamp 2026-12-17 older than the accepted 2026-12-18"
+ },
  "held": {},
  "alerts": [],
  "last_daily": "2026-12-19"
