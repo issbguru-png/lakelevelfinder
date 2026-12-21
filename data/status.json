@@ -14,10 +14,10 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-21T05:40:33Z",
+   "last_success": "2026-12-21T06:40:33Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-21T05:40:33Z",
+   "last_attempt": "2026-12-21T06:40:33Z",
    "series_errors": 0,
    "lakes": 1,
    "current": 1,
@@ -26,10 +26,10 @@
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-21T05:40:33Z",
+   "last_success": "2026-12-21T06:40:33Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-21T05:40:33Z",
+   "last_attempt": "2026-12-21T06:40:33Z",
    "series_errors": 0,
    "lakes": 73,
    "current": 71,
@@ -61,19 +61,15 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-21T05:40:33Z",
+ "generated_at": "2026-12-21T06:40:33Z",
  "lakes_total": 233,
  "lakes_current": 230,
  "lakes_delayed": 2,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "61f9e86",
- "lake_notes": {
-  "don-pedro-reservoir-ca": "primary cdec: reject: timestamp 2026-12-17 older than the accepted 2026-12-19"
- },
+ "build_id": "60a17f1",
+ "lake_notes": {},
  "held": {},
- "alerts": [
-  "datum-mismatch: barker-reservoir-tx twdb 70.12 ft (2026-12-20) vs USGS-08072500 70.66 ft (2026-12-21T05:30:00Z): intraday hidden"
- ],
+ "alerts": [],
  "last_daily": "2026-12-20"
 }
