@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T08:21:23Z",
+ "generated_at": "2026-12-23T09:22:00Z",
  "grid": {
   "checked_at": "2026-12-23T04:21:07Z",
   "last_modified": "Tue, 22 Dec 2026 07:50:28 GMT",
@@ -14,7 +14,7 @@
     "published": "2026-12-22T07:50:28Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "evanston": {
    "grid": {
@@ -24,7 +24,7 @@
     "published": "2026-12-22T07:50:28Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "milwaukee": {
    "grid": {
@@ -34,7 +34,7 @@
     "published": "2026-12-22T07:50:28Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "racine": {
    "grid": {
@@ -44,7 +44,7 @@
     "published": "2026-12-22T07:50:28Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "sheboygan": {
    "grid": {
@@ -54,7 +54,7 @@
     "published": "2026-12-22T07:50:28Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "michigan-city": {
    "grid": {
@@ -64,7 +64,7 @@
     "published": "2026-12-22T07:50:28Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "new-buffalo": {
    "grid": {
@@ -74,7 +74,7 @@
     "published": "2026-12-22T07:50:28Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "st-joseph": {
    "grid": {
@@ -84,7 +84,7 @@
     "published": "2026-12-22T07:50:28Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "south-haven": {
    "grid": {
@@ -94,7 +94,7 @@
     "published": "2026-12-22T07:50:28Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "saugatuck": {
    "grid": {
@@ -104,7 +104,7 @@
     "published": "2026-12-22T07:50:28Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "holland": {
    "grid": {
@@ -115,12 +115,12 @@
    },
    "coops": {
     "f": 41.9,
-    "at": "2026-12-23T08:12:00Z",
+    "at": "2026-12-23T09:12:00Z",
     "name": "Holland",
     "station": "9087031"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "grand-haven": {
    "grid": {
@@ -130,7 +130,7 @@
     "published": "2026-12-22T07:50:28Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "muskegon": {
    "grid": {
@@ -140,7 +140,7 @@
     "published": "2026-12-22T07:50:28Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "pentwater": {
    "grid": {
@@ -150,7 +150,7 @@
     "published": "2026-12-22T07:50:28Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "ludington": {
    "grid": {
@@ -160,7 +160,7 @@
     "published": "2026-12-22T07:50:28Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "manistee": {
    "grid": {
@@ -170,7 +170,7 @@
     "published": "2026-12-22T07:50:28Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "traverse-city": {
    "grid": {
@@ -180,7 +180,7 @@
     "published": "2026-12-22T07:50:28Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "cleveland": {
    "grid": {
@@ -190,13 +190,13 @@
     "published": "2026-12-22T07:50:28Z"
    },
    "coops": {
-    "f": 44.1,
-    "at": "2026-12-23T08:12:00Z",
+    "f": 43.9,
+    "at": "2026-12-23T09:12:00Z",
     "name": "Cleveland",
     "station": "9063063"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "erie": {
    "grid": {
@@ -206,7 +206,7 @@
     "published": "2026-12-22T07:50:28Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "buffalo": {
    "grid": {
@@ -217,12 +217,20 @@
    },
    "coops": {
     "f": 41.7,
-    "at": "2026-12-23T08:12:00Z",
+    "at": "2026-12-23T09:12:00Z",
     "name": "Buffalo",
     "station": "9063020"
    },
-   "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts": [
+    {
+     "event": "Lakeshore Flood Advisory",
+     "headline": "Lakeshore Flood Advisory issued December 23 at 3:37AM EST until December 26 at 7:00AM EST by NWS Buffalo NY",
+     "sender": "NWS Buffalo NY",
+     "ends": "2026-12-26T07:00:00-05:00",
+     "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.baa65024f2c2073ff8bd10e63e18c9ff73eb2906.001.1"
+    }
+   ],
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "sandusky": {
    "grid": {
@@ -232,7 +240,7 @@
     "published": "2026-12-22T07:50:28Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "port-clinton": {
    "grid": {
@@ -243,12 +251,12 @@
    },
    "coops": {
     "f": 39.6,
-    "at": "2026-12-23T08:12:00Z",
+    "at": "2026-12-23T09:12:00Z",
     "name": "Marblehead",
     "station": "9063079"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "toledo": {
    "grid": {
@@ -264,7 +272,7 @@
     "station": "9063085"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "fairport-harbor": {
    "grid": {
@@ -275,12 +283,12 @@
    },
    "coops": {
     "f": 37.9,
-    "at": "2026-12-23T08:12:00Z",
+    "at": "2026-12-23T09:12:00Z",
     "name": "Fairport",
     "station": "9063053"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "huron": {
    "grid": {
@@ -290,7 +298,7 @@
     "published": "2026-12-22T07:50:28Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "geneva-on-the-lake": {
    "grid": {
@@ -300,7 +308,7 @@
     "published": "2026-12-22T07:50:28Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "duluth": {
    "grid": {
@@ -316,7 +324,7 @@
     "station": "9099064"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "marquette": {
    "grid": {
@@ -326,7 +334,7 @@
     "published": "2026-12-22T07:50:28Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "grand-marais": {
    "coops": {
@@ -336,7 +344,7 @@
     "station": "9099090"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "alpena": {
    "grid": {
@@ -352,7 +360,7 @@
     "station": "9075065"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "mackinaw-city": {
    "grid": {
@@ -362,13 +370,13 @@
     "published": "2026-12-22T07:50:28Z"
    },
    "coops": {
-    "f": 36.5,
-    "at": "2026-12-23T08:12:00Z",
+    "f": 36.7,
+    "at": "2026-12-23T09:12:00Z",
     "name": "Mackinaw City",
     "station": "9075080"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "harbor-beach": {
    "grid": {
@@ -378,13 +386,13 @@
     "published": "2026-12-22T07:50:28Z"
    },
    "coops": {
-    "f": 39.2,
-    "at": "2026-12-23T08:12:00Z",
+    "f": 39.4,
+    "at": "2026-12-23T09:12:00Z",
     "name": "Harbor Beach",
     "station": "9075014"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "port-huron": {
    "grid": {
@@ -394,7 +402,7 @@
     "published": "2026-12-22T07:50:28Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "rochester": {
    "grid": {
@@ -404,7 +412,7 @@
     "published": "2026-12-22T07:50:28Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   },
   "oswego": {
    "grid": {
@@ -414,7 +422,7 @@
     "published": "2026-12-22T07:50:28Z"
    },
    "alerts": [],
-   "alerts_at": "2026-12-23T08:21:23Z"
+   "alerts_at": "2026-12-23T09:22:00Z"
   }
  },
  "errors": [
