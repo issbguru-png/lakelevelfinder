@@ -1,7 +1,7 @@
 {
  "period_start": "1945-10-01",
- "period_end": "2026-12-20",
- "n_days": 29665,
+ "period_end": "2026-12-21",
+ "n_days": 29666,
  "has_history": true,
  "backfilled_days": 29627,
  "records_from": null,
@@ -22,11 +22,11 @@
   "date": "2026-09-30"
  },
  "same_day_last_year": {
-  "elev_ft": 5805.17,
-  "date": "2025-12-20"
+  "elev_ft": 5805.19,
+  "date": "2025-12-21"
  },
  "median_this_date": {
-  "elev_ft": 5821.8,
+  "elev_ft": 5821.95,
   "years": 82,
   "first_year": 1945,
   "last_year": 2026
@@ -767,7 +767,7 @@
    "high_date": "2026-03-02",
    "low": 5781.41,
    "low_date": "2026-09-30",
-   "n": 354,
+   "n": 355,
    "partial": false
   }
  ],
@@ -1129,18 +1129,11 @@
   {
    "year": 2026,
    "month": 12,
-   "avg": 5787.18,
-   "n": 20
+   "avg": 5787.2,
+   "n": 21
   }
  ],
  "last_14": [
-  {
-   "date": "2026-12-07",
-   "elev_ft": 5787.09,
-   "pct_full": null,
-   "storage_af": null,
-   "change_ft": -0.01
-  },
   {
    "date": "2026-12-08",
    "elev_ft": 5787.12,
@@ -1213,31 +1206,34 @@
   },
   {
    "date": "2026-12-18",
-   "elev_ft": 5787.35,
+   "elev_ft": 5787.39,
    "pct_full": null,
    "storage_af": null,
-   "change_ft": 0.0
+   "change_ft": 0.04
   },
   {
    "date": "2026-12-19",
-   "elev_ft": 5787.37,
+   "elev_ft": 5787.41,
    "pct_full": null,
    "storage_af": null,
    "change_ft": 0.02
   },
   {
    "date": "2026-12-20",
-   "elev_ft": 5787.48,
+   "elev_ft": 5787.49,
    "pct_full": null,
    "storage_af": null,
-   "change_ft": 0.11
+   "change_ft": 0.08
+  },
+  {
+   "date": "2026-12-21",
+   "elev_ft": 5787.49,
+   "pct_full": null,
+   "storage_af": null,
+   "change_ft": 0.0
   }
  ],
  "spark_30": [
-  {
-   "date": "2026-11-21",
-   "elev_ft": 5786.56
-  },
   {
    "date": "2026-11-22",
    "elev_ft": 5786.6
@@ -1344,15 +1340,19 @@
   },
   {
    "date": "2026-12-18",
-   "elev_ft": 5787.35
+   "elev_ft": 5787.39
   },
   {
    "date": "2026-12-19",
-   "elev_ft": 5787.37
+   "elev_ft": 5787.41
   },
   {
    "date": "2026-12-20",
-   "elev_ft": 5787.48
+   "elev_ft": 5787.49
+  },
+  {
+   "date": "2026-12-21",
+   "elev_ft": 5787.49
   }
  ],
  "gaps": [],
