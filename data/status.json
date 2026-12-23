@@ -2,10 +2,10 @@
  "sources": {
   "twdb": {
    "ok": true,
-   "last_success": "2026-12-23T11:20:34Z",
+   "last_success": "2026-12-23T14:20:36Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-23T11:20:34Z",
+   "last_attempt": "2026-12-23T14:20:36Z",
    "series_errors": 0,
    "lakes": 122,
    "current": 122,
@@ -14,10 +14,10 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-23T13:20:32Z",
+   "last_success": "2026-12-23T14:20:36Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-23T13:20:32Z",
+   "last_attempt": "2026-12-23T14:20:36Z",
    "series_errors": 0,
    "lakes": 1,
    "current": 1,
@@ -26,14 +26,14 @@
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-23T13:20:32Z",
+   "last_success": "2026-12-23T14:20:36Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-23T13:20:32Z",
+   "last_attempt": "2026-12-23T14:20:36Z",
    "series_errors": 0,
    "lakes": 73,
-   "current": 72,
-   "delayed": 1,
+   "current": 73,
+   "delayed": 0,
    "unknown": 0
   },
   "rise": {
@@ -61,17 +61,17 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-23T13:20:32Z",
+ "generated_at": "2026-12-23T14:20:36Z",
  "lakes_total": 233,
- "lakes_current": 231,
- "lakes_delayed": 1,
+ "lakes_current": 232,
+ "lakes_delayed": 0,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "3d861fb",
+ "build_id": "f7ab882",
  "lake_notes": {},
  "held": {},
  "alerts": [
-  "datum-mismatch: barker-reservoir-tx twdb 78.51 ft (2026-12-23) vs USGS-08072500 79.69 ft (2026-12-23T13:15:00Z): intraday hidden"
+  "datum-mismatch: barker-reservoir-tx twdb 78.51 ft (2026-12-23) vs USGS-08072500 79.84 ft (2026-12-23T14:15:00Z): intraday hidden"
  ],
  "last_daily": "2026-12-23"
 }
