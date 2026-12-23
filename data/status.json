@@ -14,10 +14,10 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-23T01:50:35Z",
+   "last_success": "2026-12-23T02:50:34Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-23T01:50:35Z",
+   "last_attempt": "2026-12-23T02:50:34Z",
    "series_errors": 0,
    "lakes": 1,
    "current": 1,
@@ -26,10 +26,10 @@
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-23T01:50:35Z",
+   "last_success": "2026-12-23T02:50:34Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-23T01:50:35Z",
+   "last_attempt": "2026-12-23T02:50:34Z",
    "series_errors": 0,
    "lakes": 73,
    "current": 73,
@@ -38,11 +38,11 @@
   },
   "rise": {
    "ok": true,
-   "last_success": "2026-12-22T20:50:34Z",
+   "last_success": "2026-12-23T02:50:34Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-22T20:50:34Z",
-   "series_errors": 2,
+   "last_attempt": "2026-12-23T02:50:34Z",
+   "series_errors": 34,
    "lakes": 17,
    "current": 16,
    "delayed": 0,
@@ -50,10 +50,10 @@
   },
   "cdec": {
    "ok": true,
-   "last_success": "2026-12-22T23:50:38Z",
+   "last_success": "2026-12-23T02:50:34Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-22T23:50:38Z",
+   "last_attempt": "2026-12-23T02:50:34Z",
    "series_errors": 0,
    "lakes": 20,
    "current": 20,
@@ -61,17 +61,35 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-23T01:50:35Z",
+ "generated_at": "2026-12-23T02:50:34Z",
  "lakes_total": 233,
  "lakes_current": 232,
  "lakes_delayed": 0,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "f7caa38",
- "lake_notes": {},
+ "build_id": "03ffb07",
+ "lake_notes": {
+  "blue-mesa-reservoir-co": "primary rise 78: HTML body where data was expected",
+  "caballo-lake-nm": "primary rise 212: HTML body where data was expected",
+  "cachuma-lake-ca": "primary rise 10786: HTML body where data was expected",
+  "canyon-ferry-lake-mt": "primary rise 14: HTML body where data was expected",
+  "cheney-reservoir-ks": "primary rise 133978: HTML body where data was expected",
+  "flaming-gorge-reservoir-ut": "primary rise 341: HTML body where data was expected",
+  "horsetooth-reservoir-co": "primary rise 87: HTML body where data was expected",
+  "jordanelle-reservoir-ut": "primary rise 471: HTML body where data was expected",
+  "lake-granby-co": "primary rise 384: HTML body where data was expected",
+  "lake-havasu-az": "primary rise 6128: HTML body where data was expected",
+  "lake-mead-nv": "primary rise 6123: HTML body where data was expected",
+  "lake-mohave-az": "primary rise 6133: HTML body where data was expected",
+  "lake-powell-az": "primary rise 508: HTML body where data was expected",
+  "navajo-lake-nm": "primary rise 612: HTML body where data was expected",
+  "pathfinder-reservoir-wy": "primary rise 645: HTML body where data was expected",
+  "pueblo-reservoir-co": "primary rise 682: HTML body where data was expected",
+  "willard-bay-ut": "primary rise 869: HTML body where data was expected"
+ },
  "held": {},
  "alerts": [
-  "datum-mismatch: barker-reservoir-tx twdb 71.2 ft (2026-12-22) vs USGS-08072500 76.22 ft (2026-12-23T01:45:00Z): intraday hidden"
+  "datum-mismatch: barker-reservoir-tx twdb 71.2 ft (2026-12-22) vs USGS-08072500 76.72 ft (2026-12-23T02:45:00Z): intraday hidden"
  ],
  "last_daily": "2026-12-22"
 }
