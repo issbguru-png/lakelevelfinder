@@ -61,35 +61,15 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-23T02:50:34Z",
+ "generated_at": "2026-12-23T03:20:33Z",
  "lakes_total": 233,
  "lakes_current": 232,
  "lakes_delayed": 0,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "03ffb07",
- "lake_notes": {
-  "blue-mesa-reservoir-co": "primary rise 78: HTML body where data was expected",
-  "caballo-lake-nm": "primary rise 212: HTML body where data was expected",
-  "cachuma-lake-ca": "primary rise 10786: HTML body where data was expected",
-  "canyon-ferry-lake-mt": "primary rise 14: HTML body where data was expected",
-  "cheney-reservoir-ks": "primary rise 133978: HTML body where data was expected",
-  "flaming-gorge-reservoir-ut": "primary rise 341: HTML body where data was expected",
-  "horsetooth-reservoir-co": "primary rise 87: HTML body where data was expected",
-  "jordanelle-reservoir-ut": "primary rise 471: HTML body where data was expected",
-  "lake-granby-co": "primary rise 384: HTML body where data was expected",
-  "lake-havasu-az": "primary rise 6128: HTML body where data was expected",
-  "lake-mead-nv": "primary rise 6123: HTML body where data was expected",
-  "lake-mohave-az": "primary rise 6133: HTML body where data was expected",
-  "lake-powell-az": "primary rise 508: HTML body where data was expected",
-  "navajo-lake-nm": "primary rise 612: HTML body where data was expected",
-  "pathfinder-reservoir-wy": "primary rise 645: HTML body where data was expected",
-  "pueblo-reservoir-co": "primary rise 682: HTML body where data was expected",
-  "willard-bay-ut": "primary rise 869: HTML body where data was expected"
- },
+ "build_id": "1edcc98",
+ "lake_notes": {},
  "held": {},
- "alerts": [
-  "datum-mismatch: barker-reservoir-tx twdb 71.2 ft (2026-12-22) vs USGS-08072500 76.72 ft (2026-12-23T02:45:00Z): intraday hidden"
- ],
+ "alerts": [],
  "last_daily": "2026-12-22"
 }
