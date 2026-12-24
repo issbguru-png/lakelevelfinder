@@ -61,17 +61,14 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-24T18:10:34Z",
+ "generated_at": "2026-12-24T18:51:04Z",
  "lakes_total": 233,
  "lakes_current": 232,
  "lakes_delayed": 0,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "41fb2f1",
- "lake_notes": {
-  "don-pedro-reservoir-ca": "primary cdec: reject: timestamp 2026-12-22 older than the accepted 2026-12-23",
-  "lake-mcclure-ca": "primary cdec: reject: timestamp 2026-12-22 older than the accepted 2026-12-23"
- },
+ "build_id": "620425b",
+ "lake_notes": {},
  "held": {},
  "alerts": [],
  "last_daily": "2026-12-24"
