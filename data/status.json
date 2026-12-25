@@ -61,17 +61,15 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-25T05:30:48Z",
+ "generated_at": "2026-12-25T06:15:30Z",
  "lakes_total": 233,
  "lakes_current": 232,
  "lakes_delayed": 0,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "3c89fa5",
+ "build_id": "075a95d",
  "lake_notes": {},
  "held": {},
- "alerts": [
-  "datum-mismatch: lake-limestone-tx twdb 358.45 ft (2026-12-24) vs USGS-08110470 359.04 ft (2026-12-25T05:15:00Z): intraday hidden"
- ],
+ "alerts": [],
  "last_daily": "2026-12-24"
 }
