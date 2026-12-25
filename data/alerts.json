@@ -1,7 +1,6 @@
 {
- "generated_at": "2026-12-25T14:20:34Z",
+ "generated_at": "2026-12-25T15:20:34Z",
  "alerts": [
-  "datum-mismatch: barker-reservoir-tx twdb 77.98 ft (2026-12-25) vs USGS-08072500 77.39 ft (2026-12-25T14:15:00Z): intraday hidden",
-  "datum-mismatch: eagle-mountain-lake-tx twdb 642.35 ft (2026-12-25) vs USGS-08045000 643.92 ft (2026-12-25T14:00:00Z): intraday hidden"
+  "datum-mismatch: barker-reservoir-tx twdb 77.98 ft (2026-12-25) vs USGS-08072500 77.29 ft (2026-12-25T15:00:00Z): intraday hidden"
  ]
 }
