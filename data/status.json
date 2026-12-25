@@ -14,10 +14,10 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-25T17:20:43Z",
+   "last_success": "2026-12-25T18:20:33Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-25T17:20:43Z",
+   "last_attempt": "2026-12-25T18:20:33Z",
    "series_errors": 0,
    "lakes": 1,
    "current": 1,
@@ -26,10 +26,10 @@
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-25T17:20:43Z",
+   "last_success": "2026-12-25T18:20:33Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-25T17:20:43Z",
+   "last_attempt": "2026-12-25T18:20:33Z",
    "series_errors": 0,
    "lakes": 73,
    "current": 70,
@@ -61,17 +61,17 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-25T17:20:43Z",
+ "generated_at": "2026-12-25T18:20:33Z",
  "lakes_total": 233,
  "lakes_current": 229,
  "lakes_delayed": 3,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "e955c74",
+ "build_id": "3f35078",
  "lake_notes": {},
  "held": {},
  "alerts": [
-  "datum-mismatch: barker-reservoir-tx twdb 77.98 ft (2026-12-25) vs USGS-08072500 76.95 ft (2026-12-25T17:15:00Z): intraday hidden"
+  "datum-mismatch: barker-reservoir-tx twdb 77.98 ft (2026-12-25) vs USGS-08072500 76.85 ft (2026-12-25T18:15:00Z): intraday hidden"
  ],
  "last_daily": "2026-12-25"
 }
