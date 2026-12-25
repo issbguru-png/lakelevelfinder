@@ -1,5 +1,6 @@
 {
- "datum-mismatch: barker-reservoir-tx twdb # ft (#) vs USGS# # ft (#): intraday hidden": "2026-12-22T22:51:58+00:00",
+ "datum-mismatch: barker-reservoir-tx twdb # ft (#) vs USGS# # ft (#): intraday hidden": "2026-12-25T14:21:53+00:00",
  "range-reject: lake-russell-ga primary cwms SAS:Russell.Elev-Pool.Inst.#Hour.#Raw-SHEF_SAS: # ft outside the valid range #": "2026-12-24T14:12:07+00:00",
- "datum-mismatch: lake-limestone-tx twdb # ft (#) vs USGS# # ft (#): intraday hidden": "2026-12-25T05:31:50+00:00"
+ "datum-mismatch: lake-limestone-tx twdb # ft (#) vs USGS# # ft (#): intraday hidden": "2026-12-25T05:31:50+00:00",
+ "datum-mismatch: eagle-mountain-lake-tx twdb # ft (#) vs USGS# # ft (#): intraday hidden": "2026-12-25T14:21:53+00:00"
 }
