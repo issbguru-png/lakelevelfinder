@@ -61,17 +61,15 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-26T06:03:54Z",
+ "generated_at": "2026-12-26T06:11:04Z",
  "lakes_total": 233,
  "lakes_current": 228,
  "lakes_delayed": 4,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "1d1bdc3",
+ "build_id": "6fae541",
  "lake_notes": {},
  "held": {},
- "alerts": [
-  "datum-mismatch: barker-reservoir-tx twdb 77.26 ft (2026-12-25) vs USGS-08072500 74.65 ft (2026-12-26T05:45:00Z): intraday hidden"
- ],
+ "alerts": [],
  "last_daily": "2026-12-25"
 }
