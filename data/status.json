@@ -14,10 +14,10 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-26T10:10:35Z",
+   "last_success": "2026-12-26T11:10:31Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-26T10:10:35Z",
+   "last_attempt": "2026-12-26T11:10:31Z",
    "series_errors": 0,
    "lakes": 1,
    "current": 1,
@@ -26,14 +26,14 @@
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-26T10:10:35Z",
+   "last_success": "2026-12-26T11:10:31Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-26T10:10:35Z",
+   "last_attempt": "2026-12-26T11:10:31Z",
    "series_errors": 0,
    "lakes": 73,
-   "current": 69,
-   "delayed": 4,
+   "current": 63,
+   "delayed": 10,
    "unknown": 0
   },
   "rise": {
@@ -61,23 +61,14 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-26T10:10:35Z",
+ "generated_at": "2026-12-26T11:10:31Z",
  "lakes_total": 233,
- "lakes_current": 228,
- "lakes_delayed": 4,
+ "lakes_current": 222,
+ "lakes_delayed": 10,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "7ec0bf0",
- "lake_notes": {
-  "blue-mesa-reservoir-co": "primary rise 78: HTML body where data was expected",
-  "caballo-lake-nm": "primary rise 212: HTML body where data was expected",
-  "cachuma-lake-ca": "primary rise 10786: rise: item 10786 returned no values in 10 days",
-  "don-pedro-reservoir-ca": "primary cdec: reject: timestamp 2026-12-22 older than the accepted 2026-12-24",
-  "navajo-lake-nm": "primary rise 612: HTML body where data was expected",
-  "pathfinder-reservoir-wy": "primary rise 645: RemoteDisconnected: Remote end closed connection without response (https://data.usbr.gov/rise/api/result?itemId=645&dateTime%5Bafter%5D=2026-12-16&itemsPerPage=50)",
-  "pueblo-reservoir-co": "primary rise 682: RemoteDisconnected: Remote end closed connection without response (https://data.usbr.gov/rise/api/catalog-item/682)",
-  "willard-bay-ut": "primary rise 869: RemoteDisconnected: Remote end closed connection without response (https://data.usbr.gov/rise/api/catalog-item/869)"
- },
+ "build_id": "beaaf09",
+ "lake_notes": {},
  "held": {},
  "alerts": [],
  "last_daily": "2026-12-26"
