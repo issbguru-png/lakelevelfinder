@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T06:01:02Z",
+ "generated_at": "2026-12-27T07:01:52Z",
  "schedules": {
   "broken-bow-dam": {
    "tz": "America/Chicago",
@@ -91,7 +91,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "denison-dam": {
    "tz": "America/Chicago",
@@ -183,7 +183,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "keystone-dam": {
    "tz": "America/Chicago",
@@ -275,7 +275,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "fort-gibson-dam": {
    "tz": "America/Chicago",
@@ -367,7 +367,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "webbers-falls-lock-and-dam": {
    "tz": "America/Chicago",
@@ -459,7 +459,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "tenkiller-ferry-dam": {
    "tz": "America/Chicago",
@@ -551,7 +551,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "eufaula-dam-ok": {
    "tz": "America/Chicago",
@@ -643,7 +643,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "robert-s-kerr-lock-and-dam": {
    "tz": "America/Chicago",
@@ -735,7 +735,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "ozark-jeta-taylor-lock-and-dam": {
    "tz": "America/Chicago",
@@ -827,7 +827,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "dardanelle-lock-and-dam": {
    "tz": "America/Chicago",
@@ -919,7 +919,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "beaver-dam-ar": {
    "tz": "America/Chicago",
@@ -1011,7 +1011,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "table-rock-dam": {
    "tz": "America/Chicago",
@@ -1103,7 +1103,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "bull-shoals-dam": {
    "tz": "America/Chicago",
@@ -1195,7 +1195,7 @@
      7.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "norfork-dam": {
    "tz": "America/Chicago",
@@ -1287,7 +1287,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "greers-ferry-dam": {
    "tz": "America/Chicago",
@@ -1379,7 +1379,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "stockton-dam": {
    "tz": "America/Chicago",
@@ -1471,7 +1471,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "harry-s-truman-dam": {
    "tz": "America/Chicago",
@@ -1563,7 +1563,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "clarence-cannon-dam": {
    "tz": "America/Chicago",
@@ -1655,7 +1655,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "wolf-creek-dam": {
    "tz": "America/Chicago",
@@ -1717,9 +1717,35 @@
      40.0,
      0.0,
      0.0
+    ],
+    "2026-12-28": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     40.0,
+     80.0,
+     80.0,
+     80.0,
+     80.0,
+     40.0,
+     40.0,
+     40.0,
+     40.0,
+     40.0,
+     40.0,
+     40.0,
+     80.0,
+     80.0,
+     80.0,
+     80.0,
+     80.0,
+     40.0,
+     0.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "dale-hollow-dam": {
    "tz": "America/Chicago",
@@ -1781,9 +1807,35 @@
      15.0,
      0.0,
      0.0
+    ],
+    "2026-12-28": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     15.0,
+     15.0,
+     15.0,
+     15.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     15.0,
+     15.0,
+     15.0,
+     15.0,
+     15.0,
+     0.0,
+     0.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "cordell-hull-dam": {
    "tz": "America/Chicago",
@@ -1841,9 +1893,35 @@
      33.0,
      0.0,
      0.0
+    ],
+    "2026-12-28": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     33.0,
+     66.0,
+     66.0,
+     66.0,
+     33.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     33.0,
+     33.0,
+     66.0,
+     66.0,
+     66.0,
+     33.0,
+     0.0,
+     0.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "center-hill-dam": {
    "tz": "America/Chicago",
@@ -1905,9 +1983,35 @@
      0.0,
      0.0,
      0.0
+    ],
+    "2026-12-28": [
+     0.0,
+     0.0,
+     0.0,
+     45.0,
+     0.0,
+     0.0,
+     45.0,
+     45.0,
+     45.0,
+     45.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     45.0,
+     45.0,
+     45.0,
+     45.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "old-hickory-dam": {
    "tz": "America/Chicago",
@@ -1965,9 +2069,35 @@
      25.0,
      25.0,
      25.0
+    ],
+    "2026-12-28": [
+     25.0,
+     25.0,
+     25.0,
+     25.0,
+     25.0,
+     25.0,
+     50.0,
+     50.0,
+     50.0,
+     50.0,
+     25.0,
+     25.0,
+     25.0,
+     25.0,
+     25.0,
+     25.0,
+     25.0,
+     50.0,
+     50.0,
+     50.0,
+     50.0,
+     25.0,
+     25.0,
+     25.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "j-percy-priest-dam": {
    "tz": "America/Chicago",
@@ -2025,9 +2155,35 @@
      0.0,
      0.0,
      0.0
+    ],
+    "2026-12-28": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "cheatham-dam": {
    "tz": "America/Chicago",
@@ -2085,9 +2241,35 @@
      24.0,
      12.0,
      12.0
+    ],
+    "2026-12-28": [
+     12.0,
+     12.0,
+     12.0,
+     12.0,
+     12.0,
+     12.0,
+     24.0,
+     24.0,
+     24.0,
+     24.0,
+     12.0,
+     12.0,
+     12.0,
+     12.0,
+     12.0,
+     12.0,
+     12.0,
+     24.0,
+     24.0,
+     24.0,
+     24.0,
+     24.0,
+     12.0,
+     12.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "barkley-dam": {
    "tz": "America/Chicago",
@@ -2145,9 +2327,35 @@
      35.0,
      35.0,
      35.0
+    ],
+    "2026-12-28": [
+     35.0,
+     35.0,
+     35.0,
+     35.0,
+     35.0,
+     70.0,
+     95.0,
+     95.0,
+     95.0,
+     95.0,
+     70.0,
+     35.0,
+     35.0,
+     35.0,
+     35.0,
+     35.0,
+     35.0,
+     70.0,
+     95.0,
+     95.0,
+     95.0,
+     70.0,
+     35.0,
+     35.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "allatoona-dam": {
    "tz": "America/New_York",
@@ -2207,7 +2415,7 @@
      22.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "buford-dam": {
    "tz": "America/New_York",
@@ -2267,7 +2475,7 @@
      46.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "carters-dam": {
    "tz": "America/New_York",
@@ -2327,7 +2535,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "robert-f-henry-lock-and-dam": {
    "tz": "America/Chicago",
@@ -2387,7 +2595,7 @@
      21.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "millers-ferry-lock-and-dam": {
    "tz": "America/New_York",
@@ -2447,7 +2655,7 @@
      26.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "walter-f-george-dam": {
    "tz": "America/Chicago",
@@ -2507,7 +2715,7 @@
      0.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   },
   "west-point-dam": {
    "tz": "America/New_York",
@@ -2567,67 +2775,67 @@
      3.0
     ]
    },
-   "fetched_at": "2026-12-27T06:01:02Z"
+   "fetched_at": "2026-12-27T07:01:52Z"
   }
  },
  "gauges": {
   "USGS-023432415": {
    "00065": {
-    "value": 102.6,
+    "value": 107.73,
     "unit": "ft",
-    "at": "2026-12-27T05:30:00Z",
-    "approval": "Provisional"
-   },
-   "00010": {
-    "value": 12.4,
-    "unit": "degC",
-    "at": "2026-12-27T05:30:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    },
    "00060": {
-    "value": 368.0,
+    "value": 2480.0,
     "unit": "ft^3/s",
-    "at": "2026-12-27T05:30:00Z",
+    "at": "2026-12-27T06:00:00Z",
+    "approval": "Provisional"
+   },
+   "00010": {
+    "value": 12.7,
+    "unit": "degC",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    }
   },
   "USGS-07076517": {
    "00065": {
-    "value": 3.27,
+    "value": 3.26,
     "unit": "ft",
-    "at": "2026-12-27T04:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    },
    "00010": {
     "value": 6.4,
     "unit": "degC",
-    "at": "2026-12-27T04:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    },
    "00060": {
-    "value": 120.0,
+    "value": 118.0,
     "unit": "ft^3/s",
-    "at": "2026-12-27T04:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    }
   },
   "USGS-02358000": {
-   "00010": {
-    "value": 13.4,
-    "unit": "degC",
-    "at": "2026-12-27T05:45:00Z",
-    "approval": "Provisional"
-   },
    "00060": {
-    "value": 65000.0,
+    "value": 64700.0,
     "unit": "ft^3/s",
-    "at": "2026-12-27T05:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    },
    "00065": {
-    "value": 58.57,
+    "value": 58.5,
     "unit": "ft",
-    "at": "2026-12-27T05:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
+    "approval": "Provisional"
+   },
+   "00010": {
+    "value": 13.1,
+    "unit": "degC",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    }
   },
@@ -2635,59 +2843,59 @@
    "00060": {
     "value": 629.0,
     "unit": "ft^3/s",
-    "at": "2026-12-27T05:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    },
    "00010": {
-    "value": 11.4,
+    "value": 11.3,
     "unit": "degC",
-    "at": "2026-12-27T05:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    },
    "00065": {
     "value": -0.54,
     "unit": "ft",
-    "at": "2026-12-27T05:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    }
   },
   "USGS-02382500": {
+   "00065": {
+    "value": 4.78,
+    "unit": "ft",
+    "at": "2026-12-27T06:45:00Z",
+    "approval": "Provisional"
+   },
    "00010": {
     "value": 11.8,
     "unit": "degC",
-    "at": "2026-12-27T05:45:00Z",
-    "approval": "Provisional"
-   },
-   "00065": {
-    "value": 4.77,
-    "unit": "ft",
-    "at": "2026-12-27T05:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    },
    "00060": {
-    "value": 603.0,
+    "value": 608.0,
     "unit": "ft^3/s",
-    "at": "2026-12-27T05:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    }
   },
   "USGS-02394000": {
-   "00060": {
-    "value": 529.0,
-    "unit": "ft^3/s",
-    "at": "2026-12-27T05:45:00Z",
+   "00010": {
+    "value": 10.8,
+    "unit": "degC",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    },
    "00065": {
     "value": 1.29,
     "unit": "ft",
-    "at": "2026-12-27T05:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    },
-   "00010": {
-    "value": 10.8,
-    "unit": "degC",
-    "at": "2026-12-27T05:45:00Z",
+   "00060": {
+    "value": 529.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    }
   },
@@ -2695,41 +2903,41 @@
    "00065": {
     "value": 2.54,
     "unit": "ft",
-    "at": "2026-12-27T05:00:00Z",
+    "at": "2026-12-27T06:00:00Z",
     "approval": "Provisional"
    },
    "00060": {
     "value": 1120.0,
     "unit": "ft^3/s",
-    "at": "2026-12-27T05:00:00Z",
+    "at": "2026-12-27T06:00:00Z",
     "approval": "Provisional"
    }
   },
   "USGS-03414100": {
-   "00060": {
-    "value": 4070.0,
-    "unit": "ft^3/s",
-    "at": "2026-12-27T05:30:00Z",
+   "00065": {
+    "value": 27.61,
+    "unit": "ft",
+    "at": "2026-12-27T06:30:00Z",
     "approval": "Provisional"
    },
-   "00065": {
-    "value": 27.79,
-    "unit": "ft",
-    "at": "2026-12-27T05:30:00Z",
+   "00060": {
+    "value": 3880.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-27T06:30:00Z",
     "approval": "Provisional"
    }
   },
   "USGS-06919020": {
    "00065": {
-    "value": 5.64,
+    "value": 5.63,
     "unit": "ft",
-    "at": "2026-12-27T05:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    },
    "00060": {
-    "value": 66.4,
+    "value": 65.0,
     "unit": "ft^3/s",
-    "at": "2026-12-27T05:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    }
   },
@@ -2737,205 +2945,205 @@
    "00060": {
     "value": 51.0,
     "unit": "ft^3/s",
-    "at": "2026-12-27T05:30:00Z",
+    "at": "2026-12-27T06:30:00Z",
     "approval": "Provisional"
    },
    "00065": {
     "value": 1.96,
     "unit": "ft",
-    "at": "2026-12-27T05:30:00Z",
+    "at": "2026-12-27T06:30:00Z",
     "approval": "Provisional"
    }
   },
   "USGS-07164480": {
    "00065": {
-    "value": 8.58,
+    "value": 8.97,
     "unit": "ft",
-    "at": "2026-12-27T05:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    },
    "00060": {
-    "value": 1450.0,
+    "value": 2160.0,
     "unit": "ft^3/s",
-    "at": "2026-12-27T05:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    }
   },
   "USGS-07198000": {
-   "00010": {
-    "value": 6.2,
-    "unit": "degC",
-    "at": "2026-12-27T05:30:00Z",
+   "00065": {
+    "value": 6.28,
+    "unit": "ft",
+    "at": "2026-12-27T06:30:00Z",
     "approval": "Provisional"
    },
    "00060": {
-    "value": 37.8,
+    "value": 36.7,
     "unit": "ft^3/s",
-    "at": "2026-12-27T05:30:00Z",
+    "at": "2026-12-27T06:30:00Z",
     "approval": "Provisional"
    },
-   "00065": {
-    "value": 6.29,
-    "unit": "ft",
-    "at": "2026-12-27T05:30:00Z",
+   "00010": {
+    "value": 5.6,
+    "unit": "degC",
+    "at": "2026-12-27T06:30:00Z",
     "approval": "Provisional"
    }
   },
   "USGS-07339000": {
    "00060": {
-    "value": 128.0,
+    "value": 125.0,
     "unit": "ft^3/s",
-    "at": "2026-12-27T05:30:00Z",
+    "at": "2026-12-27T06:30:00Z",
     "approval": "Provisional"
    },
    "00010": {
     "value": 9.8,
     "unit": "degC",
-    "at": "2026-12-27T05:30:00Z",
+    "at": "2026-12-27T06:30:00Z",
     "approval": "Provisional"
    },
    "00065": {
-    "value": 0.8,
+    "value": 0.79,
     "unit": "ft",
-    "at": "2026-12-27T05:30:00Z",
+    "at": "2026-12-27T06:30:00Z",
     "approval": "Provisional"
    }
   },
   "USGS-07245000": {
-   "00060": {
-    "value": 65.7,
-    "unit": "ft^3/s",
-    "at": "2026-12-27T05:30:00Z",
+   "00065": {
+    "value": 1.18,
+    "unit": "ft",
+    "at": "2026-12-27T06:30:00Z",
     "approval": "Provisional"
    },
-   "00065": {
-    "value": 1.19,
-    "unit": "ft",
-    "at": "2026-12-27T05:30:00Z",
+   "00060": {
+    "value": 63.1,
+    "unit": "ft^3/s",
+    "at": "2026-12-27T06:30:00Z",
     "approval": "Provisional"
    }
   },
   "USGS-03424860": {
    "00060": {
-    "value": 1430.0,
+    "value": 1690.0,
     "unit": "ft^3/s",
-    "at": "2026-12-27T05:30:00Z",
+    "at": "2026-12-27T06:30:00Z",
     "approval": "Provisional"
    },
    "00065": {
-    "value": 7.86,
+    "value": 8.18,
     "unit": "ft",
-    "at": "2026-12-27T05:30:00Z",
+    "at": "2026-12-27T06:30:00Z",
     "approval": "Provisional"
    }
   },
   "USGS-03431500": {
-   "00060": {
-    "value": 9750.0,
-    "unit": "ft^3/s",
-    "at": "2026-12-27T05:30:00Z",
+   "00065": {
+    "value": 17.93,
+    "unit": "ft",
+    "at": "2026-12-27T06:30:00Z",
     "approval": "Provisional"
    },
-   "00065": {
-    "value": 18.07,
-    "unit": "ft",
-    "at": "2026-12-27T05:30:00Z",
+   "00060": {
+    "value": 7690.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-27T06:30:00Z",
     "approval": "Provisional"
    }
   },
   "USGS-03430200": {
-   "00010": {
-    "value": 9.3,
-    "unit": "degC",
-    "at": "2026-12-27T05:30:00Z",
+   "00065": {
+    "value": 3.81,
+    "unit": "ft",
+    "at": "2026-12-27T06:00:00Z",
     "approval": "Provisional"
    },
    "00060": {
-    "value": 296.0,
+    "value": 242.0,
     "unit": "ft^3/s",
-    "at": "2026-12-27T05:00:00Z",
+    "at": "2026-12-27T06:00:00Z",
     "approval": "Provisional"
    },
-   "00065": {
-    "value": 3.89,
-    "unit": "ft",
-    "at": "2026-12-27T05:00:00Z",
+   "00010": {
+    "value": 9.4,
+    "unit": "degC",
+    "at": "2026-12-27T06:30:00Z",
     "approval": "Provisional"
    }
   },
   "USGS-07331600": {
    "00065": {
-    "value": 4.2,
+    "value": 4.19,
     "unit": "ft",
-    "at": "2026-12-27T05:00:00Z",
+    "at": "2026-12-27T06:00:00Z",
     "approval": "Provisional"
    },
    "00060": {
-    "value": 81.3,
+    "value": 80.5,
     "unit": "ft^3/s",
-    "at": "2026-12-27T05:00:00Z",
+    "at": "2026-12-27T06:00:00Z",
     "approval": "Provisional"
    }
   },
   "USGS-07060710": {
-   "00065": {
-    "value": 1.59,
-    "unit": "ft",
-    "at": "2026-12-27T05:00:00Z",
-    "approval": "Provisional"
-   },
    "00060": {
     "value": 8.7,
     "unit": "ft^3/s",
-    "at": "2026-12-27T05:00:00Z",
+    "at": "2026-12-27T06:00:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": 1.59,
+    "unit": "ft",
+    "at": "2026-12-27T06:00:00Z",
     "approval": "Provisional"
    },
    "00010": {
     "value": 8.1,
     "unit": "degC",
-    "at": "2026-12-27T05:00:00Z",
+    "at": "2026-12-27T06:00:00Z",
     "approval": "Provisional"
    }
   },
   "USGS-07074500": {
    "00065": {
-    "value": 4.63,
+    "value": 4.64,
     "unit": "ft",
-    "at": "2026-12-27T05:00:00Z",
+    "at": "2026-12-27T06:00:00Z",
     "approval": "Provisional"
    },
    "00060": {
     "value": 10700.0,
     "unit": "ft^3/s",
-    "at": "2026-12-27T05:00:00Z",
+    "at": "2026-12-27T06:00:00Z",
     "approval": "Provisional"
    }
   },
   "USGS-07055680": {
    "00060": {
-    "value": 43.0,
+    "value": 44.2,
     "unit": "ft^3/s",
-    "at": "2026-12-27T05:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    },
    "00065": {
-    "value": 3.24,
+    "value": 3.25,
     "unit": "ft",
-    "at": "2026-12-27T05:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    }
   },
   "USGS-07055660": {
-   "00065": {
-    "value": 3.67,
-    "unit": "ft",
-    "at": "2026-12-27T05:45:00Z",
-    "approval": "Provisional"
-   },
    "00060": {
     "value": 35.9,
     "unit": "ft^3/s",
-    "at": "2026-12-27T05:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": 3.67,
+    "unit": "ft",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    }
   },
@@ -2943,19 +3151,19 @@
    "00060": {
     "value": 28.9,
     "unit": "ft^3/s",
-    "at": "2026-12-27T05:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    },
    "00010": {
-    "value": 5.8,
+    "value": 5.7,
     "unit": "degC",
-    "at": "2026-12-27T05:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    },
    "00065": {
     "value": 2.19,
     "unit": "ft",
-    "at": "2026-12-27T05:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    }
   },
@@ -2963,19 +3171,19 @@
    "00065": {
     "value": 1.96,
     "unit": "ft",
-    "at": "2026-12-27T05:45:00Z",
-    "approval": "Provisional"
-   },
-   "00060": {
-    "value": 52.0,
-    "unit": "ft^3/s",
-    "at": "2026-12-27T05:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    },
    "00010": {
     "value": 11.8,
     "unit": "degC",
     "at": "2026-11-02T02:15:00Z",
+    "approval": "Provisional"
+   },
+   "00060": {
+    "value": 52.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    }
   },
@@ -3000,16 +3208,16 @@
    }
   },
   "USGS-11266500": {
-   "00060": {
-    "value": 87.0,
-    "unit": "ft^3/s",
-    "at": "2026-12-27T05:00:00Z",
+   "00065": {
+    "value": 1.89,
+    "unit": "ft",
+    "at": "2026-12-27T06:00:00Z",
     "approval": "Provisional"
    },
-   "00065": {
-    "value": 1.88,
-    "unit": "ft",
-    "at": "2026-12-27T05:00:00Z",
+   "00060": {
+    "value": 88.4,
+    "unit": "ft^3/s",
+    "at": "2026-12-27T06:00:00Z",
     "approval": "Provisional"
    }
   },
@@ -3023,33 +3231,33 @@
    "00065": {
     "value": 6.21,
     "unit": "ft",
-    "at": "2026-12-27T05:15:00Z",
+    "at": "2026-12-27T06:15:00Z",
     "approval": "Provisional"
    },
    "00060": {
-    "value": 538.0,
+    "value": 552.0,
     "unit": "ft^3/s",
-    "at": "2026-12-27T05:15:00Z",
+    "at": "2026-12-27T06:15:00Z",
     "approval": "Provisional"
    }
   },
   "USGS-02323566": {
+   "00065": {
+    "value": 3.54,
+    "unit": "ft",
+    "at": "2026-12-27T06:30:00Z",
+    "approval": "Provisional"
+   },
    "00010": {
     "value": 22.6,
     "unit": "degC",
-    "at": "2026-12-27T05:30:00Z",
+    "at": "2026-12-27T06:30:00Z",
     "approval": "Provisional"
    },
    "00060": {
-    "value": 215.0,
+    "value": 216.0,
     "unit": "ft^3/s",
-    "at": "2026-12-27T05:15:00Z",
-    "approval": "Provisional"
-   },
-   "00065": {
-    "value": 3.55,
-    "unit": "ft",
-    "at": "2026-12-27T05:30:00Z",
+    "at": "2026-12-27T06:15:00Z",
     "approval": "Provisional"
    }
   },
@@ -3057,19 +3265,19 @@
    "00065": {
     "value": 6.69,
     "unit": "ft",
-    "at": "2026-12-27T05:30:00Z",
-    "approval": "Provisional"
-   },
-   "00060": {
-    "value": 152.0,
-    "unit": "ft^3/s",
-    "at": "2026-12-27T05:30:00Z",
+    "at": "2026-12-27T06:30:00Z",
     "approval": "Provisional"
    },
    "00010": {
     "value": 23.4,
     "unit": "degC",
-    "at": "2026-12-27T05:30:00Z",
+    "at": "2026-12-27T06:30:00Z",
+    "approval": "Provisional"
+   },
+   "00060": {
+    "value": 137.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-27T06:30:00Z",
     "approval": "Provisional"
    }
   },
@@ -3077,7 +3285,7 @@
    "00010": {
     "value": 24.1,
     "unit": "degC",
-    "at": "2026-12-27T05:30:00Z",
+    "at": "2026-12-27T06:30:00Z",
     "approval": "Provisional"
    }
   },
@@ -3085,21 +3293,21 @@
    "00060": {
     "value": 174.0,
     "unit": "ft^3/s",
-    "at": "2026-12-27T05:15:00Z",
+    "at": "2026-12-27T06:15:00Z",
     "approval": "Provisional"
    }
   },
   "USGS-02358795": {
-   "00065": {
-    "value": 76.98,
-    "unit": "ft",
-    "at": "2026-12-27T05:15:00Z",
-    "approval": "Provisional"
-   },
    "00010": {
     "value": 20.9,
     "unit": "degC",
-    "at": "2026-12-27T05:15:00Z",
+    "at": "2026-12-27T06:15:00Z",
+    "approval": "Provisional"
+   },
+   "00065": {
+    "value": 76.98,
+    "unit": "ft",
+    "at": "2026-12-27T06:15:00Z",
     "approval": "Provisional"
    },
    "00060": {
@@ -3111,41 +3319,41 @@
   },
   "USGS-02322700": {
    "00065": {
-    "value": 17.0,
+    "value": 17.01,
     "unit": "ft",
-    "at": "2026-12-27T05:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    },
    "00060": {
     "value": 300.0,
     "unit": "ft^3/s",
-    "at": "2026-12-27T05:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    },
    "00010": {
     "value": 20.4,
     "unit": "degC",
-    "at": "2026-12-27T05:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    }
   },
   "USGS-02319302": {
+   "00060": {
+    "value": -170.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-27T06:30:00Z",
+    "approval": "Provisional"
+   },
    "00065": {
-    "value": 20.35,
+    "value": 20.86,
     "unit": "ft",
-    "at": "2026-12-27T04:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    },
    "00010": {
     "value": 13.0,
     "unit": "degC",
-    "at": "2026-12-27T04:45:00Z",
-    "approval": "Provisional"
-   },
-   "00060": {
-    "value": -153.0,
-    "unit": "ft^3/s",
-    "at": "2026-12-27T04:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    }
   },
@@ -3153,47 +3361,47 @@
    "00010": {
     "value": 22.7,
     "unit": "degC",
-    "at": "2026-12-27T05:15:00Z",
+    "at": "2026-12-27T06:15:00Z",
     "approval": "Provisional"
    },
    "00065": {
-    "value": 23.63,
+    "value": 23.64,
     "unit": "ft",
-    "at": "2026-12-27T05:15:00Z",
+    "at": "2026-12-27T06:15:00Z",
     "approval": "Provisional"
    }
   },
   "USGS-02323502": {
+   "00060": {
+    "value": -58.3,
+    "unit": "ft^3/s",
+    "at": "2026-12-27T06:45:00Z",
+    "approval": "Provisional"
+   },
    "00065": {
     "value": 6.78,
     "unit": "ft",
-    "at": "2026-12-27T05:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    },
    "00010": {
-    "value": 14.7,
+    "value": 14.8,
     "unit": "degC",
-    "at": "2026-12-27T05:45:00Z",
-    "approval": "Provisional"
-   },
-   "00060": {
-    "value": -61.6,
-    "unit": "ft^3/s",
-    "at": "2026-12-27T05:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    }
   },
   "USGS-02236160": {
-   "00065": {
-    "value": 3.27,
-    "unit": "ft",
-    "at": "2026-12-27T05:45:00Z",
+   "00060": {
+    "value": 79.3,
+    "unit": "ft^3/s",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    },
-   "00060": {
-    "value": 79.0,
-    "unit": "ft^3/s",
-    "at": "2026-12-27T05:45:00Z",
+   "00065": {
+    "value": 3.29,
+    "unit": "ft",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    }
   },
@@ -3201,41 +3409,41 @@
    "00010": {
     "value": 23.7,
     "unit": "degC",
-    "at": "2026-12-27T05:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    }
   },
   "USGS-07064533": {
-   "00065": {
-    "value": 0.65,
-    "unit": "ft",
-    "at": "2026-12-27T05:30:00Z",
+   "00060": {
+    "value": 146.0,
+    "unit": "ft^3/s",
+    "at": "2026-12-27T06:30:00Z",
     "approval": "Provisional"
    },
-   "00060": {
-    "value": 150.0,
-    "unit": "ft^3/s",
-    "at": "2026-12-27T05:30:00Z",
+   "00065": {
+    "value": 0.64,
+    "unit": "ft",
+    "at": "2026-12-27T06:30:00Z",
     "approval": "Provisional"
    }
   },
   "USGS-07061270": {
-   "00060": {
-    "value": 11.2,
-    "unit": "ft^3/s",
-    "at": "2026-12-27T05:15:00Z",
-    "approval": "Provisional"
-   },
    "00010": {
     "value": 7.5,
     "unit": "degC",
-    "at": "2026-12-27T05:00:00Z",
+    "at": "2026-12-27T06:00:00Z",
+    "approval": "Provisional"
+   },
+   "00060": {
+    "value": 12.5,
+    "unit": "ft^3/s",
+    "at": "2026-12-27T06:15:00Z",
     "approval": "Provisional"
    },
    "00065": {
-    "value": 1.27,
+    "value": 1.29,
     "unit": "ft",
-    "at": "2026-12-27T05:15:00Z",
+    "at": "2026-12-27T06:15:00Z",
     "approval": "Provisional"
    }
   },
@@ -3243,13 +3451,13 @@
    "00065": {
     "value": 1.38,
     "unit": "ft",
-    "at": "2026-12-27T05:30:00Z",
+    "at": "2026-12-27T06:30:00Z",
     "approval": "Provisional"
    },
    "00060": {
     "value": 6.5,
     "unit": "ft^3/s",
-    "at": "2026-12-27T05:30:00Z",
+    "at": "2026-12-27T06:30:00Z",
     "approval": "Provisional"
    }
   },
@@ -3257,13 +3465,13 @@
    "00060": {
     "value": 20.7,
     "unit": "ft^3/s",
-    "at": "2026-12-27T05:30:00Z",
+    "at": "2026-12-27T06:30:00Z",
     "approval": "Provisional"
    },
    "00065": {
     "value": 10.85,
     "unit": "ft",
-    "at": "2026-12-27T05:30:00Z",
+    "at": "2026-12-27T06:30:00Z",
     "approval": "Provisional"
    }
   },
@@ -3271,19 +3479,19 @@
    "00010": {
     "value": 21.9,
     "unit": "degC",
-    "at": "2026-12-27T05:00:00Z",
+    "at": "2026-12-27T06:00:00Z",
     "approval": "Provisional"
    },
    "00060": {
     "value": 12.3,
     "unit": "ft^3/s",
-    "at": "2026-12-27T05:00:00Z",
+    "at": "2026-12-27T06:00:00Z",
     "approval": "Provisional"
    },
    "00065": {
     "value": 21.63,
     "unit": "ft",
-    "at": "2026-12-27T05:00:00Z",
+    "at": "2026-12-27T06:00:00Z",
     "approval": "Provisional"
    }
   },
@@ -3291,27 +3499,27 @@
    "00065": {
     "value": 10.3,
     "unit": "ft",
-    "at": "2026-12-27T05:00:00Z",
+    "at": "2026-12-27T06:00:00Z",
     "approval": "Provisional"
    },
    "00060": {
     "value": 13.3,
     "unit": "ft^3/s",
-    "at": "2026-12-27T05:00:00Z",
+    "at": "2026-12-27T06:00:00Z",
     "approval": "Provisional"
    }
   },
   "USGS-08168913": {
-   "00060": {
-    "value": 53.7,
-    "unit": "ft^3/s",
-    "at": "2026-12-27T05:30:00Z",
-    "approval": "Provisional"
-   },
    "00065": {
     "value": 1.87,
     "unit": "ft",
-    "at": "2026-12-27T05:30:00Z",
+    "at": "2026-12-27T06:30:00Z",
+    "approval": "Provisional"
+   },
+   "00060": {
+    "value": 53.7,
+    "unit": "ft^3/s",
+    "at": "2026-12-27T06:30:00Z",
     "approval": "Provisional"
    }
   },
@@ -3319,13 +3527,13 @@
    "00065": {
     "value": 3.7,
     "unit": "ft",
-    "at": "2026-12-27T05:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    },
    "00060": {
     "value": 143.0,
     "unit": "ft^3/s",
-    "at": "2026-12-27T05:45:00Z",
+    "at": "2026-12-27T06:45:00Z",
     "approval": "Provisional"
    }
   }
