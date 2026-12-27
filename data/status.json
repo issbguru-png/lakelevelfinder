@@ -2,10 +2,10 @@
  "sources": {
   "twdb": {
    "ok": true,
-   "last_success": "2026-12-27T10:00:32Z",
+   "last_success": "2026-12-27T13:00:36Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-27T10:00:32Z",
+   "last_attempt": "2026-12-27T13:00:36Z",
    "series_errors": 0,
    "lakes": 122,
    "current": 122,
@@ -14,10 +14,10 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-27T12:00:35Z",
+   "last_success": "2026-12-27T13:00:36Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-27T12:00:35Z",
+   "last_attempt": "2026-12-27T13:00:36Z",
    "series_errors": 0,
    "lakes": 1,
    "current": 1,
@@ -26,14 +26,14 @@
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-27T12:00:35Z",
+   "last_success": "2026-12-27T13:00:36Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-27T12:00:35Z",
+   "last_attempt": "2026-12-27T13:00:36Z",
    "series_errors": 0,
    "lakes": 73,
-   "current": 64,
-   "delayed": 9,
+   "current": 71,
+   "delayed": 2,
    "unknown": 0
   },
   "rise": {
@@ -50,10 +50,10 @@
   },
   "cdec": {
    "ok": true,
-   "last_success": "2026-12-27T10:00:32Z",
+   "last_success": "2026-12-27T13:00:36Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-27T10:00:32Z",
+   "last_attempt": "2026-12-27T13:00:36Z",
    "series_errors": 0,
    "lakes": 20,
    "current": 20,
@@ -61,15 +61,20 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-27T12:00:35Z",
+ "generated_at": "2026-12-27T13:00:36Z",
  "lakes_total": 233,
- "lakes_current": 223,
- "lakes_delayed": 9,
+ "lakes_current": 230,
+ "lakes_delayed": 2,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "c5f1a8c",
- "lake_notes": {},
+ "build_id": "0e6fdb3",
+ "lake_notes": {
+  "lake-kaweah-ca": "primary cdec: reject: 0.0 ft outside the valid range 538.67..725.03"
+ },
  "held": {},
- "alerts": [],
+ "alerts": [
+  "datum-mismatch: champion-creek-reservoir-tx twdb 2063.46 ft (2026-12-27) vs USGS-08123600 2062.82 ft (2026-12-27T12:15:00Z): intraday hidden",
+  "range-reject: lake-kaweah-ca primary cdec TRM: 0.0 ft outside the valid range 538.67..725.03"
+ ],
  "last_daily": "2026-12-27"
 }
