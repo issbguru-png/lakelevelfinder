@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T21:50:46Z",
+ "generated_at": "2026-12-27T22:50:33Z",
  "alerts": [
-  "range-reject: lake-kaweah-ca primary cdec TRM: 0.0 ft outside the valid range 538.67..725.03"
+  "datum-mismatch: champion-creek-reservoir-tx twdb 2063.22 ft (2026-12-27) vs USGS-08123600 2062.31 ft (2026-12-27T22:15:00Z): intraday hidden"
  ]
 }
