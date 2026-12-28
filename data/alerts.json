@@ -1,4 +1,6 @@
 {
- "generated_at": "2026-12-28T11:50:33Z",
- "alerts": []
+ "generated_at": "2026-12-28T12:50:39Z",
+ "alerts": [
+  "datum-mismatch: champion-creek-reservoir-tx twdb 2059.54 ft (2026-12-28) vs USGS-08123600 2058.6 ft (2026-12-28T12:15:00Z): intraday hidden"
+ ]
 }
