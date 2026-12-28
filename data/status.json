@@ -14,10 +14,10 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-28T22:50:33Z",
+   "last_success": "2026-12-28T23:50:35Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-28T22:50:33Z",
+   "last_attempt": "2026-12-28T23:50:35Z",
    "series_errors": 0,
    "lakes": 1,
    "current": 1,
@@ -26,10 +26,10 @@
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-28T22:50:33Z",
+   "last_success": "2026-12-28T23:50:35Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-28T22:50:33Z",
+   "last_attempt": "2026-12-28T23:50:35Z",
    "series_errors": 0,
    "lakes": 73,
    "current": 73,
@@ -61,17 +61,17 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-28T22:50:33Z",
+ "generated_at": "2026-12-28T23:50:35Z",
  "lakes_total": 233,
  "lakes_current": 228,
  "lakes_delayed": 4,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "dcfff71",
+ "build_id": "8abb05e",
  "lake_notes": {},
  "held": {},
  "alerts": [
-  "datum-mismatch: lake-limestone-tx twdb 358.23 ft (2026-12-28) vs USGS-08110470 358.99 ft (2026-12-28T22:30:00Z): intraday hidden"
+  "datum-mismatch: lake-limestone-tx twdb 358.23 ft (2026-12-28) vs USGS-08110470 358.96 ft (2026-12-28T23:30:00Z): intraday hidden"
  ],
  "last_daily": "2026-12-28"
 }
