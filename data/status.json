@@ -14,10 +14,10 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-28T13:50:32Z",
+   "last_success": "2026-12-28T14:50:35Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-28T13:50:32Z",
+   "last_attempt": "2026-12-28T14:50:35Z",
    "series_errors": 0,
    "lakes": 1,
    "current": 1,
@@ -26,10 +26,10 @@
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-28T13:50:32Z",
+   "last_success": "2026-12-28T14:50:35Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-28T13:50:32Z",
+   "last_attempt": "2026-12-28T14:50:35Z",
    "series_errors": 0,
    "lakes": 73,
    "current": 73,
@@ -61,17 +61,17 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-28T13:50:32Z",
+ "generated_at": "2026-12-28T14:50:35Z",
  "lakes_total": 233,
  "lakes_current": 229,
  "lakes_delayed": 3,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "835d9f1",
+ "build_id": "beba7b4",
  "lake_notes": {},
  "held": {},
  "alerts": [
-  "datum-mismatch: champion-creek-reservoir-tx twdb 2059.54 ft (2026-12-28) vs USGS-08123600 2058.45 ft (2026-12-28T13:15:00Z): intraday hidden"
+  "datum-mismatch: champion-creek-reservoir-tx twdb 2059.54 ft (2026-12-28) vs USGS-08123600 2058.62 ft (2026-12-28T14:15:00Z): intraday hidden"
  ],
  "last_daily": "2026-12-28"
 }
