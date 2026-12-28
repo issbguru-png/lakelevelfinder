@@ -14,10 +14,10 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-28T06:50:33Z",
+   "last_success": "2026-12-28T07:50:34Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-28T06:50:33Z",
+   "last_attempt": "2026-12-28T07:50:34Z",
    "series_errors": 0,
    "lakes": 1,
    "current": 1,
@@ -26,10 +26,10 @@
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-28T06:50:33Z",
+   "last_success": "2026-12-28T07:50:34Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-28T06:50:33Z",
+   "last_attempt": "2026-12-28T07:50:34Z",
    "series_errors": 0,
    "lakes": 73,
    "current": 73,
@@ -61,20 +61,15 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-28T06:50:33Z",
+ "generated_at": "2026-12-28T07:50:34Z",
  "lakes_total": 233,
  "lakes_current": 229,
  "lakes_delayed": 3,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "1cee5d0",
- "lake_notes": {
-  "don-pedro-reservoir-ca": "primary cdec: reject: timestamp 2026-12-22 older than the accepted 2026-12-26",
-  "lake-kaweah-ca": "primary cdec: reject: 0.0 ft outside the valid range 538.67..725.03"
- },
+ "build_id": "067fb89",
+ "lake_notes": {},
  "held": {},
- "alerts": [
-  "range-reject: lake-kaweah-ca primary cdec TRM: 0.0 ft outside the valid range 538.67..725.03"
- ],
+ "alerts": [],
  "last_daily": "2026-12-27"
 }
