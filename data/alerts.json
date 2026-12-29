@@ -1,6 +1,4 @@
 {
- "generated_at": "2026-12-29T02:50:53Z",
- "alerts": [
-  "datum-mismatch: lake-limestone-tx twdb 358.38 ft (2026-12-28) vs USGS-08110470 358.9 ft (2026-12-29T02:15:00Z): intraday hidden"
- ]
+ "generated_at": "2026-12-29T04:20:35Z",
+ "alerts": []
 }
