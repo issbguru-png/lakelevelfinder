@@ -1,5 +1,7 @@
 # Lake Level Finder (lakelevelfinder.com)
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=us-lake-levels)
+
 A static site that shows US lake and reservoir levels from public agency data: the level, how it compares with full pool, the 24-hour trend, charts and records, always with the reading's own date and source. Python 3 standard library only (no pip installs), vanilla JavaScript, inline SVG charts made at build time, hosted on Cloudflare Workers static assets.
 
 Sources: Texas Water Development Board (Water Data for Texas), U.S. Army Corps of Engineers (CWMS Data API), Bureau of Reclamation (RISE), California DWR (CDEC) and USGS (Water Data APIs). See `/sources/` on the site for cadence, datums and the exact label, trend and freshness rules.
