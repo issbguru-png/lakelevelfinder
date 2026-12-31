@@ -1,7 +1,7 @@
 {
  "period_start": "1997-05-30",
- "period_end": "2026-12-28",
- "n_days": 10679,
+ "period_end": "2026-12-30",
+ "n_days": 10680,
  "has_history": true,
  "backfilled_days": 10644,
  "records_from": null,
@@ -22,8 +22,8 @@
   "date": "2026-12-28"
  },
  "same_day_last_year": {
-  "elev_ft": 2062.23,
-  "date": "2025-12-28"
+  "elev_ft": 2062.18,
+  "date": "2025-12-30"
  },
  "median_this_date": {
   "elev_ft": 2050.62,
@@ -299,7 +299,7 @@
    "high_date": "2026-07-21",
    "low": 2059.06,
    "low_date": "2026-12-28",
-   "n": 354,
+   "n": 355,
    "partial": false
   }
  ],
@@ -662,24 +662,10 @@
    "year": 2026,
    "month": 12,
    "avg": 2063.39,
-   "n": 27
+   "n": 28
   }
  ],
  "last_14": [
-  {
-   "date": "2026-12-15",
-   "elev_ft": 2063.58,
-   "pct_full": 44.7,
-   "storage_af": 18580,
-   "change_ft": -0.01
-  },
-  {
-   "date": "2026-12-16",
-   "elev_ft": 2063.57,
-   "pct_full": 44.7,
-   "storage_af": 18570,
-   "change_ft": -0.01
-  },
   {
    "date": "2026-12-17",
    "elev_ft": 2063.56,
@@ -763,17 +749,23 @@
    "pct_full": 35.3,
    "storage_af": 14673,
    "change_ft": -3.47
+  },
+  {
+   "date": "2026-12-29",
+   "elev_ft": null,
+   "pct_full": null,
+   "storage_af": null,
+   "change_ft": null
+  },
+  {
+   "date": "2026-12-30",
+   "elev_ft": 2063.43,
+   "pct_full": 44.3,
+   "storage_af": 18434,
+   "change_ft": null
   }
  ],
  "spark_30": [
-  {
-   "date": "2026-11-29",
-   "elev_ft": 2063.75
-  },
-  {
-   "date": "2026-11-30",
-   "elev_ft": 2063.72
-  },
   {
    "date": "2026-12-01",
    "elev_ft": 2063.72
@@ -885,6 +877,14 @@
   {
    "date": "2026-12-28",
    "elev_ft": 2059.06
+  },
+  {
+   "date": "2026-12-29",
+   "elev_ft": null
+  },
+  {
+   "date": "2026-12-30",
+   "elev_ft": 2063.43
   }
  ],
  "gaps": [
@@ -895,6 +895,10 @@
   [
    "2026-12-08",
    "2026-12-08"
+  ],
+  [
+   "2026-12-29",
+   "2026-12-29"
   ]
  ],
  "lake_id": "champion-creek-reservoir-tx"
