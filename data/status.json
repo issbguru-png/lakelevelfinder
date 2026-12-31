@@ -1,11 +1,11 @@
 {
  "sources": {
   "twdb": {
-   "ok": true,
+   "ok": false,
    "last_success": "2026-12-31T20:40:27Z",
-   "last_error": null,
-   "consecutive_failures": 0,
-   "last_attempt": "2026-12-31T20:40:27Z",
+   "last_error": "2026-12-31T23:40:28Z URLError: <urlopen error timed out> (https://www.waterdatafortexas.org/reservoirs/recent-conditions.json)",
+   "consecutive_failures": 1,
+   "last_attempt": "2026-12-31T23:40:28Z",
    "series_errors": 0,
    "lakes": 122,
    "current": 122,
@@ -14,10 +14,10 @@
   },
   "usgs": {
    "ok": true,
-   "last_success": "2026-12-31T22:40:33Z",
+   "last_success": "2026-12-31T23:40:28Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-31T22:40:33Z",
+   "last_attempt": "2026-12-31T23:40:28Z",
    "series_errors": 0,
    "lakes": 1,
    "current": 1,
@@ -26,10 +26,10 @@
   },
   "cwms": {
    "ok": true,
-   "last_success": "2026-12-31T22:40:33Z",
+   "last_success": "2026-12-31T23:40:28Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-31T22:40:33Z",
+   "last_attempt": "2026-12-31T23:40:28Z",
    "series_errors": 0,
    "lakes": 73,
    "current": 73,
@@ -38,11 +38,11 @@
   },
   "rise": {
    "ok": true,
-   "last_success": "2026-12-31T17:40:27Z",
+   "last_success": "2026-12-31T23:40:28Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-31T17:40:27Z",
-   "series_errors": 3,
+   "last_attempt": "2026-12-31T23:40:28Z",
+   "series_errors": 2,
    "lakes": 17,
    "current": 16,
    "delayed": 0,
@@ -50,10 +50,10 @@
   },
   "cdec": {
    "ok": true,
-   "last_success": "2026-12-31T20:40:27Z",
+   "last_success": "2026-12-31T23:40:28Z",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_attempt": "2026-12-31T20:40:27Z",
+   "last_attempt": "2026-12-31T23:40:28Z",
    "series_errors": 0,
    "lakes": 20,
    "current": 20,
@@ -61,14 +61,17 @@
    "unknown": 0
   }
  },
- "generated_at": "2026-12-31T22:40:33Z",
+ "generated_at": "2026-12-31T23:40:28Z",
  "lakes_total": 233,
  "lakes_current": 232,
  "lakes_delayed": 0,
  "lakes_unknown": 1,
  "pages_built": null,
- "build_id": "e580e42",
- "lake_notes": {},
+ "build_id": "c007fa1",
+ "lake_notes": {
+  "cachuma-lake-ca": "primary rise 10786: rise: item 10786 returned no values in 10 days",
+  "don-pedro-reservoir-ca": "primary cdec: reject: timestamp 2026-12-29 older than the accepted 2026-12-30"
+ },
  "held": {},
  "alerts": [],
  "last_daily": "2026-12-31"
