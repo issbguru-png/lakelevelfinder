@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T14:30:31Z",
+ "generated_at": "2027-01-01T15:30:30Z",
  "alerts": [
-  "datum-mismatch: barker-reservoir-tx twdb 70.08 ft (2027-01-01) vs USGS-08072500 70.92 ft (2027-01-01T14:15:00Z): intraday hidden"
+  "datum-mismatch: barker-reservoir-tx twdb 70.08 ft (2027-01-01) vs USGS-08072500 71.06 ft (2027-01-01T15:15:00Z): intraday hidden"
  ]
 }
