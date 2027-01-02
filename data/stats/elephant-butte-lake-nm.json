@@ -1,7 +1,7 @@
 {
  "period_start": "1915-03-21",
- "period_end": "2026-12-31",
- "n_days": 40706,
+ "period_end": "2027-01-01",
+ "n_days": 40707,
  "has_history": true,
  "backfilled_days": 40667,
  "records_from": null,
@@ -14,22 +14,22 @@
   "date": "1954-08-06"
  },
  "year_high": {
-  "elev_ft": 4339.09,
-  "date": "2026-12-31"
+  "elev_ft": 4339.42,
+  "date": "2027-01-01"
  },
  "year_low": {
   "elev_ft": 4275.15,
   "date": "2026-07-30"
  },
  "same_day_last_year": {
-  "elev_ft": 4309.82,
-  "date": "2025-12-31"
+  "elev_ft": 4309.99,
+  "date": "2026-01-01"
  },
  "median_this_date": {
-  "elev_ft": 4341.2,
+  "elev_ft": 4341.31,
   "years": 112,
-  "first_year": 1915,
-  "last_year": 2026
+  "first_year": 1916,
+  "last_year": 2027
  },
  "yearly": [
   {
@@ -1039,15 +1039,18 @@
    "low_date": "2026-07-30",
    "n": 357,
    "partial": false
+  },
+  {
+   "year": 2027,
+   "high": 4339.42,
+   "high_date": "2027-01-01",
+   "low": 4339.42,
+   "low_date": "2027-01-01",
+   "n": 1,
+   "partial": true
   }
  ],
  "monthly": [
-  {
-   "year": 2022,
-   "month": 1,
-   "avg": 4310.6,
-   "n": 31
-  },
   {
    "year": 2022,
    "month": 2,
@@ -1401,16 +1404,15 @@
    "month": 12,
    "avg": 4333.45,
    "n": 30
+  },
+  {
+   "year": 2027,
+   "month": 1,
+   "avg": 4339.42,
+   "n": 1
   }
  ],
  "last_14": [
-  {
-   "date": "2026-12-18",
-   "elev_ft": 4334.73,
-   "pct_full": 20.7,
-   "storage_af": 411867,
-   "change_ft": 0.45
-  },
   {
    "date": "2026-12-19",
    "elev_ft": 4335.08,
@@ -1501,13 +1503,16 @@
    "pct_full": 23.5,
    "storage_af": 466231,
    "change_ft": 0.3
+  },
+  {
+   "date": "2027-01-01",
+   "elev_ft": 4339.42,
+   "pct_full": 23.7,
+   "storage_af": 470535,
+   "change_ft": 0.33
   }
  ],
  "spark_30": [
-  {
-   "date": "2026-12-02",
-   "elev_ft": 4326.41
-  },
   {
    "date": "2026-12-03",
    "elev_ft": 4326.99
@@ -1623,6 +1628,10 @@
   {
    "date": "2026-12-31",
    "elev_ft": 4339.09
+  },
+  {
+   "date": "2027-01-01",
+   "elev_ft": 4339.42
   }
  ],
  "gaps": [
